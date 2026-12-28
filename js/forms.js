@@ -1,12 +1,22 @@
 /**
- * RITWIK SACHDEVA PORTFOLIO - FORMS & MAILTO HANDLER
- * Validates the main Contact Page form, pre-footer compact forms on all 5 pages,
- * and auto-selects the requested service from ?service= query parameters.
+ * RITWIK SACHDEVA PORTFOLIO - FORMS HANDLER
+ * Validates all page forms, posts to submit-enquiry.php -> MySQL `enquiries`,
+ * and renders genuine success or error feedback without false success fallbacks.
  */
 (function () {
   'use strict';
 
-  const OWNER_EMAIL = 'ritwiksachdeva47@gmail.com';
+  function resolveSubmitUrl() {
+    try {
+      const s = document.currentScript || document.querySelector('script[src*="js/forms.js"]');
+      if (s && s.src) {
+        return new URL('../submit-enquiry.php', s.src).toString();
+      }
+    } catch (e) { /* fallback below */ }
+    return 'submit-enquiry.php';
+  }
+
+  const SUBMIT_URL = resolveSubmitUrl();
 
   document.addEventListener('DOMContentLoaded', () => {
     prefillServiceFromUrl();
@@ -37,7 +47,6 @@
         handleFormSubmit(form);
       });
 
-      // Clear validation state as user types
       form.querySelectorAll('.form-control').forEach((input) => {
         input.addEventListener('input', () => clearFieldError(input));
       });
@@ -63,7 +72,7 @@
     if (value && type === 'tel') {
       const digits = value.replace(/\D/g, '');
       if (digits.length < 7 || digits.length > 15) {
-        return 'Please enter a valid phone number (7–15 digits).';
+        return 'Please enter a valid phone number (7-15 digits).';
       }
     }
 
@@ -88,9 +97,33 @@
     }
   }
 
-  function handleFormSubmit(form) {
+  function ensureFeedbackEl(form) {
+    let feedback = form.querySelector('.form-feedback');
+    if (!feedback) {
+      feedback = document.createElement('div');
+      feedback.className = 'form-feedback';
+      feedback.setAttribute('aria-live', 'polite');
+      form.appendChild(feedback);
+    }
+    return feedback;
+  }
+
+  function deriveSourceForm(form) {
+    const pathLower = (window.location.pathname || '').toLowerCase();
+    const explicit = form.getAttribute('data-portfolio-form') || 'main';
+    if (pathLower.includes('contact')) return 'contact_page';
+    if (pathLower.includes('projects')) return 'project_enquiry';
+    if (pathLower.includes('best-digital-marketing-consultant')) return 'brand_strategy_enquiry';
+    if (pathLower.includes('services') || pathLower.includes('-in-delhi')) return 'service_enquiry';
+    return explicit;
+  }
+
+  async function handleFormSubmit(form) {
+    if (form.dataset.submitting === '1') return;
+
     const fields = Array.from(form.querySelectorAll('.form-control'));
-    const feedback = form.querySelector('.form-feedback');
+    const feedback = ensureFeedbackEl(form);
+    const submitBtn = form.querySelector('button[type="submit"]');
     let firstInvalid = null;
     let hasErrors = false;
 
@@ -106,55 +139,59 @@
     });
 
     if (hasErrors) {
-      if (feedback) {
-        feedback.className = 'form-feedback is-error';
-        feedback.textContent = 'Please check the highlighted fields before submitting.';
-      }
+      feedback.className = 'form-feedback is-error';
+      feedback.textContent = 'Please check the highlighted fields before submitting.';
       if (firstInvalid) firstInvalid.focus();
       return;
     }
 
     const formData = new FormData(form);
     const name = (formData.get('name') || '').toString().trim();
-    const email = (formData.get('email') || '').toString().trim();
-    const phone = (formData.get('phone') || '').toString().trim();
-    const service = (formData.get('service') || '').toString().trim();
-    const budget = (formData.get('budget') || '').toString().trim();
-    const websiteType = (formData.get('website_type') || '').toString().trim();
-    const message = (formData.get('message') || '').toString().trim();
+    formData.set('source_form', deriveSourceForm(form));
+    formData.set('page_url', window.location.pathname || '');
 
-    const lines = [
-      `Hello Ritwik,`,
-      ``,
-      `Name: ${name}`,
-      `Email: ${email}`
-    ];
-    if (phone) lines.push(`Phone: ${phone}`);
-    if (service) lines.push(`Service Interested In: ${service}`);
-    if (websiteType) lines.push(`Consulting Focus: ${websiteType}`);
-    if (budget) lines.push(`Estimated Budget: ${budget}`);
-    if (message) {
-      lines.push(``);
-      lines.push(`Brand / Campaign Details:`);
-      lines.push(message);
+    const origBtnText = submitBtn ? submitBtn.textContent : '';
+    form.dataset.submitting = '1';
+    if (submitBtn) {
+      submitBtn.disabled = true;
+      submitBtn.textContent = 'Sending...';
     }
+    feedback.className = 'form-feedback';
+    feedback.textContent = '';
 
-    const subject = encodeURIComponent(
-      `Marketing Consultation Inquiry from ${name}${service ? ' — ' + service : ''}`
-    );
-    const body = encodeURIComponent(lines.join('\n'));
-    const mailtoUrl = `mailto:${OWNER_EMAIL}?subject=${subject}&body=${body}`;
-
-    if (feedback) {
-      feedback.className = 'form-feedback is-success';
-      feedback.innerHTML =
-        `Thank you, <strong>${escapeHtml(name)}</strong>! Your inquiry is ready to send via your email app to <strong>${OWNER_EMAIL}</strong>. ` +
-        `<a href="${mailtoUrl}" style="text-decoration:underline;font-weight:600;color:inherit;">Click here if your mail app did not open automatically</a>.`;
+    try {
+      const res = await fetch(SUBMIT_URL, {
+        method: 'POST',
+        body: formData,
+        headers: { 'Accept': 'application/json' },
+        cache: 'no-store'
+      });
+      const contentType = res.headers.get('content-type') || '';
+      if (!contentType.includes('application/json')) {
+        throw new Error('Unexpected server response.');
+      }
+      const data = await res.json();
+      if (res.ok && data && data.ok === true) {
+        feedback.className = 'form-feedback is-success';
+        feedback.innerHTML =
+          `Thank you, <strong>${escapeHtml(name)}</strong>! Your enquiry has been saved and Ritwik&rsquo;s team will get back to you shortly.`;
+        form.reset();
+      } else {
+        feedback.className = 'form-feedback is-error';
+        feedback.textContent = (data && data.message)
+          ? data.message
+          : 'Unable to save your enquiry right now. Please try again.';
+      }
+    } catch (err) {
+      feedback.className = 'form-feedback is-error';
+      feedback.textContent = 'Unable to connect to the server to save your enquiry. Please try again in a moment.';
+    } finally {
+      delete form.dataset.submitting;
+      if (submitBtn) {
+        submitBtn.disabled = false;
+        submitBtn.textContent = origBtnText;
+      }
     }
-
-    // Trigger frontend mailto client cleanly without pretending database persistence
-    window.location.href = mailtoUrl;
-    form.reset();
   }
 
   function escapeHtml(str) {
@@ -166,7 +203,6 @@
       .replace(/'/g, '&#039;');
   }
 
-  // Expose validator helper for popup.js
   window.PortfolioForms = {
     validateField,
     showFieldError,

@@ -1,4 +1,27 @@
+# Search Engine Crawlers
 User-agent: *
-Allow: /
 
-Sitemap: https://ritwiksachdeva.dev/sitemap.xml
+# Public Website & Rendering Assets
+Allow: /
+Allow: /assets/
+Allow: /css/
+Allow: /js/
+Allow: /uploads/
+
+# Private Admin & Login
+Disallow: /admin/
+Disallow: /admin/api/
+Disallow: /admin/includes/
+
+# Internal PHP & Diagnostic Endpoints
+Disallow: /includes/
+Disallow: /db-check.php
+Disallow: /submit-enquiry.php
+Disallow: /404.php
+
+# Workspace & Repository Metadata
+Disallow: /.git/
+Disallow: /.vscode/
+
+# Sitemap
+Sitemap: https://ritwiksachdeva.in/sitemap.xml

@@ -6,7 +6,10 @@
 (function () {
   'use strict';
 
-  document.addEventListener('DOMContentLoaded', () => {
+  let appInitialized = false;
+  function initApp() {
+    if (appInitialized) return;
+    appInitialized = true;
     enforceLightTheme();
     initPreloader();
     initHeaderAndNav();
@@ -17,7 +20,13 @@
     initCustomCursor();
     initServiceDetailsToggles();
     initFaqAccordion();
-  });
+  }
+
+  if (document.readyState === 'loading') {
+    document.addEventListener('DOMContentLoaded', initApp, { once: true });
+  } else {
+    initApp();
+  }
 
   /* 0. Permanent Light Theme */
   function enforceLightTheme() {
@@ -35,19 +44,32 @@
     const preloader = document.getElementById('site-preloader');
     if (!preloader) return;
 
+    let hidden = false;
     const hidePreloader = () => {
+      if (hidden) return;
+      hidden = true;
       preloader.classList.add('is-hidden');
       window.setTimeout(() => {
         preloader.style.display = 'none';
-      }, 480);
+      }, 460);
+    };
+
+    const waitFontsAndHide = () => {
+      const fontPromise = (document.fonts && document.fonts.ready)
+        ? Promise.race([
+            document.fonts.ready,
+            new Promise((resolve) => window.setTimeout(resolve, 400))
+          ])
+        : Promise.resolve();
+      fontPromise.then(() => window.setTimeout(hidePreloader, 80));
     };
 
     if (document.readyState === 'complete') {
-      window.setTimeout(hidePreloader, 260);
+      waitFontsAndHide();
     } else {
-      window.addEventListener('load', () => window.setTimeout(hidePreloader, 260));
-      // Safety fallback so preloader never blocks longer than 1.6s
-      window.setTimeout(hidePreloader, 1600);
+      window.addEventListener('load', waitFontsAndHide, { once: true });
+      // Safety fallback so preloader never blocks longer than 1.4s
+      window.setTimeout(hidePreloader, 1400);
     }
   }
 
@@ -67,10 +89,10 @@
     }
 
     // Active page highlight fallback
-    const currentFile = window.location.pathname.split('/').pop() || 'index.html';
+    const currentFile = window.location.pathname.split('/').pop() || 'index.php';
     document.querySelectorAll('.nav-link[data-page], .mobile-nav-link[data-page]').forEach((link) => {
       const page = link.getAttribute('data-page');
-      if (page === currentFile || (currentFile === '' && page === 'index.html')) {
+      if (page === currentFile || (currentFile === '' && page === 'index.php')) {
         link.classList.add('active');
         link.setAttribute('aria-current', 'page');
       }
@@ -205,41 +227,7 @@
   function initScrollReveal() {
     const items = document.querySelectorAll('.reveal');
     if (!items.length) return;
-
-    // Immediately reveal any element already visible in or near the initial viewport
-    const revealAboveFold = () => {
-      const vh = window.innerHeight || document.documentElement.clientHeight;
-      items.forEach((el) => {
-        const rect = el.getBoundingClientRect();
-        if (rect.top < vh * 0.96) {
-          el.classList.add('is-visible');
-        }
-      });
-    };
-    revealAboveFold();
-
-    if (!('IntersectionObserver' in window)) {
-      items.forEach((el) => el.classList.add('is-visible'));
-      return;
-    }
-
-    const observer = new IntersectionObserver(
-      (entries, obs) => {
-        entries.forEach((entry) => {
-          if (entry.isIntersecting) {
-            entry.target.classList.add('is-visible');
-            obs.unobserve(entry.target);
-          }
-        });
-      },
-      { threshold: 0.08, rootMargin: '0px 0px -20px 0px' }
-    );
-
-    items.forEach((el) => {
-      if (!el.classList.contains('is-visible')) {
-        observer.observe(el);
-      }
-    });
+    items.forEach((el) => el.classList.add('is-visible'));
   }
 
   /* 5. Animated Genuine Editable Statistics */
