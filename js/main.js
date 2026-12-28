@@ -88,11 +88,15 @@
       window.addEventListener('scroll', onScroll, { passive: true });
     }
 
-    // Active page highlight fallback
-    const currentFile = window.location.pathname.split('/').pop() || 'index.php';
+    // Active page highlight fallback (supports clean URLs, .php, and /)
+    const normalizePage = (val) => {
+      const seg = String(val || '').split('?')[0].split('#')[0].split('/').pop() || '';
+      return seg.replace(/\.(html|php)$/i, '') || 'index';
+    };
+    const currentFile = normalizePage(window.location.pathname);
     document.querySelectorAll('.nav-link[data-page], .mobile-nav-link[data-page]').forEach((link) => {
-      const page = link.getAttribute('data-page');
-      if (page === currentFile || (currentFile === '' && page === 'index.php')) {
+      const page = normalizePage(link.getAttribute('data-page'));
+      if (page === currentFile) {
         link.classList.add('active');
         link.setAttribute('aria-current', 'page');
       }
