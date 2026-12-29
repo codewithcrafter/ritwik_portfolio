@@ -1,5 +1,6 @@
 <?php
 require_once dirname(__DIR__) . '/includes/auth.php';
+require_once dirname(__DIR__, 2) . '/includes/content_sync.php';
 $user = requireAdminAuth(true);
 $pdo = adminPdo();
 $rootDir = dirname(__DIR__, 2);
@@ -40,10 +41,18 @@ if ($action === 'empty') {
             @unlink($rootDir . '/' . $p);
         }
     }
+    $delUrls = [];
+    foreach (['blogs', 'case_studies'] as $dt) {
+        $sRows = $pdo->query("SELECT `slug`, `canonical_url` FROM `$dt` WHERE `deleted_at` IS NOT NULL")->fetchAll();
+        foreach ($sRows as $sr) {
+            $delUrls[] = cmsSyncCanonicalUrl($sr);
+        }
+    }
     $pdo->exec('DELETE FROM `blogs` WHERE `deleted_at` IS NOT NULL');
     $pdo->exec('DELETE FROM `case_studies` WHERE `deleted_at` IS NOT NULL');
     $pdo->exec('DELETE FROM `media_files` WHERE `deleted_at` IS NOT NULL');
-    adminJson(['ok' => true, 'message' => 'Trash emptied permanently.']);
+    $sync = $delUrls ? cmsSyncRemovePublicUrls($delUrls) : ['ok' => true];
+    adminJson(['ok' => true, 'message' => 'Trash emptied permanently.', 'sync' => $sync]);
 }
 
 if (!isset($tableMap[$itemType]) || $id <= 0) {
@@ -53,10 +62,19 @@ $table = $tableMap[$itemType];
 
 if ($action === 'restore') {
     $pdo->prepare("UPDATE `$table` SET `deleted_at` = NULL WHERE `id` = ?")->execute([$id]);
-    adminJson(['ok' => true, 'message' => "$itemType restored successfully."]);
+    $sync = in_array($table, ['blogs', 'case_studies'], true) ? cmsSyncRecord($pdo, $table, $id) : ['ok' => true];
+    adminJson(['ok' => true, 'message' => "$itemType restored successfully.", 'sync' => $sync]);
 }
 
 if ($action === 'permanent_delete') {
+    $delUrls = [];
+    if (in_array($table, ['blogs', 'case_studies'], true)) {
+        $sStmt = $pdo->prepare("SELECT `slug`, `canonical_url` FROM `$table` WHERE `id` = ? AND `deleted_at` IS NOT NULL LIMIT 1");
+        $sStmt->execute([$id]);
+        if ($sr = $sStmt->fetch()) {
+            $delUrls[] = cmsSyncCanonicalUrl($sr);
+        }
+    }
     if ($itemType === 'Media') {
         $stmt = $pdo->prepare('SELECT `file_path` FROM `media_files` WHERE `id` = ? AND `deleted_at` IS NOT NULL LIMIT 1');
         $stmt->execute([$id]);
@@ -66,7 +84,8 @@ if ($action === 'permanent_delete') {
         }
     }
     $pdo->prepare("DELETE FROM `$table` WHERE `id` = ? AND `deleted_at` IS NOT NULL")->execute([$id]);
-    adminJson(['ok' => true, 'message' => "$itemType permanently deleted."]);
+    $sync = $delUrls ? cmsSyncRemovePublicUrls($delUrls) : ['ok' => true];
+    adminJson(['ok' => true, 'message' => "$itemType permanently deleted.", 'sync' => $sync]);
 }
 
 adminJson(['ok' => false, 'message' => 'Invalid trash action.'], 400);

@@ -15,7 +15,7 @@ Deliver verified performance against clear metrics — not just campaign activit
 
 Ritwik Sachdeva works as a performance marketing consultant in Delhi for D2C brands, B2B companies, and service businesses that want paid media judged by CAC, ROAS, and actual revenue — not impressions or reach. This covers strategy, media buying, and the tracking infrastructure behind it, across Meta, Google, LinkedIn, and beyond.
 
-[Book a Consultation](https://ritwiksachdeva.in/contact-us/)
+[Book a Consultation](https://ritwiksachdeva.in/contact)
 
 ## What Performance Marketing Actually Means
 
@@ -173,7 +173,7 @@ How does ROI-driven performance marketing reduce wasted ad spend? ⌄
 
 If your campaigns are burning budget without a clear read on CAC or ROAS, that's usually the right starting point for a conversation. Get in touch with Ritwik Sachdeva to talk through your performance marketing strategy.
 
-[Book a Consultation](https://ritwiksachdeva.in/contact-us/)
+[Book a Consultation](https://ritwiksachdeva.in/contact)
 
 ## Canonical URL
 

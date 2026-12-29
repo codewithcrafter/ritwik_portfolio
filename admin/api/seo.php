@@ -1,5 +1,6 @@
 <?php
 require_once dirname(__DIR__) . '/includes/auth.php';
+require_once dirname(__DIR__, 2) . '/includes/content_sync.php';
 $user = requireAdminAuth(true);
 $pdo = adminPdo();
 
@@ -43,6 +44,10 @@ if ($dup->fetch()) {
     adminJson(['ok' => false, 'message' => 'That URL slug is already in use by another item.'], 422);
 }
 
+$oldSlugStmt = $pdo->prepare("SELECT `slug` FROM `$table` WHERE `id` = ? LIMIT 1");
+$oldSlugStmt->execute([$id]);
+$oldSlug = (string) $oldSlugStmt->fetchColumn();
+
 $stmt = $pdo->prepare(
     "UPDATE `$table`
      SET `seo_title` = ?, `meta_description` = ?, `focus_keyword` = ?, `slug` = ?, `canonical_url` = ?,
@@ -50,5 +55,6 @@ $stmt = $pdo->prepare(
      WHERE `id` = ? AND `deleted_at` IS NULL"
 );
 $stmt->execute([$seoTitle, $metaDesc, $focusKw, $slug, $canonical, $alt, $ogTitle, $ogDesc, $ogImage, $id]);
+$sync = cmsSyncRecord($pdo, $table, $id, $oldSlug);
 
-adminJson(['ok' => true, 'message' => 'SEO metadata updated in MySQL.']);
+adminJson(['ok' => true, 'message' => 'SEO metadata updated in MySQL.', 'sync' => $sync]);

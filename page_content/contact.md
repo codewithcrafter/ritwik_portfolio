@@ -17,11 +17,11 @@ Have a question, a project in mind, or want a second opinion on your current str
 
 ### Call
 
-[9289626986](tel:9289626986)
+[8178501096](tel:8178501096)
 
 ### WhatsApp
 
-[Message on WhatsApp](https://wa.me/919289626986)
+[Message on WhatsApp](https://wa.me/918178501096)
 
 ### Email
 
@@ -49,9 +49,9 @@ Paragraph Text
 
 Submit
 
-Book a Call with Ritwik Sachdeva | [WhatsApp](https://wa.me/919289626986) | [Call](tel:9289626986)
+Book a Call with Ritwik Sachdeva | [WhatsApp](https://wa.me/918178501096) | [Call](tel:8178501096)
 
-Book a Call with Ritwik Sachdeva | [💬 WhatsApp](https://wa.me/919289626986) | [📞 Call](tel:9289626986)
+Book a Call with Ritwik Sachdeva | [💬 WhatsApp](https://wa.me/918178501096) | [📞 Call](tel:8178501096)
 
 Scroll to Top
 

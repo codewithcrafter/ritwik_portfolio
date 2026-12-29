@@ -1,5 +1,6 @@
 <?php
 require_once dirname(__DIR__) . '/includes/auth.php';
+require_once dirname(__DIR__, 2) . '/includes/content_sync.php';
 $user = requireAdminAuth(true);
 $pdo = adminPdo();
 
@@ -96,7 +97,8 @@ if ($action === 'soft_delete') {
     $id = (int) ($input['id'] ?? 0);
     $stmt = $pdo->prepare('UPDATE `blogs` SET `deleted_at` = NOW() WHERE `id` = ? AND `deleted_at` IS NULL');
     $stmt->execute([$id]);
-    adminJson(['ok' => true, 'message' => 'Blog moved to Trash.']);
+    $sync = cmsSyncRecord($pdo, 'blog', $id);
+    adminJson(['ok' => true, 'message' => 'Blog moved to Trash.', 'sync' => $sync]);
 }
 
 if ($action === 'bulk') {
@@ -110,11 +112,19 @@ if ($action === 'bulk') {
         $next = $bulkType === 'publish' ? 'Published' : 'Draft';
         $stmt = $pdo->prepare("UPDATE `blogs` SET `status` = ? WHERE `id` IN ($placeholders) AND `deleted_at` IS NULL");
         $stmt->execute(array_merge([$next], $ids));
-        adminJson(['ok' => true, 'message' => count($ids) . " blog(s) updated to $next."]);
+        $syncResults = [];
+        foreach ($ids as $bid) {
+            $syncResults[] = cmsSyncRecord($pdo, 'blog', $bid);
+        }
+        adminJson(['ok' => true, 'message' => count($ids) . " blog(s) updated to $next.", 'sync' => $syncResults]);
     } elseif ($bulkType === 'trash') {
         $stmt = $pdo->prepare("UPDATE `blogs` SET `deleted_at` = NOW() WHERE `id` IN ($placeholders)");
         $stmt->execute($ids);
-        adminJson(['ok' => true, 'message' => count($ids) . ' blog(s) moved to Trash.']);
+        $syncResults = [];
+        foreach ($ids as $bid) {
+            $syncResults[] = cmsSyncRecord($pdo, 'blog', $bid);
+        }
+        adminJson(['ok' => true, 'message' => count($ids) . ' blog(s) moved to Trash.', 'sync' => $syncResults]);
     }
     adminJson(['ok' => false, 'message' => 'Unsupported bulk action.'], 422);
 }
@@ -174,12 +184,21 @@ if ($dupStmt->fetch()) {
 $faqsJson = json_encode($faqs, JSON_UNESCAPED_UNICODE);
 
 if ($id > 0) {
+    $prevStmt = $pdo->prepare('SELECT `slug`, `canonical_url` FROM `blogs` WHERE `id` = ? LIMIT 1');
+    $prevStmt->execute([$id]);
+    $prevRow = $prevStmt->fetch() ?: [];
+    $oldSlug = (string) ($prevRow['slug'] ?? '');
+    $existingCanon = trim((string) ($prevRow['canonical_url'] ?? ''));
+    $oldAutoCanon = cmsSyncCanonicalUrl(['slug' => $oldSlug]);
+    $newCanonical = ($existingCanon === '' || ($slug !== $oldSlug && rtrim($existingCanon, '/') === $oldAutoCanon))
+        ? cmsSyncCanonicalUrl(['slug' => $slug])
+        : $existingCanon;
     $stmt = $pdo->prepare(
         'UPDATE `blogs`
          SET `title` = ?, `slug` = ?, `category_id` = ?, `featured_image` = ?, `image_alt` = ?,
              `short_description` = ?, `content_html` = ?, `faq_heading` = ?, `faqs_json` = ?,
              `after_faq_html` = ?, `seo_title` = ?, `meta_description` = ?, `focus_keyword` = ?,
-             `status` = ?, `publish_date` = ?, `publish_time` = ?
+             `canonical_url` = ?, `status` = ?, `publish_date` = ?, `publish_time` = ?
          WHERE `id` = ? AND `deleted_at` IS NULL'
     );
     $stmt->execute([
@@ -187,23 +206,26 @@ if ($id > 0) {
         $shortDesc, $contentHtml, $faqHeading, $faqsJson,
         $afterFaqHtml !== '' ? $afterFaqHtml : null,
         $seoTitle !== '' ? $seoTitle : $title, $metaDesc, $focusKw,
-        $status, $pubDate, $pubTime, $id,
+        $newCanonical, $status, $pubDate, $pubTime, $id,
     ]);
-    adminJson(['ok' => true, 'id' => $id, 'slug' => $slug, 'message' => 'Blog updated successfully.']);
+    $sync = cmsSyncRecord($pdo, 'blog', $id, $oldSlug);
+    adminJson(['ok' => true, 'id' => $id, 'slug' => $slug, 'message' => 'Blog updated successfully.', 'sync' => $sync]);
 }
 
+$newCanonical = cmsSyncCanonicalUrl(['slug' => $slug]);
 $stmt = $pdo->prepare(
     'INSERT INTO `blogs`
-     (`title`, `slug`, `category_id`, `featured_image`, `image_alt`, `short_description`, `content_html`, `faq_heading`, `faqs_json`, `after_faq_html`, `seo_title`, `meta_description`, `focus_keyword`, `status`, `publish_date`, `publish_time`)
-     VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)'
+     (`title`, `slug`, `category_id`, `featured_image`, `image_alt`, `short_description`, `content_html`, `faq_heading`, `faqs_json`, `after_faq_html`, `seo_title`, `meta_description`, `focus_keyword`, `canonical_url`, `status`, `publish_date`, `publish_time`)
+     VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)'
 );
 $stmt->execute([
     $title, $slug, $categoryId, $featuredImg, $imageAlt,
     $shortDesc, $contentHtml, $faqHeading, $faqsJson,
     $afterFaqHtml !== '' ? $afterFaqHtml : null,
     $seoTitle !== '' ? $seoTitle : $title, $metaDesc, $focusKw,
-    $status, $pubDate, $pubTime,
+    $newCanonical, $status, $pubDate, $pubTime,
 ]);
 $newId = (int) $pdo->lastInsertId();
+$sync = cmsSyncRecord($pdo, 'blog', $newId);
 
-adminJson(['ok' => true, 'id' => $newId, 'slug' => $slug, 'message' => 'Blog created successfully.']);
+adminJson(['ok' => true, 'id' => $newId, 'slug' => $slug, 'message' => 'Blog created successfully.', 'sync' => $sync]);

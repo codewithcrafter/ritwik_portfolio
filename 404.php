@@ -23,9 +23,9 @@
           <h2 style="font-size:clamp(1.4rem, 3vw, 2rem);">Oops! This page wandered off our roadmap.</h2>
           <p style="max-width:500px;margin:6px auto 12px;">The link may have moved or the URL might have a typo. Let&rsquo;s get you back to exploring case studies and marketing services.</p>
           <div style="display:flex;flex-wrap:wrap;gap:14px;justify-content:center;">
-            <a href="index.php" class="btn btn-primary">Back to Home</a>
-            <a href="services.php" class="btn btn-outline">View Services</a>
-            <a href="contact.php" class="btn btn-secondary">Contact Ritwik</a>
+            <a href="./" class="btn btn-primary">Back to Home</a>
+            <a href="services" class="btn btn-outline">View Services</a>
+            <a href="contact" class="btn btn-secondary">Contact Ritwik</a>
           </div>
         </div>
       </div>
@@ -39,7 +39,7 @@
             <p class="cta-banner-desc">Start with a short conversation about where things stand today.</p>
           </div>
           <div class="cta-banner-actions">
-            <a href="https://wa.me/919289626986" target="_blank" rel="noopener noreferrer" class="btn btn-primary">
+            <a href="https://wa.me/918178501096" target="_blank" rel="noopener noreferrer" class="btn btn-primary">
               Book a Call
               <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
             </a>

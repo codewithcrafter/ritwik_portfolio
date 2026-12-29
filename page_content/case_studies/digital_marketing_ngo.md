@@ -51,7 +51,7 @@ The execution stayed practical - no elaborate creative rollout, no bloated ad se
 
 Real Meta Ads Manager performance proof showing 88,520 total reach for just ₹171.58 ad spend.
 
-[Get Social Media Marketing Consultation](https://ritwiksachdeva.in/social-media-marketing-consultant-in-delhi/)
+[Get Social Media Marketing Consultation](https://ritwiksachdeva.in/service/social-media-marketing-consultant-in-delhi)
 
 88,520
 
@@ -101,7 +101,7 @@ Meta Ads let NGOs run targeted, awareness-driven campaigns without large budgets
 
 If your NGO or nonprofit is struggling to get visibility for the work you do, a focused Meta Ads strategy can help - without requiring a large marketing budget. Contact us to talk about what an awareness campaign could look like for your organization.
 
-[Contact Us](https://ritwiksachdeva.in/contact-us/)
+[Contact Us](https://ritwiksachdeva.in/contact)
 
 ## Canonical URL
 

@@ -15,7 +15,7 @@ Turning social engagement into qualified leads and revenue.
 
 Ritwik Sachdeva is a social media marketing consultant in Delhi built around one idea: social media should be judged by leads, conversions, and revenue — not just likes and follower counts. This covers the full scope of social media marketing, from strategy and content to paid advertising and performance tracking, for businesses that want their social channels to be a real growth engine, not a side project.
 
-[Book a Consultation →](https://ritwiksachdeva.in/contact-us/)
+[Book a Consultation →](https://ritwiksachdeva.in/contact)
 
 ## Social Media Management vs. Social Media Advertising
 
@@ -145,7 +145,7 @@ Reached **88,520 people** with just **₹171.58 ad spend**
 **Objective:** Awareness
 **Cost Per Result:** ₹1.94
 
-[View Case Study →](https://ritwiksachdeva.in/case-study/ngo-meta-ads-case-study/)
+[View Case Study →](https://ritwiksachdeva.in/digital-marketing-case-study-for-ngo)
 
 ## Is Hiring an SMM Agency Worth It for Small Businesses?
 
@@ -207,7 +207,7 @@ Success can be measured through relevant metrics such as reach, engagement, lead
 
 If your social channels are getting engagement but not translating into leads or sales, that's usually the right starting point for a conversation. Get in touch with Ritwik Sachdeva to talk through your social media marketing strategy.
 
-[Book a Consultation](https://ritwiksachdeva.in/contact-us/)
+[Book a Consultation](https://ritwiksachdeva.in/contact)
 
 ## Canonical URL
 

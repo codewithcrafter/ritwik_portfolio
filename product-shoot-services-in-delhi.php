@@ -6,8 +6,9 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <?php $basePath = rtrim(str_replace(DIRECTORY_SEPARATOR, '/', dirname($_SERVER['SCRIPT_NAME'])), '/'); ?>
   <base href="<?= htmlspecialchars(($basePath === '' ? '' : $basePath) . '/', ENT_QUOTES, 'UTF-8') ?>">
-  <title>Product Photography &amp; Product Shoot Services in Delhi — Ritwik Sachdeva</title>
-  <meta name="description" content="Product images are often the single biggest factor in whether a listing converts — before a customer reads a description or a review, the photo has already shaped their first impression.">
+  <title>Product Shoot Services in Delhi</title>
+  <meta name="description" content="Product shoot services in Delhi for Amazon, Flipkart &amp; Shopify sellers. Ritwik Sachdeva delivers marketplace-ready photos. Book a free session today!">
+  <link rel="canonical" href="https://ritwiksachdeva.in/service/product-shoot-services-in-delhi">
   <meta property="og:title" content="Product Photography &amp; Product Shoot Services in Delhi — Ritwik Sachdeva">
   <meta property="og:description" content="Product images are often the single biggest factor in whether a listing converts — before a customer reads a description or a review, the photo has already shaped their first impression.">
   <meta property="og:type" content="website">
@@ -65,7 +66,7 @@
       <div class="cta-banner reveal">
         <p>Product images are often the single biggest factor in whether a listing converts — before a customer reads a description or a review, the photo has already shaped their first impression.</p>
         <p>Ritwik Sachdeva provides product photography and product shoot services in Delhi for D2C brands, garment manufacturers, wholesalers, and e-commerce sellers who need images built to perform on marketplaces, Shopify stores, and catalogs — not just look good in isolation.</p>
-        <a href="contact.php" class="btn btn-primary">Book a Consultation</a>
+        <a href="contact" class="btn btn-primary">Book a Consultation</a>
       </div>
       <div class="service-info reveal">
         <h3>Product Photography and Product Shoot Services in Delhi</h3>
@@ -247,6 +248,15 @@
             </div>
           </div>
         </div>
+        <div class="cta-banner reveal">
+          <div class="cta-banner-content">
+            <h3>Start Getting Product Photos That Actually Convert</h3>
+            <p>If your current product images aren't holding up on marketplaces or your Shopify store — inconsistent lighting, angles that don't match competitors, or shots that don't build trust — that's usually the right starting point for a conversation. Get in touch with Ritwik Sachdeva to talk through your product photography needs.</p>
+          </div>
+          <div class="cta-banner-actions">
+            <a href="contact" class="btn btn-primary">Book a Consultation</a>
+          </div>
+        </div>
       </div>
     </div>
   </section>
@@ -256,13 +266,13 @@
   <?php include __DIR__ . '/includes/footer.php'; ?>
 
   <aside class="floating-dock" aria-label="Quick Contact and Scroll Actions">
-    <a href="tel:9289626986" class="dock-btn dock-call" data-tooltip="Call" aria-label="Call Ritwik Sachdeva">
+    <a href="tel:8178501096" class="dock-btn dock-call" data-tooltip="Call" aria-label="Call Ritwik Sachdeva">
       <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
         <path
           d="M6.62 10.79a15.05 15.05 0 0 0 6.59 6.59l2.2-2.2a1 1 0 0 1 1.01-.24c1.12.37 2.33.57 3.58.57a1 1 0 0 1 1 1V20a1 1 0 0 1-1 1C10.61 21 3 13.39 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.46.57 3.58a1 1 0 0 1-.25 1.01l-2.2 2.2z" />
       </svg>
     </a>
-    <a href="https://wa.me/919289626986" target="_blank" rel="noopener noreferrer" class="dock-btn dock-whatsapp"
+    <a href="https://wa.me/918178501096" target="_blank" rel="noopener noreferrer" class="dock-btn dock-whatsapp"
       data-tooltip="WhatsApp" aria-label="Chat on WhatsApp">
       <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
         <path

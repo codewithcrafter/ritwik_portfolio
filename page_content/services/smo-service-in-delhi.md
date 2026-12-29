@@ -15,7 +15,7 @@ Ritwik Sachdeva provides social media optimization (SMO) services in Delhi for b
 
 This is different from running paid social ads: SMO is the ongoing work of optimizing profiles, content, and engagement so a brand's social presence builds real, organic momentum over time.
 
-[Book a Consultation](https://ritwiksachdeva.in/contact-us/)
+[Book a Consultation](https://ritwiksachdeva.in/contact)
 
 ## What SMO Actually Means (And How It’s Different From SMM)
 
@@ -149,7 +149,7 @@ Profile and branding fixes show up immediately; engagement improvements typicall
 
 If your social profiles look active but aren't driving real trust or organic reach, that's usually the right starting point for a conversation. Get in touch with Ritwik Sachdeva to talk through your social media optimization strategy.
 
-[Book a Consultation](https://ritwiksachdeva.in/contact-us/)
+[Book a Consultation](https://ritwiksachdeva.in/contact)
 
 Scroll to Top
 

@@ -6,8 +6,9 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <?php $basePath = rtrim(str_replace(DIRECTORY_SEPARATOR, '/', dirname($_SERVER['SCRIPT_NAME'])), '/'); ?>
   <base href="<?= htmlspecialchars(($basePath === '' ? '' : $basePath) . '/', ENT_QUOTES, 'UTF-8') ?>">
-  <title>Website Designer in Delhi | Web Development Services — Ritwik Sachdeva</title>
-  <meta name="description" content="Custom web design solutions that turn website visitors into paying clients.">
+  <title>Website Designer in Delhi</title>
+  <meta name="description" content="Looking for a website designer in Delhi? Ritwik Sachdeva builds fast, SEO-friendly websites that turn visitors into customers. Get a free consultation today!">
+  <link rel="canonical" href="https://ritwiksachdeva.in/service/website-designer-in-delhi">
   <meta property="og:title" content="Website Designer in Delhi | Web Development Services — Ritwik Sachdeva">
   <meta property="og:description" content="Custom web design solutions that turn website visitors into paying clients.">
   <meta property="og:type" content="website">
@@ -64,7 +65,7 @@
         </div>
         <div class="cta-banner reveal">
           <p>Ritwik Sachdeva designs and develops websites in Delhi that are built to do more than look good — every layout, page structure, and CTA placement is planned with conversion and SEO in mind from the start, not added on afterward. This is web design built by someone who also works across SEO, PPC, and digital marketing strategy — so the site isn't just handed off looking finished; it's built to actually perform once it's live.</p>
-          <a href="contact.php" class="btn btn-primary">Book a Consultation</a>
+          <a href="contact" class="btn btn-primary">Book a Consultation</a>
         </div>
         <div class="service-info reveal">
           <h2>Website Designer in Delhi</h2>
@@ -288,7 +289,7 @@
             <p>If your current website looks fine but isn't generating leads, or it was never really built with SEO or conversions in mind, that's usually the right starting point for a conversation. Get in touch with Ritwik Sachdeva to talk through your web design and development needs.</p>
           </div>
           <div class="cta-banner-actions">
-            <a href="contact.php" class="btn btn-primary">Book a Consultation</a>
+            <a href="contact" class="btn btn-primary">Book a Consultation</a>
           </div>
         </div>
       </div>
@@ -298,13 +299,13 @@
   <?php include __DIR__ . '/includes/footer.php'; ?>
 
   <aside class="floating-dock" aria-label="Quick Contact and Scroll Actions">
-    <a href="tel:9289626986" class="dock-btn dock-call" data-tooltip="Call" aria-label="Call Ritwik Sachdeva">
+    <a href="tel:8178501096" class="dock-btn dock-call" data-tooltip="Call" aria-label="Call Ritwik Sachdeva">
       <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
         <path
           d="M6.62 10.79a15.05 15.05 0 0 0 6.59 6.59l2.2-2.2a1 1 0 0 1 1.01-.24c1.12.37 2.33.57 3.58.57a1 1 0 0 1 1 1V20a1 1 0 0 1-1 1C10.61 21 3 13.39 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.46.57 3.58a1 1 0 0 1-.25 1.01l-2.2 2.2z" />
       </svg>
     </a>
-    <a href="https://wa.me/919289626986" target="_blank" rel="noopener noreferrer" class="dock-btn dock-whatsapp"
+    <a href="https://wa.me/918178501096" target="_blank" rel="noopener noreferrer" class="dock-btn dock-whatsapp"
       data-tooltip="WhatsApp" aria-label="Chat on WhatsApp">
       <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
         <path

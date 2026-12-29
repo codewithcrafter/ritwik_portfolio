@@ -6,8 +6,9 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <?php $basePath = rtrim(str_replace(DIRECTORY_SEPARATOR, '/', dirname($_SERVER['SCRIPT_NAME'])), '/'); ?>
   <base href="<?= htmlspecialchars(($basePath === '' ? '' : $basePath) . '/', ENT_QUOTES, 'UTF-8') ?>">
-  <title>PPC Expert in Delhi | Google Ads Consultant Delhi — Ritwik Sachdeva</title>
-  <meta name="description" content="Ritwik Sachdeva works as a PPC expert and Google Ads consultant for businesses across Delhi that want paid search to be judged by cost per acquisition and revenue, not just clicks and impressions. This covers Google Search, Shopping, Display, and YouTube advertising, along with the account structure and tracking work that determines whether a campaign can actually be optimized in the first place.">
+  <title>PPC Expert in Delhi</title>
+  <meta name="description" content="Hire a PPC expert in Delhi for Google Ads &amp; Shopping campaigns focused on ROAS and scalable lead generation. Ritwik Sachdeva. Book a free consultation!">
+  <link rel="canonical" href="https://ritwiksachdeva.in/service/ppc-expert-in-delhi">
   <meta property="og:title" content="PPC Expert in Delhi | Google Ads Consultant Delhi — Ritwik Sachdeva">
   <meta property="og:description" content="Ritwik Sachdeva works as a PPC expert and Google Ads consultant for businesses across Delhi that want paid search to be judged by cost per acquisition and revenue, not just clicks and impressions. This covers Google Search, Shopping, Display, and YouTube advertising, along with the account structure and tracking work that determines whether a campaign can actually be optimized in the first place.">
   <meta property="og:type" content="website">
@@ -60,11 +61,12 @@
     <section id="campaign-planning" class="service-showcase-band bg-white">
           <div class="container">
             <div class="section-heading reveal">
+              <p>Maximizing return on ad spend (ROAS) and lowering acquisition costs through data-driven Google Ads management built for scalable lead generation, not just campaign activity.</p>
               <h2>PPC Expert in Delhi | Google Ads Consultant Delhi — Ritwik Sachdeva</h2>
             </div>
             <div class="cta-banner reveal">
               <p>Ritwik Sachdeva works as a PPC expert and Google Ads consultant for businesses across Delhi that want paid search to be judged by cost per acquisition and revenue, not just clicks and impressions. This covers Google Search, Shopping, Display, and YouTube advertising, along with the account structure and tracking work that determines whether a campaign can actually be optimized in the first place.</p>
-              <a href="contact.php" class="btn btn-primary">Book a Consultation</a>
+              <a href="contact" class="btn btn-primary">Book a Consultation</a>
             </div>
     
             <div class="service-info reveal">
@@ -233,6 +235,15 @@
                 </div>
               </div>
             </div>
+            <div class="cta-banner reveal">
+              <div class="cta-banner-content">
+                <h3>Start Getting Better Returns From Google Ads</h3>
+                <p>If your campaigns are generating clicks but not qualified leads, or your cost per acquisition keeps creeping up without a clear reason, that's usually the right starting point for a conversation. Get in touch with Ritwik Sachdeva to talk through your PPC and Google Ads strategy.</p>
+              </div>
+              <div class="cta-banner-actions">
+                <a href="contact" class="btn btn-primary">Book a Consultation</a>
+              </div>
+            </div>
           </div>
         </section>
   </main>
@@ -241,13 +252,13 @@
   <?php include __DIR__ . '/includes/footer.php'; ?>
 
   <aside class="floating-dock" aria-label="Quick Contact and Scroll Actions">
-    <a href="tel:9289626986" class="dock-btn dock-call" data-tooltip="Call" aria-label="Call Ritwik Sachdeva">
+    <a href="tel:8178501096" class="dock-btn dock-call" data-tooltip="Call" aria-label="Call Ritwik Sachdeva">
       <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
         <path
           d="M6.62 10.79a15.05 15.05 0 0 0 6.59 6.59l2.2-2.2a1 1 0 0 1 1.01-.24c1.12.37 2.33.57 3.58.57a1 1 0 0 1 1 1V20a1 1 0 0 1-1 1C10.61 21 3 13.39 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.46.57 3.58a1 1 0 0 1-.25 1.01l-2.2 2.2z" />
       </svg>
     </a>
-    <a href="https://wa.me/919289626986" target="_blank" rel="noopener noreferrer" class="dock-btn dock-whatsapp"
+    <a href="https://wa.me/918178501096" target="_blank" rel="noopener noreferrer" class="dock-btn dock-whatsapp"
       data-tooltip="WhatsApp" aria-label="Chat on WhatsApp">
       <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
         <path

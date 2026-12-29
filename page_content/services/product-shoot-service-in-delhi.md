@@ -15,7 +15,7 @@ Product images are often the single biggest factor in whether a listing converts
 
 Ritwik Sachdeva provides product photography and product shoot services in Delhi for D2C brands, garment manufacturers, wholesalers, and e-commerce sellers who need images built to perform on marketplaces, Shopify stores, and catalogs — not just look good in isolation.
 
-[Book a Consultation](https://ritwiksachdeva.in/contact-us/)
+[Book a Consultation](https://ritwiksachdeva.in/contact)
 
 ## Types of Product Shoots
 
@@ -179,7 +179,7 @@ Turnaround depends on shoot volume and retouching complexity, and is confirmed u
 
 If your current product images aren't holding up on marketplaces or your Shopify store — inconsistent lighting, angles that don't match competitors, or shots that don't build trust — that's usually the right starting point for a conversation. Get in touch with Ritwik Sachdeva to talk through your product photography needs.
 
-[Book a Consultation](https://ritwiksachdeva.in/contact-us/)
+[Book a Consultation](https://ritwiksachdeva.in/contact)
 
 Scroll to Top
 

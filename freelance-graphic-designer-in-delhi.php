@@ -6,9 +6,10 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <?php $basePath = rtrim(str_replace(DIRECTORY_SEPARATOR, '/', dirname($_SERVER['SCRIPT_NAME'])), '/'); ?>
   <base href="<?= htmlspecialchars(($basePath === '' ? '' : $basePath) . '/', ENT_QUOTES, 'UTF-8') ?>">
-  <title>Freelance Graphic Designer &amp; Branding Design Consultant in Delhi &mdash; Ritwik Sachdeva</title>
+  <title>Freelance Graphic Designer in Delhi</title>
   <meta name="description"
     content="Ritwik Sachdeva works as a freelance graphic designer and branding design consultant in Delhi, building brand identities that hold together across every touchpoint — logo, business card, social media creative, and pitch deck all pulling from the same visual system instead of looking like they were designed by different people at different times.">
+  <link rel="canonical" href="https://ritwiksachdeva.in/service/freelance-graphic-designer-in-delhi">
   <meta property="og:title" content="Freelance Graphic Designer &amp; Branding Design Consultant in Delhi &mdash; Ritwik Sachdeva">
   <meta property="og:description"
     content="Ritwik Sachdeva works as a freelance graphic designer and branding design consultant in Delhi, building brand identities that hold together across every touchpoint — logo, business card, social media creative, and pitch deck all pulling from the same visual system instead of looking like they were designed by different people at different times.">
@@ -67,7 +68,7 @@
         </div>
         <div class="cta-banner reveal">
           <div><p>Ritwik Sachdeva works as a freelance graphic designer and branding design consultant in Delhi, building brand identities that hold together across every touchpoint — logo, business card, social media creative, and pitch deck all pulling from the same visual system instead of looking like they were designed by different people at different times.</p></div>
-          <a href="contact.php" class="btn btn-primary">Book a Consultation <span aria-hidden="true">→</span></a>
+          <a href="contact" class="btn btn-primary">Book a Consultation <span aria-hidden="true">→</span></a>
         </div>
       </div>
     </section>
@@ -273,13 +274,13 @@
   <?php include __DIR__ . '/includes/footer.php'; ?>
 
   <aside class="floating-dock" aria-label="Quick Contact and Scroll Actions">
-    <a href="tel:9289626986" class="dock-btn dock-call" data-tooltip="Call" aria-label="Call Ritwik Sachdeva">
+    <a href="tel:8178501096" class="dock-btn dock-call" data-tooltip="Call" aria-label="Call Ritwik Sachdeva">
       <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
         <path
           d="M6.62 10.79a15.05 15.05 0 0 0 6.59 6.59l2.2-2.2a1 1 0 0 1 1.01-.24c1.12.37 2.33.57 3.58.57a1 1 0 0 1 1 1V20a1 1 0 0 1-1 1C10.61 21 3 13.39 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.46.57 3.58a1 1 0 0 1-.25 1.01l-2.2 2.2z" />
       </svg>
     </a>
-    <a href="https://wa.me/919289626986" target="_blank" rel="noopener noreferrer" class="dock-btn dock-whatsapp"
+    <a href="https://wa.me/918178501096" target="_blank" rel="noopener noreferrer" class="dock-btn dock-whatsapp"
       data-tooltip="WhatsApp" aria-label="Chat on WhatsApp">
       <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
         <path

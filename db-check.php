@@ -84,7 +84,7 @@ $esc = static fn($v) => htmlspecialchars((string) $v, ENT_QUOTES, 'UTF-8');
       <li>If your MySQL user/password differs from <code>root</code> / empty password, update <code>includes/db.php</code>.</li>
     </ol>
 <?php endif; ?>
-    <p style="margin-top:20px;"><a href="index.php" style="color:#315B55;font-weight:600;">&larr; Back to Homepage</a></p>
+    <p style="margin-top:20px;"><a href="./" style="color:#315B55;font-weight:600;">&larr; Back to Homepage</a></p>
   </div>
 </body>
 </html>

@@ -98,7 +98,7 @@ $metaDesc = $firstCs
     <section class="page-banner">
       <div class="container">
         <nav class="breadcrumb" aria-label="Breadcrumb">
-          <a href="index.php">Home</a> <span>/</span> <span>Case Studies</span>
+          <a href="./">Home</a> <span>/</span> <span>Case Studies</span>
         </nav>
         <div class="page-banner-inner">
           <div>

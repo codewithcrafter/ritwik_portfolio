@@ -98,7 +98,7 @@ $metaDesc = ($firstBlog && trim((string) ($firstBlog['short_description'] ?? '')
     <section class="page-banner">
       <div class="container">
         <nav class="breadcrumb" aria-label="Breadcrumb">
-          <a href="index.php">Home</a> <span>/</span> <span>Blogs</span>
+          <a href="./">Home</a> <span>/</span> <span>Blogs</span>
         </nav>
         <div class="page-banner-inner">
           <div>

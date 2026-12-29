@@ -15,7 +15,7 @@ Driving sustainable organic traffic and first-page Google rankings through data-
 
 Ritwik Sachdeva works as an SEO consultant and specialist for businesses in Delhi that need organic search to actually produce something — rankings that hold up after a Google core update, not just a short-term bump. The work covers organic search marketing strategy end to end: technical SEO and auditing, on-page and off-page structure, and increasingly, how a site shows up in AI Overviews and generative search results, not just the traditional 10 blue links.
 
-[Book a Consultation →](https://ritwiksachdeva.in/contact-us/)
+[Book a Consultation →](https://ritwiksachdeva.in/contact)
 
 ## Technical SEO & Auditing
 
@@ -153,7 +153,7 @@ Services can include technical SEO audits, on-page optimization, keyword and sea
 
 If your organic traffic has plateaued, your rankings dropped after a core update, or your site barely shows up in AI Overviews, that's usually the right starting point for a conversation. Get in touch with Ritwik Sachdeva to talk through your SEO strategy.
 
-[Book a Consultation](https://ritwiksachdeva.in/contact-us/)
+[Book a Consultation](https://ritwiksachdeva.in/contact)
 
 ## Canonical URL
 

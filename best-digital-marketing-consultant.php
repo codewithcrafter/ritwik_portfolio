@@ -6,8 +6,9 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <?php $basePath = rtrim(str_replace(DIRECTORY_SEPARATOR, '/', dirname($_SERVER['SCRIPT_NAME'])), '/'); ?>
   <base href="<?= htmlspecialchars(($basePath === '' ? '' : $basePath) . '/', ENT_QUOTES, 'UTF-8') ?>">
-  <title>Best Marketing Consultant in Delhi | Ritwik Sachdeva</title>
-  <meta name="description" content="Ritwik Sachdeva is a performance-focused best digital marketing consultant based in Delhi, helping brands grow through strategic SEO, social media marketing, and paid advertising.">
+  <title>Delhi’s Most Trusted &amp; Best Digital Marketing Consultant</title>
+  <meta name="description" content="Looking for the best digital marketing consultant in Delhi? Ritwik Sachdeva delivers data-driven SEO, PPC &amp; social media strategies. Book a free consultation">
+  <link rel="canonical" href="https://ritwiksachdeva.in/service/best-digital-marketing-consultant">
   <meta property="og:title" content="Best Marketing Consultant in Delhi | Ritwik Sachdeva">
   <meta property="og:description" content="Ritwik Sachdeva is a performance-focused best digital marketing consultant based in Delhi, helping brands grow through strategic SEO, social media marketing, and paid advertising.">
   <meta property="og:type" content="website">
@@ -68,7 +69,7 @@
             <h1>THE BEST<br>MARKETING<br>CONSULTANT IN<br>DELHI</h1>
             <p>Ritwik Sachdeva is a performance-focused best digital marketing consultant based in Delhi, helping brands grow through strategic SEO, social media marketing, and paid advertising.</p>
             <p>With a deep understanding of audience behavior and data-driven marketing, Ritwik creates campaigns that increase visibility, generate quality leads, and deliver measurable results not just impressions. Every strategy is customized, transparent, and aligned with business goals, making him a trusted choice for startups, entrepreneurs, and growing brands looking for real digital growth.</p>
-            <p>Ritwik Sachdeva - best digital marketing consultant in Delhi</p>
+            <p>Ritwik Sachdeva Digital Marketing Consultant</p>
             <h2>Ritwik Sachdeva</h2>
             <p>Digital Marketing Consultant</p>
           </div>
@@ -234,28 +235,6 @@
             <p>Clients value his transparent communication and realistic growth approach over unrealistic marketing promises.</p>
           </article>
         </div>
-        <div class="home-results-grid" style="margin-top:24px;">
-          <article class="home-result-card reveal">
-            <h3>01</h3><h4>Who He Is</h4>
-            <p>Ritwik Sachdeva is a results-driven marketing consultant with strong experience in helping businesses grow through smart, practical strategies.</p>
-          </article>
-          <article class="home-result-card reveal">
-            <h3>02</h3><h4>Why He Stands Out</h4>
-            <p>He creates tailored marketing strategies based on the unique goals and challenges of each business, instead of using generic plans.</p>
-          </article>
-          <article class="home-result-card reveal">
-            <h3>03</h3><h4>Expertise</h4>
-            <p>Digital marketing, brand strategy, lead generation, performance marketing, and funnel optimization — end to end.</p>
-          </article>
-          <article class="home-result-card reveal">
-            <h3>04</h3><h4>Client Benefit</h4>
-            <p>He helps businesses identify gaps in their marketing, improve efficiency, and reduce unnecessary spend.</p>
-          </article>
-          <article class="home-result-card reveal">
-            <h3>05</h3><h4>Client Trust</h4>
-            <p>Clients value his transparent communication and realistic growth approach over unrealistic marketing promises.</p>
-          </article>
-        </div>
       </div>
     </section>
 
@@ -263,7 +242,7 @@
       <div class="container">
         <div class="compact-form-card contact-form-wrapper reveal">
           <div class="contact-form-header">
-            <h2><a href="contact.php">Schedule Your Free Strategy Call Today</a></h2>
+            <h2><a href="contact">Schedule Your Free Strategy Call Today</a></h2>
             <p class="contact-form-intro">Book a 1-on-1 strategy call with Ritwik Sachdeva to identify growth opportunities, fix leaks in your marketing funnel, and create a clear action plan focused on ROI.</p>
           </div>
           <form id="consultant-contact-form" data-portfolio-form="main" novalidate>
@@ -301,13 +280,13 @@
   <?php include __DIR__ . '/includes/footer.php'; ?>
 
   <aside class="floating-dock" aria-label="Quick Contact and Scroll Actions">
-    <a href="tel:9289626986" class="dock-btn dock-call" data-tooltip="Call" aria-label="Call Ritwik Sachdeva">
+    <a href="tel:8178501096" class="dock-btn dock-call" data-tooltip="Call" aria-label="Call Ritwik Sachdeva">
       <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
         <path
           d="M6.62 10.79a15.05 15.05 0 0 0 6.59 6.59l2.2-2.2a1 1 0 0 1 1.01-.24c1.12.37 2.33.57 3.58.57a1 1 0 0 1 1 1V20a1 1 0 0 1-1 1C10.61 21 3 13.39 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.46.57 3.58a1 1 0 0 1-.25 1.01l-2.2 2.2z" />
       </svg>
     </a>
-    <a href="https://wa.me/919289626986" target="_blank" rel="noopener noreferrer" class="dock-btn dock-whatsapp"
+    <a href="https://wa.me/918178501096" target="_blank" rel="noopener noreferrer" class="dock-btn dock-whatsapp"
       data-tooltip="WhatsApp" aria-label="Chat on WhatsApp">
       <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
         <path

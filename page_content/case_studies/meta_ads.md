@@ -13,7 +13,7 @@ Case Study • Education & Coaching • By Ritwik Sachdeva
 
 # Meta Ads Case Study for Education: 338 Messaging Conversations at ₹12.26 Each
 
-[View More Case Studies](https://ritwiksachdeva.in/case-study/ngo-meta-ads-case-study/)
+[View More Case Studies](https://ritwiksachdeva.in/digital-marketing-case-study-for-ngo)
 
 Figure 1: Campaign performance tracking metrics and daily conversation trends.
 
@@ -132,7 +132,7 @@ The core approach — Messaging objective, local targeting, conversation-focused
 
 If your coaching institute or education business is relying on organic reach alone and getting inconsistent enquiries, a focused Meta Ads campaign built around conversations — not just visibility — can change that.
 
-[Contact Us](https://ritwiksachdeva.in/contact-us/)
+[Contact Us](https://ritwiksachdeva.in/contact)
 
 Scroll to Top
 

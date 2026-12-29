@@ -67,6 +67,12 @@ ErrorDocument 404 /ritwik_portfolio/404.php
     RewriteCond %{REQUEST_FILENAME} !-f
     RewriteCond %{REQUEST_FILENAME}.php -f
     RewriteRule ^([A-Za-z0-9_-]+)$ $1.php [L,QSA]
+
+    # 6. Dynamic root-level fallback for published CMS blogs and case studies
+    RewriteCond %{REQUEST_FILENAME} !-d
+    RewriteCond %{REQUEST_FILENAME} !-f
+    RewriteCond %{REQUEST_FILENAME}.php !-f
+    RewriteRule ^([a-z0-9-]+)$ slug-router.php?slug=$1 [L,QSA]
 </IfModule>
 
 <FilesMatch "\.(sql|bak)$">

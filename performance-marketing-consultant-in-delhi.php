@@ -6,8 +6,9 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <?php $basePath = rtrim(str_replace(DIRECTORY_SEPARATOR, '/', dirname($_SERVER['SCRIPT_NAME'])), '/'); ?>
   <base href="<?= htmlspecialchars(($basePath === '' ? '' : $basePath) . '/', ENT_QUOTES, 'UTF-8') ?>">
-  <title>Performance Marketing Consultant &amp; Agency in Delhi — Ritwik Sachdeva</title>
-  <meta name="description" content="Ritwik Sachdeva works as a performance marketing consultant in Delhi for D2C brands, B2B companies, and service businesses that want paid media judged by CAC, ROAS, and actual revenue — not impressions or reach. This covers strategy, media buying, and the tracking infrastructure behind it, across Meta, Google, LinkedIn, and beyond.">
+  <title>Performance Marketing Consultant in Delhi</title>
+  <meta name="description" content="Hire a performance marketing consultant in Delhi for ROI-focused Google Ads &amp; Meta Ads campaigns. Ritwik Sachdeva. Book a free consultation today!">
+  <link rel="canonical" href="https://ritwiksachdeva.in/service/performance-marketing-consultant-in-delhi">
   <meta property="og:title" content="Performance Marketing Consultant &amp; Agency in Delhi — Ritwik Sachdeva">
   <meta property="og:description" content="Ritwik Sachdeva works as a performance marketing consultant in Delhi for D2C brands, B2B companies, and service businesses that want paid media judged by CAC, ROAS, and actual revenue — not impressions or reach. This covers strategy, media buying, and the tracking infrastructure behind it, across Meta, Google, LinkedIn, and beyond.">
   <meta property="og:type" content="website">
@@ -45,7 +46,7 @@
             </div>
             <div class="cta-banner reveal">
               <p>Ritwik Sachdeva works as a performance marketing consultant in Delhi for D2C brands, B2B companies, and service businesses that want paid media judged by CAC, ROAS, and actual revenue — not impressions or reach. This covers strategy, media buying, and the tracking infrastructure behind it, across Meta, Google, LinkedIn, and beyond.</p>
-              <a href="contact.php" class="btn btn-primary">Book a Consultation</a>
+              <a href="contact" class="btn btn-primary">Book a Consultation</a>
             </div>
     
             <div class="service-info reveal">
@@ -123,6 +124,15 @@
                 <div class="faq-item reveal"><button type="button" class="faq-trigger" aria-expanded="false" aria-controls="performance-faq-panel-10"><span>How does ROI-driven performance marketing reduce wasted ad spend?</span><span class="faq-chevron">⌄</span></button><div id="performance-faq-panel-10" class="faq-panel" aria-hidden="true"><div class="faq-panel-inner"><p>By continuously testing campaigns, audiences, creative, landing pages, bidding strategies, and tracking signals, underperforming spend can be identified and cut while stronger campaigns are scaled.</p></div></div></div>
               </div>
             </div>
+            <div class="cta-banner reveal">
+              <div class="cta-banner-content">
+                <h3>Start Getting Measurable Returns From Your Ad Spend</h3>
+                <p>If your campaigns are burning budget without a clear read on CAC or ROAS, that's usually the right starting point for a conversation. Get in touch with Ritwik Sachdeva to talk through your performance marketing strategy.</p>
+              </div>
+              <div class="cta-banner-actions">
+                <a href="contact" class="btn btn-primary">Book a Consultation</a>
+              </div>
+            </div>
           </div>
         </section>
   </main>
@@ -131,13 +141,13 @@
   <?php include __DIR__ . '/includes/footer.php'; ?>
 
   <aside class="floating-dock" aria-label="Quick Contact and Scroll Actions">
-    <a href="tel:9289626986" class="dock-btn dock-call" data-tooltip="Call" aria-label="Call Ritwik Sachdeva">
+    <a href="tel:8178501096" class="dock-btn dock-call" data-tooltip="Call" aria-label="Call Ritwik Sachdeva">
       <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
         <path
           d="M6.62 10.79a15.05 15.05 0 0 0 6.59 6.59l2.2-2.2a1 1 0 0 1 1.01-.24c1.12.37 2.33.57 3.58.57a1 1 0 0 1 1 1V20a1 1 0 0 1-1 1C10.61 21 3 13.39 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.46.57 3.58a1 1 0 0 1-.25 1.01l-2.2 2.2z" />
       </svg>
     </a>
-    <a href="https://wa.me/919289626986" target="_blank" rel="noopener noreferrer" class="dock-btn dock-whatsapp"
+    <a href="https://wa.me/918178501096" target="_blank" rel="noopener noreferrer" class="dock-btn dock-whatsapp"
       data-tooltip="WhatsApp" aria-label="Chat on WhatsApp">
       <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
         <path

@@ -98,7 +98,7 @@ $csrf = getCsrfToken();
           </div>
           <div class="form-group">
             <label class="form-label" for="setup-email">Admin Email *</label>
-            <input type="email" id="setup-email" name="email" class="form-control" placeholder="Info@ritwiksachdeva.in" value="<?= adminEsc($_POST['email'] ?? '') ?>" required>
+            <input type="email" id="setup-email" name="email" class="form-control" placeholder="work@ritwiksachdeva.in" value="<?= adminEsc($_POST['email'] ?? '') ?>" required>
           </div>
           <div class="form-group">
             <label class="form-label" for="setup-pw">Password (min 8 characters) *</label>

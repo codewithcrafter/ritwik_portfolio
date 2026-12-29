@@ -6,7 +6,8 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Contact Ritwik Sachdeva | Let&rsquo;s Grow Your Brand</title>
   <meta name="description"
-    content="Contact Marketing Consultant Ritwik Sachdeva by phone, email, Instagram, or consulting inquiry form. Phone: 9289626986, Email: ritwiksachdeva47@gmail.com.">
+    content="Have a question, a project in mind, or want a second opinion on your current strategy? Reach out directly or send a message below.">
+  <link rel="canonical" href="https://ritwiksachdeva.in/contact">
   <meta property="og:title" content="Contact Ritwik Sachdeva | Marketing Consultant">
   <meta property="og:description"
     content="Get in touch with Ritwik Sachdeva to discuss brand strategy, digital marketing, or upcoming campaign goals.">
@@ -53,7 +54,7 @@
     <section class="section-pad">
       <div class="container">
         <div class="contact-cards-grid">
-          <a href="tel:9289626986" class="contact-info-card contact-card-link reveal">
+          <a href="tel:8178501096" class="contact-info-card contact-card-link reveal">
             <div class="contact-icon-wrap" aria-hidden="true">
               <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
                 stroke-linecap="round" stroke-linejoin="round">
@@ -63,11 +64,11 @@
             </div>
             <div class="contact-card-body">
               <h2 class="contact-card-title">Call</h2>
-              <p class="contact-card-value">9289626986</p>
+              <p class="contact-card-value">8178501096</p>
             </div>
           </a>
 
-          <a href="https://wa.me/919289626986" target="_blank" rel="noopener noreferrer"
+          <a href="https://wa.me/918178501096" target="_blank" rel="noopener noreferrer"
             class="contact-info-card contact-card-link reveal">
             <div class="contact-icon-wrap" aria-hidden="true">
               <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
@@ -84,7 +85,7 @@
             </div>
           </a>
 
-          <a href="mailto:Info@ritwiksachdeva.in" class="contact-info-card contact-card-link reveal">
+          <a href="mailto:work@ritwiksachdeva.in" class="contact-info-card contact-card-link reveal">
             <div class="contact-icon-wrap" aria-hidden="true">
               <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
                 stroke-linecap="round" stroke-linejoin="round">
@@ -94,7 +95,7 @@
             </div>
             <div class="contact-card-body">
               <h2 class="contact-card-title">Email</h2>
-              <p class="contact-card-value contact-card-email">Info@ritwiksachdeva.in</p>
+              <p class="contact-card-value contact-card-email">work@ritwiksachdeva.in</p>
             </div>
           </a>
 
@@ -109,6 +110,11 @@
             <div class="contact-card-body">
               <h2 class="contact-card-title">Location</h2>
               <p class="contact-card-value">Delhi, India</p>
+              <p class="contact-social-inline">
+                <a href="https://www.facebook.com/profile.php?id=61571461323750" target="_blank" rel="noopener noreferrer">Facebook</a>
+                <a href="https://www.instagram.com/ritwik_sachdeva_official/" target="_blank" rel="noopener noreferrer">Instagram</a>
+                <a href="https://www.linkedin.com/in/ritwik-sachdeva-3595081ba/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+              </p>
             </div>
           </div>
         </div>
@@ -122,7 +128,6 @@
           <div class="contact-form-header">
             <h2>Send a Message</h2>
             <p class="contact-form-intro">Fill this in and Ritwik's team will get back to you shortly.</p>
-            <p class="contact-form-note">Text Text Text</p>
           </div>
 
           <form id="main-contact-form" data-portfolio-form="main" novalidate>
@@ -162,18 +167,8 @@
       <div class="container">
         <div class="cta-banner reveal">
           <div class="cta-banner-content">
-            <h2>Want to Talk About Your Marketing?</h2>
-            <p class="cta-banner-desc">Start with a short conversation about where things stand today.</p>
-          </div>
-          <div class="cta-banner-actions">
-            <a href="https://wa.me/919289626986" target="_blank" rel="noopener noreferrer" class="btn btn-primary">
-              Book a Call
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
-                stroke-linejoin="round" aria-hidden="true">
-                <path d="M5 12h14" />
-                <path d="m12 5 7 7-7 7" />
-              </svg>
-            </a>
+            <p>Book a Call with Ritwik Sachdeva | <a href="https://wa.me/918178501096" target="_blank" rel="noopener noreferrer">WhatsApp</a> | <a href="tel:8178501096">Call</a></p>
+            <p>Book a Call with Ritwik Sachdeva | <a href="https://wa.me/918178501096" target="_blank" rel="noopener noreferrer">💬 WhatsApp</a> | <a href="tel:8178501096">📞 Call</a></p>
           </div>
         </div>
       </div>
@@ -184,13 +179,13 @@
   <?php include __DIR__ . '/includes/footer.php'; ?>
 
   <aside class="floating-dock" aria-label="Quick Contact and Scroll Actions">
-    <a href="tel:9289626986" class="dock-btn dock-call" data-tooltip="Call" aria-label="Call Ritwik Sachdeva">
+    <a href="tel:8178501096" class="dock-btn dock-call" data-tooltip="Call" aria-label="Call Ritwik Sachdeva">
       <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
         <path
           d="M6.62 10.79a15.05 15.05 0 0 0 6.59 6.59l2.2-2.2a1 1 0 0 1 1.01-.24c1.12.37 2.33.57 3.58.57a1 1 0 0 1 1 1V20a1 1 0 0 1-1 1C10.61 21 3 13.39 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.46.57 3.58a1 1 0 0 1-.25 1.01l-2.2 2.2z" />
       </svg>
     </a>
-    <a href="https://wa.me/919289626986" target="_blank" rel="noopener noreferrer" class="dock-btn dock-whatsapp"
+    <a href="https://wa.me/918178501096" target="_blank" rel="noopener noreferrer" class="dock-btn dock-whatsapp"
       data-tooltip="WhatsApp" aria-label="Chat on WhatsApp">
       <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
         <path

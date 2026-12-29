@@ -1,5 +1,6 @@
 <?php
 require_once dirname(__DIR__) . '/includes/auth.php';
+require_once dirname(__DIR__, 2) . '/includes/content_sync.php';
 $user = requireAdminAuth(true);
 $pdo = adminPdo();
 
@@ -57,9 +58,11 @@ adminRequirePostWithCsrf($input);
 $action = (string) ($input['action'] ?? 'save');
 
 if ($action === 'soft_delete') {
+    $csId = (int) ($input['id'] ?? 0);
     $pdo->prepare('UPDATE `case_studies` SET `deleted_at` = NOW() WHERE `id` = ? AND `deleted_at` IS NULL')
-        ->execute([(int) ($input['id'] ?? 0)]);
-    adminJson(['ok' => true, 'message' => 'Case study moved to Trash.']);
+        ->execute([$csId]);
+    $sync = cmsSyncRecord($pdo, 'case_study', $csId);
+    adminJson(['ok' => true, 'message' => 'Case study moved to Trash.', 'sync' => $sync]);
 }
 
 if ($action === 'duplicate') {
@@ -161,13 +164,22 @@ if ($dup->fetch()) {
 }
 
 if ($id > 0) {
+    $prevStmt = $pdo->prepare('SELECT `slug`, `canonical_url` FROM `case_studies` WHERE `id` = ? LIMIT 1');
+    $prevStmt->execute([$id]);
+    $prevRow = $prevStmt->fetch() ?: [];
+    $oldSlug = (string) ($prevRow['slug'] ?? '');
+    $existingCanon = trim((string) ($prevRow['canonical_url'] ?? ''));
+    $oldAutoCanon = cmsSyncCanonicalUrl(['slug' => $oldSlug]);
+    $newCanonical = ($existingCanon === '' || ($slug !== $oldSlug && rtrim($existingCanon, '/') === $oldAutoCanon))
+        ? cmsSyncCanonicalUrl(['slug' => $slug])
+        : $existingCanon;
     $stmt = $pdo->prepare(
         'UPDATE `case_studies`
          SET `title` = ?, `slug` = ?, `industry` = ?, `service` = ?, `key_results` = ?, `meta_badge` = ?,
              `featured_image` = ?, `image_alt` = ?, `lead_intro_html` = ?, `overview_html` = ?, `challenge_html` = ?,
              `approach_html` = ?, `implemented_html` = ?, `results_html` = ?, `takeaways_html` = ?, `faqs_json` = ?,
              `cta_heading` = ?, `cta_text` = ?, `cta_btn_text` = ?, `cta_btn_url` = ?,
-             `seo_title` = ?, `meta_description` = ?, `status` = ?, `publish_date` = ?, `publish_time` = ?
+             `seo_title` = ?, `meta_description` = ?, `canonical_url` = ?, `status` = ?, `publish_date` = ?, `publish_time` = ?
          WHERE `id` = ? AND `deleted_at` IS NULL'
     );
     $stmt->execute([
@@ -176,15 +188,17 @@ if ($id > 0) {
         $featuredImg, $imageAlt, $leadIntro, $overviewHtml, $challengeHtml,
         $approachHtml, $implementedHtml, $resultsHtml, $takeawaysHtml, $faqsJson,
         $ctaHeading, $ctaText, $ctaBtnText, $ctaBtnUrl,
-        $seoTitle !== '' ? $seoTitle : $title, $metaDesc, $status, $pubDate, $pubTime, $id,
+        $seoTitle !== '' ? $seoTitle : $title, $metaDesc, $newCanonical, $status, $pubDate, $pubTime, $id,
     ]);
-    adminJson(['ok' => true, 'id' => $id, 'slug' => $slug, 'message' => 'Case study updated successfully.']);
+    $sync = cmsSyncRecord($pdo, 'case_study', $id, $oldSlug);
+    adminJson(['ok' => true, 'id' => $id, 'slug' => $slug, 'message' => 'Case study updated successfully.', 'sync' => $sync]);
 }
 
+$newCanonical = cmsSyncCanonicalUrl(['slug' => $slug]);
 $stmt = $pdo->prepare(
     'INSERT INTO `case_studies`
-     (`title`, `slug`, `industry`, `service`, `key_results`, `meta_badge`, `featured_image`, `image_alt`, `lead_intro_html`, `overview_html`, `challenge_html`, `approach_html`, `implemented_html`, `results_html`, `takeaways_html`, `faqs_json`, `cta_heading`, `cta_text`, `cta_btn_text`, `cta_btn_url`, `seo_title`, `meta_description`, `status`, `publish_date`, `publish_time`)
-     VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)'
+     (`title`, `slug`, `industry`, `service`, `key_results`, `meta_badge`, `featured_image`, `image_alt`, `lead_intro_html`, `overview_html`, `challenge_html`, `approach_html`, `implemented_html`, `results_html`, `takeaways_html`, `faqs_json`, `cta_heading`, `cta_text`, `cta_btn_text`, `cta_btn_url`, `seo_title`, `meta_description`, `canonical_url`, `status`, `publish_date`, `publish_time`)
+     VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)'
 );
 $stmt->execute([
     $title, $slug, $industry, $service, $keyResults,
@@ -192,6 +206,8 @@ $stmt->execute([
     $featuredImg, $imageAlt, $leadIntro, $overviewHtml, $challengeHtml,
     $approachHtml, $implementedHtml, $resultsHtml, $takeawaysHtml, $faqsJson,
     $ctaHeading, $ctaText, $ctaBtnText, $ctaBtnUrl,
-    $seoTitle !== '' ? $seoTitle : $title, $metaDesc, $status, $pubDate, $pubTime,
+    $seoTitle !== '' ? $seoTitle : $title, $metaDesc, $newCanonical, $status, $pubDate, $pubTime,
 ]);
-adminJson(['ok' => true, 'id' => (int) $pdo->lastInsertId(), 'slug' => $slug, 'message' => 'Case study created successfully.']);
+$newId = (int) $pdo->lastInsertId();
+$sync = cmsSyncRecord($pdo, 'case_study', $newId);
+adminJson(['ok' => true, 'id' => $newId, 'slug' => $slug, 'message' => 'Case study created successfully.', 'sync' => $sync]);

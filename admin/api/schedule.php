@@ -1,5 +1,6 @@
 <?php
 require_once dirname(__DIR__) . '/includes/auth.php';
+require_once dirname(__DIR__, 2) . '/includes/content_sync.php';
 $user = requireAdminAuth(true);
 $pdo = adminPdo();
 
@@ -33,5 +34,6 @@ if ($id <= 0) {
 
 $pdo->prepare("UPDATE `$table` SET `publish_date` = ?, `publish_time` = ?, `status` = ? WHERE `id` = ? AND `deleted_at` IS NULL")
     ->execute([$date, $time, $status, $id]);
+$sync = cmsSyncRecord($pdo, $table, $id);
 
-adminJson(['ok' => true, 'message' => "Schedule saved ($status for $date " . substr($time, 0, 5) . ').']);
+adminJson(['ok' => true, 'message' => "Schedule saved ($status for $date " . substr($time, 0, 5) . ').', 'sync' => $sync]);

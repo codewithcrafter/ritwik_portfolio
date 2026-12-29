@@ -6,13 +6,13 @@ $currentPage = isset($_SERVER['SCRIPT_NAME']) ? basename($_SERVER['SCRIPT_NAME']
     <div class="header-topbar">
       <div class="header-topbar-inner">
         <div class="topbar-contacts">
-          <a href="tel:9289626986" class="topbar-link"><span>9289626986</span></a>
+          <a href="tel:8178501096" class="topbar-link"><span>8178501096</span></a>
           <a href="https://www.instagram.com/ritwik_sachdeva_official/" target="_blank" rel="noopener noreferrer" class="topbar-link"><span>@ritwik_sachdeva_official</span></a>
         </div>
       </div>
     </div>
     <div class="header-main">
-      <a href="index.php" class="brand-logo" aria-label="Ritwik Sachdeva Home">
+      <a href="./" class="brand-logo" aria-label="Ritwik Sachdeva Home">
         <span class="brand-mark" aria-hidden="true">
           <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#FFF9F3" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 19V5h6a4 4 0 0 1 0 8H6"/><path d="M12 13l5 6"/></svg>
         </span>
@@ -22,16 +22,16 @@ $currentPage = isset($_SERVER['SCRIPT_NAME']) ? basename($_SERVER['SCRIPT_NAME']
         </span>
       </a>
       <nav class="nav-desktop" aria-label="Primary Navigation">
-        <div class="nav-item"><a href="index.php" class="nav-link">Home</a></div>
-        <div class="nav-item"><a href="about.php" class="nav-link">About</a></div>
-        <div class="nav-item"><a href="services.php" class="nav-link">Services</a></div>
-        <div class="nav-item"><a href="blogs.php" class="nav-link" data-page="blogs.php">Blogs</a></div>
-        <div class="nav-item"><a href="case-studies.php" class="nav-link" data-page="case-studies.php">Case Studies</a></div>
-        <div class="nav-item"><a href="contact.php" class="nav-link">Contact</a></div>
+        <div class="nav-item"><a href="./" class="nav-link">Home</a></div>
+        <div class="nav-item"><a href="about" class="nav-link">About</a></div>
+        <div class="nav-item"><a href="services" class="nav-link">Services</a></div>
+        <div class="nav-item"><a href="blogs" class="nav-link" data-page="blogs.php">Blogs</a></div>
+        <div class="nav-item"><a href="case-studies" class="nav-link" data-page="case-studies.php">Case Studies</a></div>
+        <div class="nav-item"><a href="contact" class="nav-link">Contact</a></div>
       </nav>
       <div class="header-actions">
         <div class="header-cta">
-          <a href="contact.php" class="btn btn-primary btn-sm">Let's Talk</a>
+          <a href="contact" class="btn btn-primary btn-sm">Let's Talk</a>
         </div>
         <button type="button" id="mobile-menu-toggle" class="mobile-toggle" aria-label="Open menu" aria-expanded="false" aria-controls="mobile-nav-drawer">
           <span class="hamburger-lines" aria-hidden="true"><span></span><span></span><span></span></span>
@@ -41,12 +41,12 @@ $currentPage = isset($_SERVER['SCRIPT_NAME']) ? basename($_SERVER['SCRIPT_NAME']
   </header>
 
   <div id="mobile-nav-drawer" class="mobile-nav-drawer" aria-hidden="true">
-    <div class="mobile-nav-item"><a href="index.php" class="mobile-nav-link">Home</a></div>
-    <div class="mobile-nav-item"><a href="about.php" class="mobile-nav-link">About</a></div>
-    <div class="mobile-nav-item"><a href="services.php" class="mobile-nav-link">Services</a></div>
-    <div class="mobile-nav-item"><a href="blogs.php" class="mobile-nav-link" data-page="blogs.php">Blogs</a></div>
-    <div class="mobile-nav-item"><a href="case-studies.php" class="mobile-nav-link" data-page="case-studies.php">Case Studies</a></div>
-    <div class="mobile-nav-item"><a href="contact.php" class="mobile-nav-link">Contact</a></div>
+    <div class="mobile-nav-item"><a href="./" class="mobile-nav-link">Home</a></div>
+    <div class="mobile-nav-item"><a href="about" class="mobile-nav-link">About</a></div>
+    <div class="mobile-nav-item"><a href="services" class="mobile-nav-link">Services</a></div>
+    <div class="mobile-nav-item"><a href="blogs" class="mobile-nav-link" data-page="blogs.php">Blogs</a></div>
+    <div class="mobile-nav-item"><a href="case-studies" class="mobile-nav-link" data-page="case-studies.php">Case Studies</a></div>
+    <div class="mobile-nav-item"><a href="contact" class="mobile-nav-link">Contact</a></div>
   </div>
 
   
@@ -57,13 +57,13 @@ $currentPage = isset($_SERVER['SCRIPT_NAME']) ? basename($_SERVER['SCRIPT_NAME']
 
       <div class="header-topbar-inner">
         <div class="topbar-contacts">
-          <a href="tel:9289626986" class="topbar-link" aria-label="Call Ritwik Sachdeva at 9289626986">
+          <a href="tel:8178501096" class="topbar-link" aria-label="Call Ritwik Sachdeva at 8178501096">
             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
               stroke-linejoin="round" aria-hidden="true">
               <path
                 d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z" />
             </svg>
-            <span>9289626986</span>
+            <span>8178501096</span>
           </a>
           <a href="https://www.instagram.com/ritwik_sachdeva_official/" target="_blank" rel="noopener noreferrer"
             class="topbar-link" aria-label="Instagram profile ritwik_sachdeva_official">
@@ -81,7 +81,7 @@ $currentPage = isset($_SERVER['SCRIPT_NAME']) ? basename($_SERVER['SCRIPT_NAME']
     </div>
 
     <div class="header-main">
-      <a href="index.php" class="brand-logo" aria-label="Ritwik Sachdeva Home">
+      <a href="./" class="brand-logo" aria-label="Ritwik Sachdeva Home">
         <span class="brand-mark" aria-hidden="true">
           <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#FFF9F3" stroke-width="2.2"
             stroke-linecap="round" stroke-linejoin="round">
@@ -96,10 +96,10 @@ $currentPage = isset($_SERVER['SCRIPT_NAME']) ? basename($_SERVER['SCRIPT_NAME']
       </a>
 
       <nav class="nav-desktop" aria-label="Primary Navigation">
-        <div class="nav-item"><a href="index.php" class="nav-link" data-page="index.php">Home</a></div>
-        <div class="nav-item"><a href="about.php" class="nav-link active" data-page="about.php">About</a></div>
+        <div class="nav-item"><a href="./" class="nav-link" data-page="index.php">Home</a></div>
+        <div class="nav-item"><a href="about" class="nav-link active" data-page="about.php">About</a></div>
         <div class="nav-item has-dropdown">
-          <a href="services.php" class="nav-link" data-page="services.php" aria-haspopup="true">
+          <a href="services" class="nav-link" data-page="services.php" aria-haspopup="true">
             Services
             <svg class="nav-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
               aria-hidden="true">
@@ -120,14 +120,14 @@ $currentPage = isset($_SERVER['SCRIPT_NAME']) ? basename($_SERVER['SCRIPT_NAME']
             <a href="service/website-designer-in-delhi" class="dropdown-link" role="menuitem">Website Designer in Delhi</a>
           </div>
         </div>
-        <div class="nav-item"><a href="blogs.php" class="nav-link" data-page="blogs.php">Blogs</a></div>
-        <div class="nav-item"><a href="case-studies.php" class="nav-link" data-page="case-studies.php">Case Studies</a></div>
-        <div class="nav-item"><a href="contact.php" class="nav-link" data-page="contact.php">Contact</a></div>
+        <div class="nav-item"><a href="blogs" class="nav-link" data-page="blogs.php">Blogs</a></div>
+        <div class="nav-item"><a href="case-studies" class="nav-link" data-page="case-studies.php">Case Studies</a></div>
+        <div class="nav-item"><a href="contact" class="nav-link" data-page="contact.php">Contact</a></div>
       </nav>
 
       <div class="header-actions">
         <div class="header-cta">
-          <a href="contact.php" class="btn btn-primary btn-sm">Let's Talk</a>
+          <a href="contact" class="btn btn-primary btn-sm">Let's Talk</a>
         </div>
         <button type="button" id="mobile-menu-toggle" class="mobile-toggle" aria-label="Open menu" aria-expanded="false"
           aria-controls="mobile-nav-drawer">
@@ -139,12 +139,12 @@ $currentPage = isset($_SERVER['SCRIPT_NAME']) ? basename($_SERVER['SCRIPT_NAME']
 
   <!-- Mobile Navigation Drawer -->
   <div id="mobile-nav-drawer" class="mobile-nav-drawer" aria-hidden="true">
-    <div class="mobile-nav-item"><a href="index.php" class="mobile-nav-link" data-page="index.php">Home</a></div>
-    <div class="mobile-nav-item"><a href="about.php" class="mobile-nav-link active" data-page="about.php">About</a>
+    <div class="mobile-nav-item"><a href="./" class="mobile-nav-link" data-page="index.php">Home</a></div>
+    <div class="mobile-nav-item"><a href="about" class="mobile-nav-link active" data-page="about.php">About</a>
     </div>
     <div class="mobile-nav-item">
       <div class="mobile-nav-row">
-        <a href="services.php" class="mobile-nav-link" data-page="services.php">Services</a>
+        <a href="services" class="mobile-nav-link" data-page="services.php">Services</a>
         <button type="button" class="mobile-dropdown-btn" aria-expanded="false" aria-controls="mobile-services-sub"
           aria-label="Toggle services list">
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
@@ -166,15 +166,15 @@ $currentPage = isset($_SERVER['SCRIPT_NAME']) ? basename($_SERVER['SCRIPT_NAME']
         <a href="service/website-designer-in-delhi">Website Designer in Delhi</a>
       </div>
     </div>
-    <div class="mobile-nav-item"><a href="blogs.php" class="mobile-nav-link" data-page="blogs.php">Blogs</a></div>
-    <div class="mobile-nav-item"><a href="case-studies.php" class="mobile-nav-link" data-page="case-studies.php">Case Studies</a></div>
-    <div class="mobile-nav-item"><a href="contact.php" class="mobile-nav-link" data-page="contact.php">Contact</a>
+    <div class="mobile-nav-item"><a href="blogs" class="mobile-nav-link" data-page="blogs.php">Blogs</a></div>
+    <div class="mobile-nav-item"><a href="case-studies" class="mobile-nav-link" data-page="case-studies.php">Case Studies</a></div>
+    <div class="mobile-nav-item"><a href="contact" class="mobile-nav-link" data-page="contact.php">Contact</a>
     </div>
     <div class="mobile-contact-box">
-      <a href="tel:9289626986" class="topbar-link">Phone: 9289626986</a>
+      <a href="tel:8178501096" class="topbar-link">Phone: 8178501096</a>
       <a href="https://www.instagram.com/ritwik_sachdeva_official/" target="_blank" rel="noopener noreferrer"
         class="topbar-link">Instagram: @ritwik_sachdeva_official</a>
-      <a href="contact.php" class="btn btn-primary" style="margin-top:6px;">Book a Consultation</a>
+      <a href="contact" class="btn btn-primary" style="margin-top:6px;">Book a Consultation</a>
     </div>
   </div>
 
@@ -185,13 +185,13 @@ $currentPage = isset($_SERVER['SCRIPT_NAME']) ? basename($_SERVER['SCRIPT_NAME']
     <div class="header-topbar">
       <div class="header-topbar-inner">
         <div class="topbar-contacts">
-          <a href="tel:9289626986" class="topbar-link" aria-label="Call Ritwik Sachdeva at 9289626986">
+          <a href="tel:8178501096" class="topbar-link" aria-label="Call Ritwik Sachdeva at 8178501096">
             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
               stroke-linejoin="round" aria-hidden="true">
               <path
                 d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z" />
             </svg>
-            <span>9289626986</span>
+            <span>8178501096</span>
           </a>
           <a href="https://www.instagram.com/ritwik_sachdeva_official/" target="_blank" rel="noopener noreferrer"
             class="topbar-link" aria-label="Instagram profile ritwik_sachdeva_official">
@@ -208,7 +208,7 @@ $currentPage = isset($_SERVER['SCRIPT_NAME']) ? basename($_SERVER['SCRIPT_NAME']
     </div>
 
     <div class="header-main">
-      <a href="index.php" class="brand-logo" aria-label="Ritwik Sachdeva Home">
+      <a href="./" class="brand-logo" aria-label="Ritwik Sachdeva Home">
         <span class="brand-mark" aria-hidden="true">
           <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#FFF9F3" stroke-width="2.2"
             stroke-linecap="round" stroke-linejoin="round">
@@ -223,10 +223,10 @@ $currentPage = isset($_SERVER['SCRIPT_NAME']) ? basename($_SERVER['SCRIPT_NAME']
       </a>
 
       <nav class="nav-desktop" aria-label="Primary Navigation">
-        <div class="nav-item"><a href="index.php" class="nav-link" data-page="index.php">Home</a></div>
-        <div class="nav-item"><a href="about.php" class="nav-link" data-page="about.php">About</a></div>
+        <div class="nav-item"><a href="./" class="nav-link" data-page="index.php">Home</a></div>
+        <div class="nav-item"><a href="about" class="nav-link" data-page="about.php">About</a></div>
         <div class="nav-item has-dropdown">
-          <a href="services.php" class="nav-link" data-page="services.php" aria-haspopup="true">
+          <a href="services" class="nav-link" data-page="services.php" aria-haspopup="true">
             Services
             <svg class="nav-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
               aria-hidden="true">
@@ -247,14 +247,14 @@ $currentPage = isset($_SERVER['SCRIPT_NAME']) ? basename($_SERVER['SCRIPT_NAME']
             <a href="service/website-designer-in-delhi" class="dropdown-link" role="menuitem">Website Designer in Delhi</a>
           </div>
         </div>
-        <div class="nav-item"><a href="blogs.php" class="nav-link active" data-page="blogs.php">Blogs</a></div>
-        <div class="nav-item"><a href="case-studies.php" class="nav-link" data-page="case-studies.php">Case Studies</a></div>
-        <div class="nav-item"><a href="contact.php" class="nav-link" data-page="contact.php">Contact</a></div>
+        <div class="nav-item"><a href="blogs" class="nav-link active" data-page="blogs.php">Blogs</a></div>
+        <div class="nav-item"><a href="case-studies" class="nav-link" data-page="case-studies.php">Case Studies</a></div>
+        <div class="nav-item"><a href="contact" class="nav-link" data-page="contact.php">Contact</a></div>
       </nav>
 
       <div class="header-actions">
         <div class="header-cta">
-          <a href="contact.php" class="btn btn-primary btn-sm">Let's Talk</a>
+          <a href="contact" class="btn btn-primary btn-sm">Let's Talk</a>
         </div>
         <button type="button" id="mobile-menu-toggle" class="mobile-toggle" aria-label="Open menu" aria-expanded="false"
           aria-controls="mobile-nav-drawer">
@@ -266,11 +266,11 @@ $currentPage = isset($_SERVER['SCRIPT_NAME']) ? basename($_SERVER['SCRIPT_NAME']
 
   <!-- Mobile Drawer -->
   <div id="mobile-nav-drawer" class="mobile-nav-drawer" aria-hidden="true">
-    <div class="mobile-nav-item"><a href="index.php" class="mobile-nav-link" data-page="index.php">Home</a></div>
-    <div class="mobile-nav-item"><a href="about.php" class="mobile-nav-link" data-page="about.php">About</a></div>
+    <div class="mobile-nav-item"><a href="./" class="mobile-nav-link" data-page="index.php">Home</a></div>
+    <div class="mobile-nav-item"><a href="about" class="mobile-nav-link" data-page="about.php">About</a></div>
     <div class="mobile-nav-item">
       <div class="mobile-nav-row">
-        <a href="services.php" class="mobile-nav-link" data-page="services.php">Services</a>
+        <a href="services" class="mobile-nav-link" data-page="services.php">Services</a>
         <button type="button" class="mobile-dropdown-btn" aria-expanded="false" aria-controls="mobile-services-sub"
           aria-label="Toggle services list">
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
@@ -292,14 +292,14 @@ $currentPage = isset($_SERVER['SCRIPT_NAME']) ? basename($_SERVER['SCRIPT_NAME']
         <a href="service/website-designer-in-delhi">Website Designer in Delhi</a>
       </div>
     </div>
-    <div class="mobile-nav-item"><a href="blogs.php" class="mobile-nav-link active" data-page="blogs.php">Blogs</a></div>
-    <div class="mobile-nav-item"><a href="case-studies.php" class="mobile-nav-link" data-page="case-studies.php">Case Studies</a></div>
-    <div class="mobile-nav-item"><a href="contact.php" class="mobile-nav-link" data-page="contact.php">Contact</a></div>
+    <div class="mobile-nav-item"><a href="blogs" class="mobile-nav-link active" data-page="blogs.php">Blogs</a></div>
+    <div class="mobile-nav-item"><a href="case-studies" class="mobile-nav-link" data-page="case-studies.php">Case Studies</a></div>
+    <div class="mobile-nav-item"><a href="contact" class="mobile-nav-link" data-page="contact.php">Contact</a></div>
     <div class="mobile-contact-box">
-      <a href="tel:9289626986" class="topbar-link">Phone: 9289626986</a>
+      <a href="tel:8178501096" class="topbar-link">Phone: 8178501096</a>
       <a href="https://www.instagram.com/ritwik_sachdeva_official/" target="_blank" rel="noopener noreferrer"
         class="topbar-link">Instagram: @ritwik_sachdeva_official</a>
-      <a href="contact.php" class="btn btn-primary" style="margin-top:6px;">Book a Consultation</a>
+      <a href="contact" class="btn btn-primary" style="margin-top:6px;">Book a Consultation</a>
     </div>
   </div>
 
@@ -311,13 +311,13 @@ $currentPage = isset($_SERVER['SCRIPT_NAME']) ? basename($_SERVER['SCRIPT_NAME']
 
       <div class="header-topbar-inner">
         <div class="topbar-contacts">
-          <a href="tel:9289626986" class="topbar-link" aria-label="Call Ritwik Sachdeva at 9289626986">
+          <a href="tel:8178501096" class="topbar-link" aria-label="Call Ritwik Sachdeva at 8178501096">
             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
               stroke-linejoin="round" aria-hidden="true">
               <path
                 d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z" />
             </svg>
-            <span>9289626986</span>
+            <span>8178501096</span>
           </a>
           <a href="https://www.instagram.com/ritwik_sachdeva_official/" target="_blank" rel="noopener noreferrer"
             class="topbar-link" aria-label="Instagram profile ritwik_sachdeva_official">
@@ -335,7 +335,7 @@ $currentPage = isset($_SERVER['SCRIPT_NAME']) ? basename($_SERVER['SCRIPT_NAME']
     </div>
 
     <div class="header-main">
-      <a href="index.php" class="brand-logo" aria-label="Ritwik Sachdeva Home">
+      <a href="./" class="brand-logo" aria-label="Ritwik Sachdeva Home">
         <span class="brand-mark" aria-hidden="true">
           <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#FFF9F3" stroke-width="2.2"
             stroke-linecap="round" stroke-linejoin="round">
@@ -350,10 +350,10 @@ $currentPage = isset($_SERVER['SCRIPT_NAME']) ? basename($_SERVER['SCRIPT_NAME']
       </a>
 
       <nav class="nav-desktop" aria-label="Primary Navigation">
-        <div class="nav-item"><a href="index.php" class="nav-link" data-page="index.php">Home</a></div>
-        <div class="nav-item"><a href="about.php" class="nav-link" data-page="about.php">About</a></div>
+        <div class="nav-item"><a href="./" class="nav-link" data-page="index.php">Home</a></div>
+        <div class="nav-item"><a href="about" class="nav-link" data-page="about.php">About</a></div>
         <div class="nav-item has-dropdown">
-          <a href="services.php" class="nav-link active" data-page="services.php" aria-haspopup="true">
+          <a href="services" class="nav-link active" data-page="services.php" aria-haspopup="true">
             Services
             <svg class="nav-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
               aria-hidden="true">
@@ -374,14 +374,14 @@ $currentPage = isset($_SERVER['SCRIPT_NAME']) ? basename($_SERVER['SCRIPT_NAME']
             <a href="service/website-designer-in-delhi" class="dropdown-link" role="menuitem">Website Designer in Delhi</a>
           </div>
         </div>
-        <div class="nav-item"><a href="blogs.php" class="nav-link" data-page="blogs.php">Blogs</a></div>
-        <div class="nav-item"><a href="case-studies.php" class="nav-link" data-page="case-studies.php">Case Studies</a></div>
-        <div class="nav-item"><a href="contact.php" class="nav-link" data-page="contact.php">Contact</a></div>
+        <div class="nav-item"><a href="blogs" class="nav-link" data-page="blogs.php">Blogs</a></div>
+        <div class="nav-item"><a href="case-studies" class="nav-link" data-page="case-studies.php">Case Studies</a></div>
+        <div class="nav-item"><a href="contact" class="nav-link" data-page="contact.php">Contact</a></div>
       </nav>
 
       <div class="header-actions">
         <div class="header-cta">
-          <a href="contact.php" class="btn btn-primary btn-sm">Let's Talk</a>
+          <a href="contact" class="btn btn-primary btn-sm">Let's Talk</a>
         </div>
         <button type="button" id="mobile-menu-toggle" class="mobile-toggle" aria-label="Open menu" aria-expanded="false"
           aria-controls="mobile-nav-drawer">
@@ -393,11 +393,11 @@ $currentPage = isset($_SERVER['SCRIPT_NAME']) ? basename($_SERVER['SCRIPT_NAME']
 
   <!-- Mobile Drawer -->
   <div id="mobile-nav-drawer" class="mobile-nav-drawer" aria-hidden="true">
-    <div class="mobile-nav-item"><a href="index.php" class="mobile-nav-link" data-page="index.php">Home</a></div>
-    <div class="mobile-nav-item"><a href="about.php" class="mobile-nav-link" data-page="about.php">About</a></div>
+    <div class="mobile-nav-item"><a href="./" class="mobile-nav-link" data-page="index.php">Home</a></div>
+    <div class="mobile-nav-item"><a href="about" class="mobile-nav-link" data-page="about.php">About</a></div>
     <div class="mobile-nav-item">
       <div class="mobile-nav-row">
-        <a href="services.php" class="mobile-nav-link active" data-page="services.php">Services</a>
+        <a href="services" class="mobile-nav-link active" data-page="services.php">Services</a>
         <button type="button" class="mobile-dropdown-btn" aria-expanded="false" aria-controls="mobile-services-sub"
           aria-label="Toggle services list">
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
@@ -419,15 +419,15 @@ $currentPage = isset($_SERVER['SCRIPT_NAME']) ? basename($_SERVER['SCRIPT_NAME']
         <a href="service/website-designer-in-delhi">Website Designer in Delhi</a>
       </div>
     </div>
-    <div class="mobile-nav-item"><a href="blogs.php" class="mobile-nav-link" data-page="blogs.php">Blogs</a></div>
-    <div class="mobile-nav-item"><a href="case-studies.php" class="mobile-nav-link" data-page="case-studies.php">Case Studies</a></div>
-    <div class="mobile-nav-item"><a href="contact.php" class="mobile-nav-link" data-page="contact.php">Contact</a>
+    <div class="mobile-nav-item"><a href="blogs" class="mobile-nav-link" data-page="blogs.php">Blogs</a></div>
+    <div class="mobile-nav-item"><a href="case-studies" class="mobile-nav-link" data-page="case-studies.php">Case Studies</a></div>
+    <div class="mobile-nav-item"><a href="contact" class="mobile-nav-link" data-page="contact.php">Contact</a>
     </div>
     <div class="mobile-contact-box">
-      <a href="tel:9289626986" class="topbar-link">Phone: 9289626986</a>
+      <a href="tel:8178501096" class="topbar-link">Phone: 8178501096</a>
       <a href="https://www.instagram.com/ritwik_sachdeva_official/" target="_blank" rel="noopener noreferrer"
         class="topbar-link">Instagram: @ritwik_sachdeva_official</a>
-      <a href="contact.php" class="btn btn-primary" style="margin-top:6px;">Book a Consultation</a>
+      <a href="contact" class="btn btn-primary" style="margin-top:6px;">Book a Consultation</a>
     </div>
   </div>
   
@@ -437,13 +437,13 @@ $currentPage = isset($_SERVER['SCRIPT_NAME']) ? basename($_SERVER['SCRIPT_NAME']
     <div class="header-topbar">
       <div class="header-topbar-inner">
         <div class="topbar-contacts">
-          <a href="tel:9289626986" class="topbar-link" aria-label="Call Ritwik Sachdeva at 9289626986">
+          <a href="tel:8178501096" class="topbar-link" aria-label="Call Ritwik Sachdeva at 8178501096">
             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
               stroke-linejoin="round" aria-hidden="true">
               <path
                 d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z" />
             </svg>
-            <span>9289626986</span>
+            <span>8178501096</span>
           </a>
           <a href="https://www.instagram.com/ritwik_sachdeva_official/" target="_blank" rel="noopener noreferrer"
             class="topbar-link" aria-label="Instagram profile ritwik_sachdeva_official">
@@ -460,7 +460,7 @@ $currentPage = isset($_SERVER['SCRIPT_NAME']) ? basename($_SERVER['SCRIPT_NAME']
     </div>
 
     <div class="header-main">
-      <a href="index.php" class="brand-logo" aria-label="Ritwik Sachdeva Home">
+      <a href="./" class="brand-logo" aria-label="Ritwik Sachdeva Home">
         <span class="brand-mark" aria-hidden="true">
           <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#FFF9F3" stroke-width="2.2"
             stroke-linecap="round" stroke-linejoin="round">
@@ -475,10 +475,10 @@ $currentPage = isset($_SERVER['SCRIPT_NAME']) ? basename($_SERVER['SCRIPT_NAME']
       </a>
 
       <nav class="nav-desktop" aria-label="Primary Navigation">
-        <div class="nav-item"><a href="index.php" class="nav-link" data-page="index.php">Home</a></div>
-        <div class="nav-item"><a href="about.php" class="nav-link" data-page="about.php">About</a></div>
+        <div class="nav-item"><a href="./" class="nav-link" data-page="index.php">Home</a></div>
+        <div class="nav-item"><a href="about" class="nav-link" data-page="about.php">About</a></div>
         <div class="nav-item has-dropdown">
-          <a href="services.php" class="nav-link" data-page="services.php" aria-haspopup="true">
+          <a href="services" class="nav-link" data-page="services.php" aria-haspopup="true">
             Services
             <svg class="nav-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
               aria-hidden="true">
@@ -499,14 +499,14 @@ $currentPage = isset($_SERVER['SCRIPT_NAME']) ? basename($_SERVER['SCRIPT_NAME']
             <a href="service/website-designer-in-delhi" class="dropdown-link" role="menuitem">Website Designer in Delhi</a>
           </div>
         </div>
-        <div class="nav-item"><a href="blogs.php" class="nav-link" data-page="blogs.php">Blogs</a></div>
-        <div class="nav-item"><a href="case-studies.php" class="nav-link active" data-page="case-studies.php">Case Studies</a></div>
-        <div class="nav-item"><a href="contact.php" class="nav-link" data-page="contact.php">Contact</a></div>
+        <div class="nav-item"><a href="blogs" class="nav-link" data-page="blogs.php">Blogs</a></div>
+        <div class="nav-item"><a href="case-studies" class="nav-link active" data-page="case-studies.php">Case Studies</a></div>
+        <div class="nav-item"><a href="contact" class="nav-link" data-page="contact.php">Contact</a></div>
       </nav>
 
       <div class="header-actions">
         <div class="header-cta">
-          <a href="contact.php" class="btn btn-primary btn-sm">Let's Talk</a>
+          <a href="contact" class="btn btn-primary btn-sm">Let's Talk</a>
         </div>
         <button type="button" id="mobile-menu-toggle" class="mobile-toggle" aria-label="Open menu" aria-expanded="false"
           aria-controls="mobile-nav-drawer">
@@ -518,11 +518,11 @@ $currentPage = isset($_SERVER['SCRIPT_NAME']) ? basename($_SERVER['SCRIPT_NAME']
 
   <!-- Mobile Drawer -->
   <div id="mobile-nav-drawer" class="mobile-nav-drawer" aria-hidden="true">
-    <div class="mobile-nav-item"><a href="index.php" class="mobile-nav-link" data-page="index.php">Home</a></div>
-    <div class="mobile-nav-item"><a href="about.php" class="mobile-nav-link" data-page="about.php">About</a></div>
+    <div class="mobile-nav-item"><a href="./" class="mobile-nav-link" data-page="index.php">Home</a></div>
+    <div class="mobile-nav-item"><a href="about" class="mobile-nav-link" data-page="about.php">About</a></div>
     <div class="mobile-nav-item">
       <div class="mobile-nav-row">
-        <a href="services.php" class="mobile-nav-link" data-page="services.php">Services</a>
+        <a href="services" class="mobile-nav-link" data-page="services.php">Services</a>
         <button type="button" class="mobile-dropdown-btn" aria-expanded="false" aria-controls="mobile-services-sub"
           aria-label="Toggle services list">
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
@@ -544,14 +544,14 @@ $currentPage = isset($_SERVER['SCRIPT_NAME']) ? basename($_SERVER['SCRIPT_NAME']
         <a href="service/website-designer-in-delhi">Website Designer in Delhi</a>
       </div>
     </div>
-    <div class="mobile-nav-item"><a href="blogs.php" class="mobile-nav-link" data-page="blogs.php">Blogs</a></div>
-    <div class="mobile-nav-item"><a href="case-studies.php" class="mobile-nav-link active" data-page="case-studies.php">Case Studies</a></div>
-    <div class="mobile-nav-item"><a href="contact.php" class="mobile-nav-link" data-page="contact.php">Contact</a></div>
+    <div class="mobile-nav-item"><a href="blogs" class="mobile-nav-link" data-page="blogs.php">Blogs</a></div>
+    <div class="mobile-nav-item"><a href="case-studies" class="mobile-nav-link active" data-page="case-studies.php">Case Studies</a></div>
+    <div class="mobile-nav-item"><a href="contact" class="mobile-nav-link" data-page="contact.php">Contact</a></div>
     <div class="mobile-contact-box">
-      <a href="tel:9289626986" class="topbar-link">Phone: 9289626986</a>
+      <a href="tel:8178501096" class="topbar-link">Phone: 8178501096</a>
       <a href="https://www.instagram.com/ritwik_sachdeva_official/" target="_blank" rel="noopener noreferrer"
         class="topbar-link">Instagram: @ritwik_sachdeva_official</a>
-      <a href="contact.php" class="btn btn-primary" style="margin-top:6px;">Book a Consultation</a>
+      <a href="contact" class="btn btn-primary" style="margin-top:6px;">Book a Consultation</a>
     </div>
   </div>
 
@@ -563,13 +563,13 @@ $currentPage = isset($_SERVER['SCRIPT_NAME']) ? basename($_SERVER['SCRIPT_NAME']
 
       <div class="header-topbar-inner">
         <div class="topbar-contacts">
-          <a href="tel:9289626986" class="topbar-link" aria-label="Call Ritwik Sachdeva at 9289626986">
+          <a href="tel:8178501096" class="topbar-link" aria-label="Call Ritwik Sachdeva at 8178501096">
             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
               stroke-linejoin="round" aria-hidden="true">
               <path
                 d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z" />
             </svg>
-            <span>9289626986</span>
+            <span>8178501096</span>
           </a>
           <a href="https://www.instagram.com/ritwik_sachdeva_official/" target="_blank" rel="noopener noreferrer"
             class="topbar-link" aria-label="Instagram profile ritwik_sachdeva_official">
@@ -587,7 +587,7 @@ $currentPage = isset($_SERVER['SCRIPT_NAME']) ? basename($_SERVER['SCRIPT_NAME']
     </div>
 
     <div class="header-main">
-      <a href="index.php" class="brand-logo" aria-label="Ritwik Sachdeva Home">
+      <a href="./" class="brand-logo" aria-label="Ritwik Sachdeva Home">
         <span class="brand-mark" aria-hidden="true">
           <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#FFF9F3" stroke-width="2.2"
             stroke-linecap="round" stroke-linejoin="round">
@@ -602,10 +602,10 @@ $currentPage = isset($_SERVER['SCRIPT_NAME']) ? basename($_SERVER['SCRIPT_NAME']
       </a>
 
       <nav class="nav-desktop" aria-label="Primary Navigation">
-        <div class="nav-item"><a href="index.php" class="nav-link" data-page="index.php">Home</a></div>
-        <div class="nav-item"><a href="about.php" class="nav-link" data-page="about.php">About</a></div>
+        <div class="nav-item"><a href="./" class="nav-link" data-page="index.php">Home</a></div>
+        <div class="nav-item"><a href="about" class="nav-link" data-page="about.php">About</a></div>
         <div class="nav-item has-dropdown">
-          <a href="services.php" class="nav-link" data-page="services.php" aria-haspopup="true">
+          <a href="services" class="nav-link" data-page="services.php" aria-haspopup="true">
             Services
             <svg class="nav-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
               aria-hidden="true">
@@ -626,14 +626,14 @@ $currentPage = isset($_SERVER['SCRIPT_NAME']) ? basename($_SERVER['SCRIPT_NAME']
             <a href="service/website-designer-in-delhi" class="dropdown-link" role="menuitem">Website Designer in Delhi</a>
           </div>
         </div>
-        <div class="nav-item"><a href="blogs.php" class="nav-link" data-page="blogs.php">Blogs</a></div>
-        <div class="nav-item"><a href="case-studies.php" class="nav-link" data-page="case-studies.php">Case Studies</a></div>
-        <div class="nav-item"><a href="contact.php" class="nav-link active" data-page="contact.php">Contact</a></div>
+        <div class="nav-item"><a href="blogs" class="nav-link" data-page="blogs.php">Blogs</a></div>
+        <div class="nav-item"><a href="case-studies" class="nav-link" data-page="case-studies.php">Case Studies</a></div>
+        <div class="nav-item"><a href="contact" class="nav-link active" data-page="contact.php">Contact</a></div>
       </nav>
 
       <div class="header-actions">
         <div class="header-cta">
-          <a href="services.php" class="btn btn-secondary btn-sm">View Services</a>
+          <a href="services" class="btn btn-secondary btn-sm">View Services</a>
         </div>
         <button type="button" id="mobile-menu-toggle" class="mobile-toggle" aria-label="Open menu" aria-expanded="false"
           aria-controls="mobile-nav-drawer">
@@ -645,11 +645,11 @@ $currentPage = isset($_SERVER['SCRIPT_NAME']) ? basename($_SERVER['SCRIPT_NAME']
 
   <!-- Mobile Drawer -->
   <div id="mobile-nav-drawer" class="mobile-nav-drawer" aria-hidden="true">
-    <div class="mobile-nav-item"><a href="index.php" class="mobile-nav-link" data-page="index.php">Home</a></div>
-    <div class="mobile-nav-item"><a href="about.php" class="mobile-nav-link" data-page="about.php">About</a></div>
+    <div class="mobile-nav-item"><a href="./" class="mobile-nav-link" data-page="index.php">Home</a></div>
+    <div class="mobile-nav-item"><a href="about" class="mobile-nav-link" data-page="about.php">About</a></div>
     <div class="mobile-nav-item">
       <div class="mobile-nav-row">
-        <a href="services.php" class="mobile-nav-link" data-page="services.php">Services</a>
+        <a href="services" class="mobile-nav-link" data-page="services.php">Services</a>
         <button type="button" class="mobile-dropdown-btn" aria-expanded="false" aria-controls="mobile-services-sub"
           aria-label="Toggle services list">
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
@@ -671,12 +671,12 @@ $currentPage = isset($_SERVER['SCRIPT_NAME']) ? basename($_SERVER['SCRIPT_NAME']
         <a href="service/website-designer-in-delhi">Website Designer in Delhi</a>
       </div>
     </div>
-    <div class="mobile-nav-item"><a href="blogs.php" class="mobile-nav-link" data-page="blogs.php">Blogs</a></div>
-    <div class="mobile-nav-item"><a href="case-studies.php" class="mobile-nav-link" data-page="case-studies.php">Case Studies</a></div>
-    <div class="mobile-nav-item"><a href="contact.php" class="mobile-nav-link active"
+    <div class="mobile-nav-item"><a href="blogs" class="mobile-nav-link" data-page="blogs.php">Blogs</a></div>
+    <div class="mobile-nav-item"><a href="case-studies" class="mobile-nav-link" data-page="case-studies.php">Case Studies</a></div>
+    <div class="mobile-nav-item"><a href="contact" class="mobile-nav-link active"
         data-page="contact.php">Contact</a></div>
     <div class="mobile-contact-box">
-      <a href="tel:9289626986" class="topbar-link">Phone: 9289626986</a>
+      <a href="tel:8178501096" class="topbar-link">Phone: 8178501096</a>
       <a href="https://www.instagram.com/ritwik_sachdeva_official/" target="_blank" rel="noopener noreferrer"
         class="topbar-link">Instagram: @ritwik_sachdeva_official</a>
     </div>
@@ -690,13 +690,13 @@ $currentPage = isset($_SERVER['SCRIPT_NAME']) ? basename($_SERVER['SCRIPT_NAME']
       <div class="header-topbar-inner">
 
         <div class="topbar-contacts">
-          <a href="tel:9289626986" class="topbar-link" aria-label="Call Ritwik Sachdeva at 9289626986">
+          <a href="tel:8178501096" class="topbar-link" aria-label="Call Ritwik Sachdeva at 8178501096">
             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
               stroke-linejoin="round" aria-hidden="true">
               <path
                 d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z" />
             </svg>
-            <span>9289626986</span>
+            <span>8178501096</span>
           </a>
           <a href="https://www.instagram.com/ritwik_sachdeva_official/" target="_blank" rel="noopener noreferrer"
             class="topbar-link" aria-label="Instagram profile ritwik_sachdeva_official">
@@ -714,7 +714,7 @@ $currentPage = isset($_SERVER['SCRIPT_NAME']) ? basename($_SERVER['SCRIPT_NAME']
     </div>
 
     <div class="header-main">
-      <a href="index.php" class="brand-logo" aria-label="Ritwik Sachdeva Home">
+      <a href="./" class="brand-logo" aria-label="Ritwik Sachdeva Home">
         <span class="brand-mark" aria-hidden="true">
           <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#FFF9F3" stroke-width="2.2"
             stroke-linecap="round" stroke-linejoin="round">
@@ -730,13 +730,13 @@ $currentPage = isset($_SERVER['SCRIPT_NAME']) ? basename($_SERVER['SCRIPT_NAME']
 
       <nav class="nav-desktop" aria-label="Primary Navigation">
         <div class="nav-item">
-          <a href="index.php" class="nav-link active" data-page="index.php">Home</a>
+          <a href="./" class="nav-link active" data-page="index.php">Home</a>
         </div>
         <div class="nav-item">
-          <a href="about.php" class="nav-link" data-page="about.php">About</a>
+          <a href="about" class="nav-link" data-page="about.php">About</a>
         </div>
         <div class="nav-item has-dropdown">
-          <a href="services.php" class="nav-link" data-page="services.php" aria-haspopup="true">
+          <a href="services" class="nav-link" data-page="services.php" aria-haspopup="true">
             Services
             <svg class="nav-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
               aria-hidden="true">
@@ -757,16 +757,16 @@ $currentPage = isset($_SERVER['SCRIPT_NAME']) ? basename($_SERVER['SCRIPT_NAME']
             <a href="service/website-designer-in-delhi" class="dropdown-link" role="menuitem">Website Designer in Delhi</a>
           </div>
         </div>
-        <div class="nav-item"><a href="blogs.php" class="nav-link" data-page="blogs.php">Blogs</a></div>
-        <div class="nav-item"><a href="case-studies.php" class="nav-link" data-page="case-studies.php">Case Studies</a></div>
+        <div class="nav-item"><a href="blogs" class="nav-link" data-page="blogs.php">Blogs</a></div>
+        <div class="nav-item"><a href="case-studies" class="nav-link" data-page="case-studies.php">Case Studies</a></div>
         <div class="nav-item">
-          <a href="contact.php" class="nav-link" data-page="contact.php">Contact</a>
+          <a href="contact" class="nav-link" data-page="contact.php">Contact</a>
         </div>
       </nav>
 
       <div class="header-actions">
         <div class="header-cta">
-          <a href="contact.php" class="btn btn-primary btn-sm">Let's Talk</a>
+          <a href="contact" class="btn btn-primary btn-sm">Let's Talk</a>
         </div>
         <button type="button" id="mobile-menu-toggle" class="mobile-toggle" aria-label="Open menu" aria-expanded="false"
           aria-controls="mobile-nav-drawer">
@@ -779,14 +779,14 @@ $currentPage = isset($_SERVER['SCRIPT_NAME']) ? basename($_SERVER['SCRIPT_NAME']
   <!-- Mobile Navigation Drawer -->
   <div id="mobile-nav-drawer" class="mobile-nav-drawer" aria-hidden="true">
     <div class="mobile-nav-item">
-      <a href="index.php" class="mobile-nav-link active" data-page="index.php">Home</a>
+      <a href="./" class="mobile-nav-link active" data-page="index.php">Home</a>
     </div>
     <div class="mobile-nav-item">
-      <a href="about.php" class="mobile-nav-link" data-page="about.php">About</a>
+      <a href="about" class="mobile-nav-link" data-page="about.php">About</a>
     </div>
     <div class="mobile-nav-item">
       <div class="mobile-nav-row">
-        <a href="services.php" class="mobile-nav-link" data-page="services.php">Services</a>
+        <a href="services" class="mobile-nav-link" data-page="services.php">Services</a>
         <button type="button" class="mobile-dropdown-btn" aria-expanded="false" aria-controls="mobile-services-sub"
           aria-label="Toggle services list">
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
@@ -808,16 +808,16 @@ $currentPage = isset($_SERVER['SCRIPT_NAME']) ? basename($_SERVER['SCRIPT_NAME']
         <a href="service/website-designer-in-delhi">Website Designer in Delhi</a>
       </div>
     </div>
-    <div class="mobile-nav-item"><a href="blogs.php" class="mobile-nav-link" data-page="blogs.php">Blogs</a></div>
-    <div class="mobile-nav-item"><a href="case-studies.php" class="mobile-nav-link" data-page="case-studies.php">Case Studies</a></div>
+    <div class="mobile-nav-item"><a href="blogs" class="mobile-nav-link" data-page="blogs.php">Blogs</a></div>
+    <div class="mobile-nav-item"><a href="case-studies" class="mobile-nav-link" data-page="case-studies.php">Case Studies</a></div>
     <div class="mobile-nav-item">
-      <a href="contact.php" class="mobile-nav-link" data-page="contact.php">Contact</a>
+      <a href="contact" class="mobile-nav-link" data-page="contact.php">Contact</a>
     </div>
     <div class="mobile-contact-box">
-      <a href="tel:754464454546" class="topbar-link">Phone: 754464454546</a>
-      <a href="https://www.instagram.com/ritwik_sachdeva754/" target="_blank" rel="noopener noreferrer"
-        class="topbar-link">Instagram: @ritwik_sachdeva754</a>
-      <a href="contact.php" class="btn btn-primary" style="margin-top:6px;">Book a Consultation</a>
+      <a href="tel:8178501096" class="topbar-link">Phone: 8178501096</a>
+      <a href="https://www.instagram.com/ritwik_sachdeva_official/" target="_blank" rel="noopener noreferrer"
+        class="topbar-link">Instagram: @ritwik_sachdeva_official</a>
+      <a href="contact" class="btn btn-primary" style="margin-top:6px;">Book a Consultation</a>
     </div>
   </div>
 
@@ -829,13 +829,13 @@ $currentPage = isset($_SERVER['SCRIPT_NAME']) ? basename($_SERVER['SCRIPT_NAME']
 
       <div class="header-topbar-inner">
         <div class="topbar-contacts">
-          <a href="tel:9289626986" class="topbar-link" aria-label="Call Ritwik Sachdeva at 9289626986">
+          <a href="tel:8178501096" class="topbar-link" aria-label="Call Ritwik Sachdeva at 8178501096">
             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
               stroke-linejoin="round" aria-hidden="true">
               <path
                 d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z" />
             </svg>
-            <span>9289626986</span>
+            <span>8178501096</span>
           </a>
           <a href="https://www.instagram.com/ritwik_sachdeva_official/" target="_blank" rel="noopener noreferrer"
             class="topbar-link" aria-label="Instagram profile ritwik_sachdeva_official">
@@ -853,7 +853,7 @@ $currentPage = isset($_SERVER['SCRIPT_NAME']) ? basename($_SERVER['SCRIPT_NAME']
     </div>
 
     <div class="header-main">
-      <a href="index.php" class="brand-logo" aria-label="Ritwik Sachdeva Home">
+      <a href="./" class="brand-logo" aria-label="Ritwik Sachdeva Home">
         <span class="brand-mark" aria-hidden="true">
           <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#FFF9F3" stroke-width="2.2"
             stroke-linecap="round" stroke-linejoin="round">
@@ -868,10 +868,10 @@ $currentPage = isset($_SERVER['SCRIPT_NAME']) ? basename($_SERVER['SCRIPT_NAME']
       </a>
 
       <nav class="nav-desktop" aria-label="Primary Navigation">
-        <div class="nav-item"><a href="index.php" class="nav-link" data-page="index.php">Home</a></div>
-        <div class="nav-item"><a href="about.php" class="nav-link" data-page="about.php">About</a></div>
+        <div class="nav-item"><a href="./" class="nav-link" data-page="index.php">Home</a></div>
+        <div class="nav-item"><a href="about" class="nav-link" data-page="about.php">About</a></div>
         <div class="nav-item has-dropdown">
-          <a href="projects.php" class="nav-link active" data-page="projects.php" aria-haspopup="true">
+          <a href="projects" class="nav-link active" data-page="projects.php" aria-haspopup="true">
             Projects
             <svg class="nav-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
               aria-hidden="true">
@@ -879,19 +879,19 @@ $currentPage = isset($_SERVER['SCRIPT_NAME']) ? basename($_SERVER['SCRIPT_NAME']
             </svg>
           </a>
           <div class="dropdown-menu" role="menu">
-            <a href="projects.php?category=all" class="dropdown-link" role="menuitem">All Case Studies <span
+            <a href="projects?category=all" class="dropdown-link" role="menuitem">All Case Studies <span
                 class="dropdown-badge">6</span></a>
-            <a href="projects.php?category=Launch%20Campaigns" class="dropdown-link" role="menuitem">Launch
+            <a href="projects?category=Launch%20Campaigns" class="dropdown-link" role="menuitem">Launch
               Campaigns</a>
-            <a href="projects.php?category=Brand%20Strategy" class="dropdown-link" role="menuitem">Brand Strategy</a>
-            <a href="projects.php?category=E-commerce%20Growth" class="dropdown-link" role="menuitem">E-commerce
+            <a href="projects?category=Brand%20Strategy" class="dropdown-link" role="menuitem">Brand Strategy</a>
+            <a href="projects?category=E-commerce%20Growth" class="dropdown-link" role="menuitem">E-commerce
               Growth</a>
-            <a href="projects.php?category=Creative%20Strategy" class="dropdown-link" role="menuitem">Creative
+            <a href="projects?category=Creative%20Strategy" class="dropdown-link" role="menuitem">Creative
               Strategy</a>
           </div>
         </div>
         <div class="nav-item has-dropdown">
-          <a href="services.php" class="nav-link" data-page="services.php" aria-haspopup="true">
+          <a href="services" class="nav-link" data-page="services.php" aria-haspopup="true">
             Services
             <svg class="nav-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
               aria-hidden="true">
@@ -912,14 +912,14 @@ $currentPage = isset($_SERVER['SCRIPT_NAME']) ? basename($_SERVER['SCRIPT_NAME']
             <a href="service/website-designer-in-delhi" class="dropdown-link" role="menuitem">Website Designer in Delhi</a>
           </div>
         </div>
-        <div class="nav-item"><a href="blogs.php" class="nav-link" data-page="blogs.php">Blogs</a></div>
-        <div class="nav-item"><a href="case-studies.php" class="nav-link" data-page="case-studies.php">Case Studies</a></div>
-        <div class="nav-item"><a href="contact.php" class="nav-link" data-page="contact.php">Contact</a></div>
+        <div class="nav-item"><a href="blogs" class="nav-link" data-page="blogs.php">Blogs</a></div>
+        <div class="nav-item"><a href="case-studies" class="nav-link" data-page="case-studies.php">Case Studies</a></div>
+        <div class="nav-item"><a href="contact" class="nav-link" data-page="contact.php">Contact</a></div>
       </nav>
 
       <div class="header-actions">
         <div class="header-cta">
-          <a href="contact.php" class="btn btn-primary btn-sm">Let's Talk</a>
+          <a href="contact" class="btn btn-primary btn-sm">Let's Talk</a>
         </div>
         <button type="button" id="mobile-menu-toggle" class="mobile-toggle" aria-label="Open menu" aria-expanded="false"
           aria-controls="mobile-nav-drawer">
@@ -931,11 +931,11 @@ $currentPage = isset($_SERVER['SCRIPT_NAME']) ? basename($_SERVER['SCRIPT_NAME']
 
   <!-- Mobile Drawer -->
   <div id="mobile-nav-drawer" class="mobile-nav-drawer" aria-hidden="true">
-    <div class="mobile-nav-item"><a href="index.php" class="mobile-nav-link" data-page="index.php">Home</a></div>
-    <div class="mobile-nav-item"><a href="about.php" class="mobile-nav-link" data-page="about.php">About</a></div>
+    <div class="mobile-nav-item"><a href="./" class="mobile-nav-link" data-page="index.php">Home</a></div>
+    <div class="mobile-nav-item"><a href="about" class="mobile-nav-link" data-page="about.php">About</a></div>
     <div class="mobile-nav-item">
       <div class="mobile-nav-row">
-        <a href="projects.php" class="mobile-nav-link active" data-page="projects.php">Projects</a>
+        <a href="projects" class="mobile-nav-link active" data-page="projects.php">Projects</a>
         <button type="button" class="mobile-dropdown-btn" aria-expanded="false" aria-controls="mobile-projects-sub"
           aria-label="Toggle project categories">
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
@@ -944,16 +944,16 @@ $currentPage = isset($_SERVER['SCRIPT_NAME']) ? basename($_SERVER['SCRIPT_NAME']
         </button>
       </div>
       <div id="mobile-projects-sub" class="mobile-submenu">
-        <a href="projects.php?category=all">All Case Studies</a>
-        <a href="projects.php?category=Launch%20Campaigns">Launch Campaigns</a>
-        <a href="projects.php?category=Brand%20Strategy">Brand Strategy</a>
-        <a href="projects.php?category=E-commerce%20Growth">E-commerce Growth</a>
-        <a href="projects.php?category=Creative%20Strategy">Creative Strategy</a>
+        <a href="projects?category=all">All Case Studies</a>
+        <a href="projects?category=Launch%20Campaigns">Launch Campaigns</a>
+        <a href="projects?category=Brand%20Strategy">Brand Strategy</a>
+        <a href="projects?category=E-commerce%20Growth">E-commerce Growth</a>
+        <a href="projects?category=Creative%20Strategy">Creative Strategy</a>
       </div>
     </div>
     <div class="mobile-nav-item">
       <div class="mobile-nav-row">
-        <a href="services.php" class="mobile-nav-link" data-page="services.php">Services</a>
+        <a href="services" class="mobile-nav-link" data-page="services.php">Services</a>
         <button type="button" class="mobile-dropdown-btn" aria-expanded="false" aria-controls="mobile-services-sub"
           aria-label="Toggle services list">
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
@@ -975,15 +975,15 @@ $currentPage = isset($_SERVER['SCRIPT_NAME']) ? basename($_SERVER['SCRIPT_NAME']
         <a href="service/website-designer-in-delhi">Website Designer in Delhi</a>
       </div>
     </div>
-    <div class="mobile-nav-item"><a href="blogs.php" class="mobile-nav-link" data-page="blogs.php">Blogs</a></div>
-    <div class="mobile-nav-item"><a href="case-studies.php" class="mobile-nav-link" data-page="case-studies.php">Case Studies</a></div>
-    <div class="mobile-nav-item"><a href="contact.php" class="mobile-nav-link" data-page="contact.php">Contact</a>
+    <div class="mobile-nav-item"><a href="blogs" class="mobile-nav-link" data-page="blogs.php">Blogs</a></div>
+    <div class="mobile-nav-item"><a href="case-studies" class="mobile-nav-link" data-page="case-studies.php">Case Studies</a></div>
+    <div class="mobile-nav-item"><a href="contact" class="mobile-nav-link" data-page="contact.php">Contact</a>
     </div>
     <div class="mobile-contact-box">
-      <a href="tel:9289626986" class="topbar-link">Phone: 9289626986</a>
+      <a href="tel:8178501096" class="topbar-link">Phone: 8178501096</a>
       <a href="https://www.instagram.com/ritwik_sachdeva_official/" target="_blank" rel="noopener noreferrer"
         class="topbar-link">Instagram: @ritwik_sachdeva_official</a>
-      <a href="contact.php" class="btn btn-primary" style="margin-top:6px;">Book a Consultation</a>
+      <a href="contact" class="btn btn-primary" style="margin-top:6px;">Book a Consultation</a>
     </div>
   </div>
 
@@ -994,12 +994,12 @@ $currentPage = isset($_SERVER['SCRIPT_NAME']) ? basename($_SERVER['SCRIPT_NAME']
     <div class="header-topbar">
       <div class="header-topbar-inner">
         <div class="topbar-contacts">
-          <a href="tel:9289626986" class="topbar-link" aria-label="Call Ritwik Sachdeva at 9289626986">
+          <a href="tel:8178501096" class="topbar-link" aria-label="Call Ritwik Sachdeva at 8178501096">
             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
               stroke-linejoin="round" aria-hidden="true">
               <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z" />
             </svg>
-            <span>9289626986</span>
+            <span>8178501096</span>
           </a>
           <a href="https://www.instagram.com/ritwik_sachdeva_official/" target="_blank" rel="noopener noreferrer"
             class="topbar-link" aria-label="Instagram profile ritwik_sachdeva_official">
@@ -1016,7 +1016,7 @@ $currentPage = isset($_SERVER['SCRIPT_NAME']) ? basename($_SERVER['SCRIPT_NAME']
     </div>
 
     <div class="header-main">
-      <a href="index.php" class="brand-logo" aria-label="Ritwik Sachdeva Home">
+      <a href="./" class="brand-logo" aria-label="Ritwik Sachdeva Home">
         <span class="brand-mark" aria-hidden="true">
           <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#FFF9F3" stroke-width="2.2"
             stroke-linecap="round" stroke-linejoin="round">
@@ -1031,10 +1031,10 @@ $currentPage = isset($_SERVER['SCRIPT_NAME']) ? basename($_SERVER['SCRIPT_NAME']
       </a>
 
       <nav class="nav-desktop" aria-label="Primary Navigation">
-        <div class="nav-item"><a href="index.php" class="nav-link" data-page="index.php">Home</a></div>
-        <div class="nav-item"><a href="about.php" class="nav-link" data-page="about.php">About</a></div>
+        <div class="nav-item"><a href="./" class="nav-link" data-page="index.php">Home</a></div>
+        <div class="nav-item"><a href="about" class="nav-link" data-page="about.php">About</a></div>
         <div class="nav-item has-dropdown">
-          <a href="services.php" class="nav-link active" data-page="services.php" aria-haspopup="true">
+          <a href="services" class="nav-link active" data-page="services.php" aria-haspopup="true">
             Services
             <svg class="nav-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
               aria-hidden="true">
@@ -1055,14 +1055,14 @@ $currentPage = isset($_SERVER['SCRIPT_NAME']) ? basename($_SERVER['SCRIPT_NAME']
             <a href="service/website-designer-in-delhi" class="dropdown-link" role="menuitem">Website Designer in Delhi</a>
           </div>
         </div>
-        <div class="nav-item"><a href="blogs.php" class="nav-link" data-page="blogs.php">Blogs</a></div>
-        <div class="nav-item"><a href="case-studies.php" class="nav-link" data-page="case-studies.php">Case Studies</a></div>
-        <div class="nav-item"><a href="contact.php" class="nav-link" data-page="contact.php">Contact</a></div>
+        <div class="nav-item"><a href="blogs" class="nav-link" data-page="blogs.php">Blogs</a></div>
+        <div class="nav-item"><a href="case-studies" class="nav-link" data-page="case-studies.php">Case Studies</a></div>
+        <div class="nav-item"><a href="contact" class="nav-link" data-page="contact.php">Contact</a></div>
       </nav>
 
       <div class="header-actions">
         <div class="header-cta">
-          <a href="contact.php" class="btn btn-primary btn-sm">Let's Talk</a>
+          <a href="contact" class="btn btn-primary btn-sm">Let's Talk</a>
         </div>
         <button type="button" id="mobile-menu-toggle" class="mobile-toggle" aria-label="Open menu" aria-expanded="false"
           aria-controls="mobile-nav-drawer">
@@ -1073,11 +1073,11 @@ $currentPage = isset($_SERVER['SCRIPT_NAME']) ? basename($_SERVER['SCRIPT_NAME']
   </header>
 
   <div id="mobile-nav-drawer" class="mobile-nav-drawer" aria-hidden="true">
-    <div class="mobile-nav-item"><a href="index.php" class="mobile-nav-link" data-page="index.php">Home</a></div>
-    <div class="mobile-nav-item"><a href="about.php" class="mobile-nav-link" data-page="about.php">About</a></div>
+    <div class="mobile-nav-item"><a href="./" class="mobile-nav-link" data-page="index.php">Home</a></div>
+    <div class="mobile-nav-item"><a href="about" class="mobile-nav-link" data-page="about.php">About</a></div>
     <div class="mobile-nav-item">
       <div class="mobile-nav-row">
-        <a href="services.php" class="mobile-nav-link active" data-page="services.php">Services</a>
+        <a href="services" class="mobile-nav-link active" data-page="services.php">Services</a>
         <button type="button" class="mobile-dropdown-btn" aria-expanded="false" aria-controls="mobile-services-sub"
           aria-label="Toggle services list">
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
@@ -1099,14 +1099,14 @@ $currentPage = isset($_SERVER['SCRIPT_NAME']) ? basename($_SERVER['SCRIPT_NAME']
         <a href="service/website-designer-in-delhi">Website Designer in Delhi</a>
       </div>
     </div>
-    <div class="mobile-nav-item"><a href="blogs.php" class="mobile-nav-link" data-page="blogs.php">Blogs</a></div>
-    <div class="mobile-nav-item"><a href="case-studies.php" class="mobile-nav-link" data-page="case-studies.php">Case Studies</a></div>
-    <div class="mobile-nav-item"><a href="contact.php" class="mobile-nav-link" data-page="contact.php">Contact</a></div>
+    <div class="mobile-nav-item"><a href="blogs" class="mobile-nav-link" data-page="blogs.php">Blogs</a></div>
+    <div class="mobile-nav-item"><a href="case-studies" class="mobile-nav-link" data-page="case-studies.php">Case Studies</a></div>
+    <div class="mobile-nav-item"><a href="contact" class="mobile-nav-link" data-page="contact.php">Contact</a></div>
     <div class="mobile-contact-box">
-      <a href="tel:9289626986" class="topbar-link">Phone: 9289626986</a>
+      <a href="tel:8178501096" class="topbar-link">Phone: 8178501096</a>
       <a href="https://www.instagram.com/ritwik_sachdeva_official/" target="_blank" rel="noopener noreferrer"
         class="topbar-link">Instagram: @ritwik_sachdeva_official</a>
-      <a href="contact.php" class="btn btn-primary" style="margin-top:6px;">Book a Consultation</a>
+      <a href="contact" class="btn btn-primary" style="margin-top:6px;">Book a Consultation</a>
     </div>
   </div>
 

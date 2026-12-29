@@ -6,8 +6,9 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <?php $basePath = rtrim(str_replace(DIRECTORY_SEPARATOR, '/', dirname($_SERVER['SCRIPT_NAME'])), '/'); ?>
   <base href="<?= htmlspecialchars(($basePath === '' ? '' : $basePath) . '/', ENT_QUOTES, 'UTF-8') ?>">
-  <title>SMO Services in Delhi — Social Media Optimization Consultant | Ritwik Sachdeva</title>
-  <meta name="description" content="Ritwik Sachdeva provides social media optimization (SMO) services in Delhi for businesses that want their social profiles to actually contribute to visibility, trust, and organic reach — not just look active.">
+  <title>SMO Services in Delhi</title>
+  <meta name="description" content="SMO Services in Delhi — Ritwik Sachdeva optimizes your social profiles for better visibility, engagement &amp; organic reach. Get a free consultation today!">
+  <link rel="canonical" href="https://ritwiksachdeva.in/service/smo-services-in-delhi">
   <meta property="og:title" content="SMO Services in Delhi — Social Media Optimization Consultant | Ritwik Sachdeva">
   <meta property="og:description" content="Ritwik Sachdeva provides social media optimization (SMO) services in Delhi for businesses that want their social profiles to actually contribute to visibility, trust, and organic reach — not just look active.">
   <meta property="og:type" content="website">
@@ -65,7 +66,7 @@
         <div class="cta-banner reveal">
           <p>Ritwik Sachdeva provides social media optimization (SMO) services in Delhi for businesses that want their social profiles to actually contribute to visibility, trust, and organic reach — not just look active.</p>
           <p>This is different from running paid social ads: SMO is the ongoing work of optimizing profiles, content, and engagement so a brand's social presence builds real, organic momentum over time.</p>
-          <a href="contact.php" class="btn btn-primary">Book a Consultation</a>
+          <a href="contact" class="btn btn-primary">Book a Consultation</a>
         </div>
         <div class="service-info reveal">
           <h3>SMO Services in Delhi - Social Media Optimization Consultant</h3>
@@ -216,7 +217,7 @@
               </button>
               <div id="faq-panel-6" class="faq-panel" aria-hidden="true">
                 <div class="faq-panel-inner">
-                  <p>Profile and branding fixes show up immediately; engagement improvements typically build over one to three months; meaningful organic reach and follower growth usually takes several months of consistent execution. Organic growth is inherently slower than paid — that's expected, not a red flag</p>
+                  <p>Profile and branding fixes show up immediately; engagement improvements typically build over one to three months; meaningful organic reach and follower growth usually takes several months of consistent execution. Organic growth is inherently slower than paid — that's expected, not a red flag.</p>
                 </div>
               </div>
             </div>
@@ -228,7 +229,7 @@
             <p>If your social profiles look active but aren't driving real trust or organic reach, that's usually the right starting point for a conversation. Get in touch with Ritwik Sachdeva to talk through your social media optimization strategy.</p>
           </div>
           <div class="cta-banner-actions">
-            <a href="contact.php" class="btn btn-primary">Book a Consultation</a>
+            <a href="contact" class="btn btn-primary">Book a Consultation</a>
           </div>
         </div>
       </div>
@@ -239,13 +240,13 @@
   <?php include __DIR__ . '/includes/footer.php'; ?>
 
   <aside class="floating-dock" aria-label="Quick Contact and Scroll Actions">
-    <a href="tel:9289626986" class="dock-btn dock-call" data-tooltip="Call" aria-label="Call Ritwik Sachdeva">
+    <a href="tel:8178501096" class="dock-btn dock-call" data-tooltip="Call" aria-label="Call Ritwik Sachdeva">
       <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
         <path
           d="M6.62 10.79a15.05 15.05 0 0 0 6.59 6.59l2.2-2.2a1 1 0 0 1 1.01-.24c1.12.37 2.33.57 3.58.57a1 1 0 0 1 1 1V20a1 1 0 0 1-1 1C10.61 21 3 13.39 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.46.57 3.58a1 1 0 0 1-.25 1.01l-2.2 2.2z" />
       </svg>
     </a>
-    <a href="https://wa.me/919289626986" target="_blank" rel="noopener noreferrer" class="dock-btn dock-whatsapp"
+    <a href="https://wa.me/918178501096" target="_blank" rel="noopener noreferrer" class="dock-btn dock-whatsapp"
       data-tooltip="WhatsApp" aria-label="Chat on WhatsApp">
       <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
         <path

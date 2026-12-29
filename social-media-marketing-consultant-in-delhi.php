@@ -6,8 +6,9 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <?php $basePath = rtrim(str_replace(DIRECTORY_SEPARATOR, '/', dirname($_SERVER['SCRIPT_NAME'])), '/'); ?>
   <base href="<?= htmlspecialchars(($basePath === '' ? '' : $basePath) . '/', ENT_QUOTES, 'UTF-8') ?>">
-  <title>Social Media Marketing (SMM) Consultant in Delhi — Ritwik Sachdeva</title>
-  <meta name="description" content="Ritwik Sachdeva is a social media marketing consultant in Delhi built around one idea: social media should be judged by leads, conversions, and revenue — not just likes and follower counts.">
+  <title>Social Media Marketing Consultant in Delhi</title>
+  <meta name="description" content="Social Media Marketing Consultant in Delhi — Ritwik Sachdeva delivers performance-driven Meta Ads &amp; content strategy. Book a free consultation today!">
+  <link rel="canonical" href="https://ritwiksachdeva.in/service/social-media-marketing-consultant-in-delhi">
   <meta property="og:title" content="Social Media Marketing (SMM) Consultant in Delhi — Ritwik Sachdeva">
   <meta property="og:description" content="Ritwik Sachdeva is a social media marketing consultant in Delhi built around one idea: social media should be judged by leads, conversions, and revenue — not just likes and follower counts.">
   <meta property="og:type" content="website">
@@ -65,7 +66,7 @@
         </div>
         <div class="cta-banner reveal">
           <p>Ritwik Sachdeva is a social media marketing consultant in Delhi built around one idea: social media should be judged by leads, conversions, and revenue — not just likes and follower counts. This covers the full scope of social media marketing, from strategy and content to paid advertising and performance tracking, for businesses that want their social channels to be a real growth engine, not a side project.</p>
-          <a href="contact.php" class="btn btn-primary">Book a Consultation <span aria-hidden="true">→</span></a>
+          <a href="contact" class="btn btn-primary">Book a Consultation <span aria-hidden="true">→</span></a>
         </div>
         <div class="service-info reveal">
           <h3>Social Media Marketing Consultant in Delhi</h3>
@@ -173,7 +174,7 @@
             <p>Service: Meta Ads</p>
             <p>Objective: Awareness</p>
             <p>Cost Per Result: ₹1.94</p>
-            <p>View Case Study →</p>
+            <p><a href="https://ritwiksachdeva.in/digital-marketing-case-study-for-ngo">View Case Study →</a></p>
           </div>
           <h3>Is Hiring an SMM Agency Worth It for Small Businesses?</h3>
           <p>For small businesses specifically, it depends on the alternative. Managing social media well – strategy, consistent content, community response, and paid campaigns – takes real time weekly, and doing it inconsistently often produces worse results than not doing it at all. An SMM consultant is generally worth it when a business wants social media to contribute to leads or sales, not just maintain a presence, and doesn’t have the internal bandwidth to run it properly. For businesses only needing occasional posting with no growth goal attached, a lighter, cheaper approach may be enough.</p>
@@ -302,7 +303,7 @@
             <p>If your social channels are getting engagement but not translating into leads or sales, that's usually the right starting point for a conversation. Get in touch with Ritwik Sachdeva to talk through your social media marketing strategy.</p>
           </div>
           <div class="cta-banner-actions">
-            <a href="contact.php" class="btn btn-primary">Book a Consultation</a>
+            <a href="contact" class="btn btn-primary">Book a Consultation</a>
           </div>
         </div>
       </div>
@@ -313,13 +314,13 @@
   <?php include __DIR__ . '/includes/footer.php'; ?>
 
   <aside class="floating-dock" aria-label="Quick Contact and Scroll Actions">
-    <a href="tel:9289626986" class="dock-btn dock-call" data-tooltip="Call" aria-label="Call Ritwik Sachdeva">
+    <a href="tel:8178501096" class="dock-btn dock-call" data-tooltip="Call" aria-label="Call Ritwik Sachdeva">
       <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
         <path
           d="M6.62 10.79a15.05 15.05 0 0 0 6.59 6.59l2.2-2.2a1 1 0 0 1 1.01-.24c1.12.37 2.33.57 3.58.57a1 1 0 0 1 1 1V20a1 1 0 0 1-1 1C10.61 21 3 13.39 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.46.57 3.58a1 1 0 0 1-.25 1.01l-2.2 2.2z" />
       </svg>
     </a>
-    <a href="https://wa.me/919289626986" target="_blank" rel="noopener noreferrer" class="dock-btn dock-whatsapp"
+    <a href="https://wa.me/918178501096" target="_blank" rel="noopener noreferrer" class="dock-btn dock-whatsapp"
       data-tooltip="WhatsApp" aria-label="Chat on WhatsApp">
       <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
         <path

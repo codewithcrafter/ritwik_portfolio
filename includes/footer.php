@@ -24,9 +24,9 @@ $currentPage = isset($_SERVER['SCRIPT_NAME']) ? basename($_SERVER['SCRIPT_NAME']
           <h3 class="footer-heading">Quick Links</h3>
           <ul class="footer-links">
             <li><a href="https://ritwiksachdeva.in/">Home</a></li>
-            <li><a href="https://ritwiksachdeva.in/about-us/">About Us</a></li>
-            <li><a href="https://ritwiksachdeva.in/blogs/">Blogs</a></li>
-            <li><a href="https://ritwiksachdeva.in/contact-us/">Contact Us</a></li>
+            <li><a href="https://ritwiksachdeva.in/about">About Us</a></li>
+            <li><a href="https://ritwiksachdeva.in/blogs">Blogs</a></li>
+            <li><a href="https://ritwiksachdeva.in/contact">Contact Us</a></li>
           </ul>
         </div>
         <div>
@@ -48,8 +48,8 @@ $currentPage = isset($_SERVER['SCRIPT_NAME']) ? basename($_SERVER['SCRIPT_NAME']
         <div>
           <h3 class="footer-heading">Let's Connect</h3>
           <ul class="footer-links">
-            <li><a href="mailto:Info@ritwiksachdeva.in">Info@ritwiksachdeva.in</a></li>
-            <li><a href="tel:9289626986">9289626986</a></li>
+            <li><a href="mailto:work@ritwiksachdeva.in">work@ritwiksachdeva.in</a></li>
+            <li><a href="tel:8178501096">8178501096</a></li>
             <li><span class="footer-connect-text">Delhi, India</span></li>
           </ul>
         </div>
@@ -104,9 +104,9 @@ $currentPage = isset($_SERVER['SCRIPT_NAME']) ? basename($_SERVER['SCRIPT_NAME']
           <h3 class="footer-heading">Quick Links</h3>
           <ul class="footer-links">
             <li><a href="https://ritwiksachdeva.in/">Home</a></li>
-            <li><a href="https://ritwiksachdeva.in/about-us/">About Us</a></li>
-            <li><a href="https://ritwiksachdeva.in/blogs/">Blogs</a></li>
-            <li><a href="https://ritwiksachdeva.in/contact-us/">Contact Us</a></li>
+            <li><a href="https://ritwiksachdeva.in/about">About Us</a></li>
+            <li><a href="https://ritwiksachdeva.in/blogs">Blogs</a></li>
+            <li><a href="https://ritwiksachdeva.in/contact">Contact Us</a></li>
           </ul>
         </div>
         <div>
@@ -130,8 +130,8 @@ $currentPage = isset($_SERVER['SCRIPT_NAME']) ? basename($_SERVER['SCRIPT_NAME']
         <div>
           <h3 class="footer-heading">Let's Connect</h3>
           <ul class="footer-links">
-            <li><a href="mailto:Info@ritwiksachdeva.in">Info@ritwiksachdeva.in</a></li>
-            <li><a href="tel:9289626986">9289626986</a></li>
+            <li><a href="mailto:work@ritwiksachdeva.in">work@ritwiksachdeva.in</a></li>
+            <li><a href="tel:8178501096">8178501096</a></li>
             <li><span class="footer-connect-text">Delhi, India</span></li>
           </ul>
         </div>
@@ -185,10 +185,10 @@ $currentPage = isset($_SERVER['SCRIPT_NAME']) ? basename($_SERVER['SCRIPT_NAME']
         <div>
           <h3 class="footer-heading">Quick Links</h3>
           <ul class="footer-links">
-            <li><a href="index.php">Home</a></li>
-            <li><a href="about.php">About Us</a></li>
-            <li><a href="blogs.php">Blogs</a></li>
-            <li><a href="contact.php">Contact Us</a></li>
+            <li><a href="./">Home</a></li>
+            <li><a href="about">About Us</a></li>
+            <li><a href="blogs">Blogs</a></li>
+            <li><a href="contact">Contact Us</a></li>
           </ul>
         </div>
         <div>
@@ -210,8 +210,8 @@ $currentPage = isset($_SERVER['SCRIPT_NAME']) ? basename($_SERVER['SCRIPT_NAME']
         <div>
           <h3 class="footer-heading">Let's Connect</h3>
           <ul class="footer-links">
-            <li><a href="mailto:Info@ritwiksachdeva.in">Info@ritwiksachdeva.in</a></li>
-            <li><a href="tel:9289626986">9289626986</a></li>
+            <li><a href="mailto:work@ritwiksachdeva.in">work@ritwiksachdeva.in</a></li>
+            <li><a href="tel:8178501096">8178501096</a></li>
             <li><span class="footer-connect-text">Delhi, India</span></li>
           </ul>
         </div>
@@ -265,11 +265,11 @@ $currentPage = isset($_SERVER['SCRIPT_NAME']) ? basename($_SERVER['SCRIPT_NAME']
         <div>
           <h3 class="footer-heading">Quick Links</h3>
           <ul class="footer-links">
-            <li><a href="index.php">Home</a></li>
-            <li><a href="about.php">About Us</a></li>
-            <li><a href="blogs.php">Blogs</a></li>
-            <li><a href="case-studies.php">Case Studies</a></li>
-            <li><a href="contact.php">Contact Us</a></li>
+            <li><a href="./">Home</a></li>
+            <li><a href="about">About Us</a></li>
+            <li><a href="blogs">Blogs</a></li>
+            <li><a href="case-studies">Case Studies</a></li>
+            <li><a href="contact">Contact Us</a></li>
           </ul>
         </div>
         <div>
@@ -291,8 +291,8 @@ $currentPage = isset($_SERVER['SCRIPT_NAME']) ? basename($_SERVER['SCRIPT_NAME']
         <div>
           <h3 class="footer-heading">Let's Connect</h3>
           <ul class="footer-links">
-            <li><a href="mailto:Info@ritwiksachdeva.in">Info@ritwiksachdeva.in</a></li>
-            <li><a href="tel:9289626386">9289626386</a></li>
+            <li><a href="mailto:work@ritwiksachdeva.in">work@ritwiksachdeva.in</a></li>
+            <li><a href="tel:8178501096">8178501096</a></li>
             <li><span class="footer-connect-text">Delhi, India</span></li>
           </ul>
         </div>
@@ -346,10 +346,10 @@ $currentPage = isset($_SERVER['SCRIPT_NAME']) ? basename($_SERVER['SCRIPT_NAME']
         <div>
           <h3 class="footer-heading">Quick Links</h3>
           <ul class="footer-links">
-            <li><a href="index.php">Home</a></li>
-            <li><a href="about.php">About Us</a></li>
-            <li><a href="blogs.php">Blogs</a></li>
-            <li><a href="contact.php">Contact Us</a></li>
+            <li><a href="./">Home</a></li>
+            <li><a href="about">About Us</a></li>
+            <li><a href="blogs">Blogs</a></li>
+            <li><a href="contact">Contact Us</a></li>
           </ul>
         </div>
         <div>
@@ -371,8 +371,8 @@ $currentPage = isset($_SERVER['SCRIPT_NAME']) ? basename($_SERVER['SCRIPT_NAME']
         <div>
           <h3 class="footer-heading">Let's Connect</h3>
           <ul class="footer-links">
-            <li><a href="mailto:Info@ritwiksachdeva.in">Info@ritwiksachdeva.in</a></li>
-            <li><a href="tel:9289626386">9289626386</a></li>
+            <li><a href="mailto:work@ritwiksachdeva.in">work@ritwiksachdeva.in</a></li>
+            <li><a href="tel:8178501096">8178501096</a></li>
             <li><span class="footer-connect-text">Delhi, India</span></li>
           </ul>
         </div>
@@ -427,9 +427,9 @@ $currentPage = isset($_SERVER['SCRIPT_NAME']) ? basename($_SERVER['SCRIPT_NAME']
           <h3 class="footer-heading">Quick Links</h3>
           <ul class="footer-links">
             <li><a href="https://ritwiksachdeva.in/">Home</a></li>
-            <li><a href="https://ritwiksachdeva.in/about-us/">About Us</a></li>
-            <li><a href="https://ritwiksachdeva.in/blogs/">Blogs</a></li>
-            <li><a href="https://ritwiksachdeva.in/contact-us/">Contact Us</a></li>
+            <li><a href="https://ritwiksachdeva.in/about">About Us</a></li>
+            <li><a href="https://ritwiksachdeva.in/blogs">Blogs</a></li>
+            <li><a href="https://ritwiksachdeva.in/contact">Contact Us</a></li>
           </ul>
         </div>
         <div>
@@ -453,8 +453,8 @@ $currentPage = isset($_SERVER['SCRIPT_NAME']) ? basename($_SERVER['SCRIPT_NAME']
         <div>
           <h3 class="footer-heading">Let's Connect</h3>
           <ul class="footer-links">
-            <li><a href="mailto:Info@ritwiksachdeva.in">Info@ritwiksachdeva.in</a></li>
-            <li><a href="tel:9289626986">9289626986</a></li>
+            <li><a href="mailto:work@ritwiksachdeva.in">work@ritwiksachdeva.in</a></li>
+            <li><a href="tel:8178501096">8178501096</a></li>
             <li><span class="footer-connect-text">Delhi, India</span></li>
           </ul>
         </div>
@@ -509,9 +509,9 @@ $currentPage = isset($_SERVER['SCRIPT_NAME']) ? basename($_SERVER['SCRIPT_NAME']
           <h3 class="footer-heading">Quick Links</h3>
           <ul class="footer-links">
             <li><a href="https://ritwiksachdeva.in/">Home</a></li>
-            <li><a href="https://ritwiksachdeva.in/about-us/">About Us</a></li>
-            <li><a href="https://ritwiksachdeva.in/blogs/">Blogs</a></li>
-            <li><a href="https://ritwiksachdeva.in/contact-us/">Contact Us</a></li>
+            <li><a href="https://ritwiksachdeva.in/about">About Us</a></li>
+            <li><a href="https://ritwiksachdeva.in/blogs">Blogs</a></li>
+            <li><a href="https://ritwiksachdeva.in/contact">Contact Us</a></li>
           </ul>
         </div>
         <div>
@@ -533,8 +533,8 @@ $currentPage = isset($_SERVER['SCRIPT_NAME']) ? basename($_SERVER['SCRIPT_NAME']
         <div>
           <h3 class="footer-heading">Let's Connect</h3>
           <ul class="footer-links">
-            <li><a href="mailto:Info@ritwiksachdeva.in">Info@ritwiksachdeva.in</a></li>
-            <li><a href="tel:9289626986">9289626986</a></li>
+            <li><a href="mailto:work@ritwiksachdeva.in">work@ritwiksachdeva.in</a></li>
+            <li><a href="tel:8178501096">8178501096</a></li>
             <li><span class="footer-connect-text">Delhi, India</span></li>
           </ul>
         </div>

@@ -15,7 +15,7 @@ Custom web design solutions that turn website visitors into paying clients.
 
 Ritwik Sachdeva designs and develops websites in Delhi that are built to do more than look good — every layout, page structure, and CTA placement is planned with conversion and SEO in mind from the start, not added on afterward. This is web design built by someone who also works across SEO, PPC, and digital marketing strategy — so the site isn't just handed off looking finished; it's built to actually perform once it's live.
 
-[Book a Consultation](https://ritwiksachdeva.in/contact-us/)
+[Book a Consultation](https://ritwiksachdeva.in/contact)
 
 Speed: 99/100
 
@@ -151,7 +151,7 @@ Yes – SEO-friendly architecture, page speed, and technical structure are built
 
 If your current website looks fine but isn't generating leads, or it was never really built with SEO or conversions in mind, that's usually the right starting point for a conversation. Get in touch with Ritwik Sachdeva to talk through your web design and development needs.
 
-[Book a Consultation](https://ritwiksachdeva.in/contact-us/)
+[Book a Consultation](https://ritwiksachdeva.in/contact)
 
 ## Canonical URL
 

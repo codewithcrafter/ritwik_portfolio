@@ -17,7 +17,7 @@ function cmsIncludeWithPage(string $includeFile, string $fallbackScriptName): vo
 {
     $orig = $_SERVER['SCRIPT_NAME'] ?? '';
     $base = basename($orig);
-    if ($base === 'blog.php' || $base === 'case-study.php' || $base === '') {
+    if ($base === 'blog.php' || $base === 'case-study.php' || $base === 'slug-router.php' || $base === '') {
         $_SERVER['SCRIPT_NAME'] = '/' . ltrim($fallbackScriptName, '/');
     }
     include $includeFile;
@@ -37,9 +37,8 @@ function cmsRenderNotFound(): void
 function cmsBlogUrl(string $slug): string
 {
     $clean = trim($slug);
-    $staticFile = dirname(__DIR__) . '/' . $clean . '.php';
-    if ($clean !== '' && preg_match('/^[a-z0-9-]+$/', $clean) && is_file($staticFile)) {
-        return $clean . '.php';
+    if ($clean !== '' && preg_match('/^[a-z0-9-]+$/', $clean)) {
+        return $clean;
     }
     return 'blog.php?slug=' . rawurlencode($clean);
 }
@@ -47,9 +46,8 @@ function cmsBlogUrl(string $slug): string
 function cmsCaseStudyUrl(string $slug): string
 {
     $clean = trim($slug);
-    $staticFile = dirname(__DIR__) . '/' . $clean . '.php';
-    if ($clean !== '' && preg_match('/^[a-z0-9-]+$/', $clean) && is_file($staticFile)) {
-        return $clean . '.php';
+    if ($clean !== '' && preg_match('/^[a-z0-9-]+$/', $clean)) {
+        return $clean;
     }
     return 'case-study.php?slug=' . rawurlencode($clean);
 }
@@ -128,13 +126,13 @@ function cmsRenderFloatingDockAndScripts(): void
 {
     ?>
   <aside class="floating-dock" aria-label="Quick Contact and Scroll Actions">
-    <a href="tel:9289626986" class="dock-btn dock-call" data-tooltip="Call" aria-label="Call Ritwik Sachdeva">
+    <a href="tel:8178501096" class="dock-btn dock-call" data-tooltip="Call" aria-label="Call Ritwik Sachdeva">
       <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
         <path
           d="M6.62 10.79a15.05 15.05 0 0 0 6.59 6.59l2.2-2.2a1 1 0 0 1 1.01-.24c1.12.37 2.33.57 3.58.57a1 1 0 0 1 1 1V20a1 1 0 0 1-1 1C10.61 21 3 13.39 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.46.57 3.58a1 1 0 0 1-.25 1.01l-2.2 2.2z" />
       </svg>
     </a>
-    <a href="https://wa.me/919289626986" target="_blank" rel="noopener noreferrer" class="dock-btn dock-whatsapp"
+    <a href="https://wa.me/918178501096" target="_blank" rel="noopener noreferrer" class="dock-btn dock-whatsapp"
       data-tooltip="WhatsApp" aria-label="Chat on WhatsApp">
       <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
         <path
@@ -246,6 +244,9 @@ function cmsRenderBlogDetailPage(array $blog): void
     }
     $ogImage = trim((string) ($blog['og_image'] ?? '')) ?: ($featuredImage !== '' ? $featuredImage : 'assets/images/project-creative.jpg');
     $canonicalUrl = trim((string) ($blog['canonical_url'] ?? ''));
+    if ($canonicalUrl === '' && trim((string) ($blog['slug'] ?? '')) !== '') {
+        $canonicalUrl = 'https://ritwiksachdeva.in/' . ltrim(trim((string) $blog['slug']), '/');
+    }
 
     $contentHtml = (string) ($blog['content_html'] ?? '');
     $faqHeading = trim((string) ($blog['faq_heading'] ?? ''));
@@ -482,7 +483,7 @@ function cmsRenderBlogDetailPage(array $blog): void
     <section class="page-banner">
       <div class="container">
         <nav class="breadcrumb" aria-label="Breadcrumb">
-          <a href="index.php">Home</a> <span>/</span> <a href="blogs.php">Blogs</a> <span>/</span> <span><?= cmsEsc($title) ?></span>
+          <a href="./">Home</a> <span>/</span> <a href="blogs">Blogs</a> <span>/</span> <span><?= cmsEsc($title) ?></span>
         </nav>
       </div>
     </section>
@@ -533,6 +534,9 @@ function cmsRenderCaseStudyDetailPage(array $cs): void
     $ogImage = trim((string) ($cs['og_image'] ?? ''))
         ?: (trim((string) ($cs['featured_image'] ?? '')) ?: 'assets/images/project-ads.jpg');
     $canonicalUrl = trim((string) ($cs['canonical_url'] ?? ''));
+    if ($canonicalUrl === '' && trim((string) ($cs['slug'] ?? '')) !== '') {
+        $canonicalUrl = 'https://ritwiksachdeva.in/' . ltrim(trim((string) $cs['slug']), '/');
+    }
 
     $metaBadge = trim((string) ($cs['meta_badge'] ?? ''));
     $topActionText = trim((string) ($cs['top_action_text'] ?? ''));
@@ -553,7 +557,7 @@ function cmsRenderCaseStudyDetailPage(array $cs): void
     $ctaHeading = trim((string) ($cs['cta_heading'] ?? ''));
     $ctaText = trim((string) ($cs['cta_text'] ?? ''));
     $ctaBtnText = trim((string) ($cs['cta_btn_text'] ?? 'Contact Us'));
-    $ctaBtnUrl = trim((string) ($cs['cta_btn_url'] ?? 'https://ritwiksachdeva.in/contact-us/'));
+    $ctaBtnUrl = trim((string) ($cs['cta_btn_url'] ?? 'https://ritwiksachdeva.in/contact'));
     $hasLeadImage = stripos($leadIntroHtml, '<img') !== false;
     ?>
 <!DOCTYPE html>
@@ -811,7 +815,7 @@ function cmsRenderCaseStudyDetailPage(array $cs): void
     <section class="page-banner">
       <div class="container">
         <nav class="breadcrumb" aria-label="Breadcrumb">
-          <a href="index.php">Home</a> <span>/</span> <a href="case-studies.php">Case Studies</a> <span>/</span> <span><?= cmsEsc($title) ?></span>
+          <a href="./">Home</a> <span>/</span> <a href="case-studies">Case Studies</a> <span>/</span> <span><?= cmsEsc($title) ?></span>
         </nav>
       </div>
     </section>

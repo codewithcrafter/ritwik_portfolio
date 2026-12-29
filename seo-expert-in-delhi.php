@@ -6,8 +6,9 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <?php $basePath = rtrim(str_replace(DIRECTORY_SEPARATOR, '/', dirname($_SERVER['SCRIPT_NAME'])), '/'); ?>
   <base href="<?= htmlspecialchars(($basePath === '' ? '' : $basePath) . '/', ENT_QUOTES, 'UTF-8') ?>">
-  <title>SEO Expert in Delhi — Ritwik Sachdeva</title>
-  <meta name="description" content="Ritwik Sachdeva works as an SEO consultant and specialist for businesses in Delhi that need organic search to actually produce something — rankings that hold up after a Google core update, not just a short-term bump.">
+  <title>SEO Expert in Delhi</title>
+  <meta name="description" content="Hire an SEO expert in Delhi for technical SEO, local SEO &amp; organic growth strategies. Ritwik Sachdeva delivers real results. Book a free consultation today!">
+  <link rel="canonical" href="https://ritwiksachdeva.in/service/seo-expert-in-delhi">
   <meta property="og:title" content="SEO Expert in Delhi — Ritwik Sachdeva">
   <meta property="og:description" content="Ritwik Sachdeva works as an SEO consultant and specialist for businesses in Delhi that need organic search to actually produce something — rankings that hold up after a Google core update, not just a short-term bump.">
   <meta property="og:type" content="website">
@@ -65,7 +66,7 @@
         </div>
         <div class="cta-banner reveal">
           <p>Ritwik Sachdeva works as an SEO consultant and specialist for businesses in Delhi that need organic search to actually produce something — rankings that hold up after a Google core update, not just a short-term bump. The work covers organic search marketing strategy end to end: technical SEO and auditing, on-page and off-page structure, and increasingly, how a site shows up in AI Overviews and generative search results, not just the traditional 10 blue links.</p>
-          <a href="contact.php" class="btn btn-primary">Book a Consultation <span aria-hidden="true">→</span></a>
+          <a href="contact" class="btn btn-primary">Book a Consultation <span aria-hidden="true">→</span></a>
         </div>
         <div class="service-info reveal">
           <h3>SEO Expert in Delhi</h3>
@@ -230,7 +231,7 @@
             <p>If your organic traffic has plateaued, your rankings dropped after a core update, or your site barely shows up in AI Overviews, that's usually the right starting point for a conversation. Get in touch with Ritwik Sachdeva to talk through your SEO strategy.</p>
           </div>
           <div class="cta-banner-actions">
-            <a href="contact.php" class="btn btn-primary">Book a Consultation</a>
+            <a href="contact" class="btn btn-primary">Book a Consultation</a>
           </div>
         </div>
       </div>
@@ -241,13 +242,13 @@
   <?php include __DIR__ . '/includes/footer.php'; ?>
 
   <aside class="floating-dock" aria-label="Quick Contact and Scroll Actions">
-    <a href="tel:9289626986" class="dock-btn dock-call" data-tooltip="Call" aria-label="Call Ritwik Sachdeva">
+    <a href="tel:8178501096" class="dock-btn dock-call" data-tooltip="Call" aria-label="Call Ritwik Sachdeva">
       <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
         <path
           d="M6.62 10.79a15.05 15.05 0 0 0 6.59 6.59l2.2-2.2a1 1 0 0 1 1.01-.24c1.12.37 2.33.57 3.58.57a1 1 0 0 1 1 1V20a1 1 0 0 1-1 1C10.61 21 3 13.39 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.46.57 3.58a1 1 0 0 1-.25 1.01l-2.2 2.2z" />
       </svg>
     </a>
-    <a href="https://wa.me/919289626986" target="_blank" rel="noopener noreferrer" class="dock-btn dock-whatsapp"
+    <a href="https://wa.me/918178501096" target="_blank" rel="noopener noreferrer" class="dock-btn dock-whatsapp"
       data-tooltip="WhatsApp" aria-label="Chat on WhatsApp">
       <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
         <path

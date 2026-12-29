@@ -89,7 +89,7 @@ Client Satisfaction Rate
 
 Get a personalized digital marketing roadmap designed to increase traffic, leads, and revenue.
 
-[Start Your Growth Plan](https://ritwiksachdeva.in/contact-us/)
+[Start Your Growth Plan](https://ritwiksachdeva.in/contact)
 
 The Person Behind The Work
 

@@ -15,7 +15,7 @@ High-Converting Video Ads and ROI-Driven Video Marketing, Edited to Actually Hol
 
 Ritwik Sachdeva provides freelance video editing services in Delhi for businesses and content creators who need video that's edited with a purpose — Instagram Reels and YouTube Shorts built for retention, corporate and promotional videos built for clarity, and ad creatives built to convert, not just look polished.
 
-[Book a Consultation →](https://ritwiksachdeva.in/contact-us/)
+[Book a Consultation →](https://ritwiksachdeva.in/contact)
 
 ## Video Editing Services in Delhi
 
@@ -159,7 +159,7 @@ Video editing works better when the editor understands what the finished video n
 
 If your Reels aren't holding attention or your ad creatives aren't driving results, that's usually the right starting point for a conversation. Get in touch with Ritwik Sachdeva to talk through your video editing needs.
 
-[Book a Consultation](https://ritwiksachdeva.in/contact-us/)
+[Book a Consultation](https://ritwiksachdeva.in/contact)
 
 Scroll to Top
 

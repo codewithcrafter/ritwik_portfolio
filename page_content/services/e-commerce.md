@@ -15,7 +15,7 @@ Running a seller account or online store well takes more than listing products a
 
 Ritwik Sachdeva provides e-commerce management services in Delhi across Amazon, Flipkart, and Shopify, handling the operational and growth work so sellers and D2C brands can scale without those details slipping through the cracks.
 
-[Book a Consultation](https://ritwiksachdeva.in/contact-us/)
+[Book a Consultation](https://ritwiksachdeva.in/contact)
 
 ## What End-to-End E-Commerce Account Management Includes
 
@@ -149,7 +149,7 @@ E-commerce performance depends on more than account maintenance. Experience acro
 
 If your Amazon, Flipkart, or Shopify store isn't converting the way it should — slow order growth, rising ad costs, or account health issues piling up — that's usually the right starting point for a conversation. Get in touch with Ritwik Sachdeva to talk through your e-commerce management needs.
 
-[Book a Consultation](https://ritwiksachdeva.in/contact-us/)
+[Book a Consultation](https://ritwiksachdeva.in/contact)
 
 Scroll to Top
 

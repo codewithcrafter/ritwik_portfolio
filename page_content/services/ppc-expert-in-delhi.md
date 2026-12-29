@@ -15,7 +15,7 @@ Maximizing return on ad spend (ROAS) and lowering acquisition costs through data
 
 Ritwik Sachdeva works as a PPC expert and Google Ads consultant for businesses across Delhi that want paid search to be judged by cost per acquisition and revenue, not just clicks and impressions. This covers Google Search, Shopping, Display, and YouTube advertising, along with the account structure and tracking work that determines whether a campaign can actually be optimized in the first place.
 
-[Book a Consultation](https://ritwiksachdeva.in/contact-us/)
+[Book a Consultation](https://ritwiksachdeva.in/contact)
 
 ## What a PPC / Google Ads Consultant Actually Does
 
@@ -141,7 +141,7 @@ Yes — the service covers Search, Shopping/PMax, Display remarketing, and YouTu
 
 If your campaigns are generating clicks but not qualified leads, or your cost per acquisition keeps creeping up without a clear reason, that's usually the right starting point for a conversation. Get in touch with Ritwik Sachdeva to talk through your PPC and Google Ads strategy.
 
-[Book a Consultation](https://ritwiksachdeva.in/contact-us/)
+[Book a Consultation](https://ritwiksachdeva.in/contact)
 
 Scroll to Top
 
