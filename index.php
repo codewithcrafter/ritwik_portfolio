@@ -5,6 +5,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Best Digital Marketing Consultant in Delhi - Ritwik Sachdeva</title>
+  <link rel="canonical" href="https://ritwiksachdeva.in/">
   <meta name="description"
     content="Ritwik Sachdeva is a digital marketing consultant in Delhi working with startups, D2C brands, SMEs, and B2B companies across Delhi to plan and run digital marketing that's built around measurable results - not just channel activity.">
   <meta property="og:title" content="Best Digital Marketing Consultant in Delhi - Ritwik Sachdeva">

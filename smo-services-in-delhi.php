@@ -1,4 +1,4 @@
-<?php require_once __DIR__ . '/includes/service_urls.php'; ?>
+﻿<?php require_once __DIR__ . '/includes/service_urls.php'; ?>
 <!DOCTYPE html>
 <html lang="en" data-theme="light">
 
@@ -22,6 +22,8 @@
     href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,600;1,9..40,400&family=Plus+Jakarta+Sans:wght@500;600;700&display=swap"
     rel="stylesheet">
   <link rel="stylesheet" href="css/style.css?v=20261228">
+  <link rel="stylesheet" href="css/service-redesign.css?v=20261230">
+  <link rel="stylesheet" href="css/service-detail-v3.css?v=20261230">
   <style>
     .faq-item.is-open .faq-panel {
       max-height: 600px;
@@ -45,7 +47,7 @@
   <?php require_once __DIR__ . '/includes/service_urls.php'; renderSiteSchemaMarkup(basename(__FILE__)); ?>
 </head>
 
-<body class="service-detail-page">
+<body class="service-detail-page sr-page sr-v3">
   <div id="site-preloader" class="preloader" aria-hidden="true">
     <div class="preloader-mark">
       <svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="#FFF9F3" stroke-width="2"
@@ -61,24 +63,30 @@
   <?php include __DIR__ . '/includes/header.php'; ?>
 
   <main>
-    <section class="service-showcase-band bg-white">
-      <div class="container">
-        <div class="section-heading reveal">
-          <h2>SMO Services in Delhi — Social Media Optimization Consultant | Ritwik Sachdeva</h2>
-        </div>
-        <div class="cta-banner reveal">
-          <p>Ritwik Sachdeva provides social media optimization (SMO) services in Delhi for businesses that want their social profiles to actually contribute to visibility, trust, and organic reach — not just look active.</p>
+    <section class="sr-hero">
+      <div class="sr-container">
+        <div class="sr-hero-grid">
+          <div class="sr-hero-copy reveal">
+            <span class="sr-eyebrow">SMO Services</span>
+            <h2>SMO Services in Delhi — Social Media Optimization Consultant | Ritwik Sachdeva</h2>
+            <p>Ritwik Sachdeva provides social media optimization (SMO) services in Delhi for businesses that want their social profiles to actually contribute to visibility, trust, and organic reach — not just look active.</p>
           <p>This is different from running paid social ads: SMO is the ongoing work of optimizing profiles, content, and engagement so a brand's social presence builds real, organic momentum over time.</p>
-          <a href="contact-us/" class="btn btn-primary">Book a Consultation</a>
+          <a href="contact-us/" class="sr-btn-primary">Book a Consultation</a>
+          </div>
+          <?php $heroServiceName = 'SMO Services'; include __DIR__ . '/includes/service_hero_form.php'; ?>
         </div>
+      </div>
+    </section>
+    <section class="sr-section">
+      <div class="sr-container">
         <div class="service-info reveal">
           <h3>What SMO Actually Means (And How It’s Different From SMM)</h3>
-          <div class="service-grid">
-            <article class="home-service-card reveal">
+          <div class="sr-grid">
+            <article class="sr-card reveal">
               <h4>SMO — Social Media Optimization</h4>
               <p>SMO is the foundational, largely organic work – optimizing profiles, bios, visual consistency, hashtag strategy, and posting patterns so a brand’s social presence is discoverable and credible on its own.</p>
             </article>
-            <article class="home-service-card reveal">
+            <article class="sr-card reveal">
               <h4>SMM — Social Media Marketing</h4>
               <p>SMM more often refers to the broader marketing activity built on top of that foundation, including paid promotion and campaign-driven content.</p>
             </article>
@@ -87,35 +95,35 @@
           <h3>How Social Media Optimization Helps SEO Ranking</h3>
           <p>Social signals aren’t a direct Google ranking factor the way backlinks or technical SEO are, but SMO supports SEO in a few concrete ways: optimized social profiles rank in search results for brand name searches, consistent cross-platform branding reinforces brand trust and authority building (which ties into E-E-A-T signals), and social media traffic to a website is a real, trackable channel that reduces dependence on organic search alone. A brand with strong organic social presence also tends to get referenced and linked more, which indirectly supports SEO over time.</p>
           <h3>SMO Services in Delhi – Platform by Platform</h3>
-          <div class="service-grid">
-            <article class="home-service-card reveal">
+          <div class="sr-grid">
+            <article class="sr-card reveal">
               <h4>Instagram</h4>
               <p>Profile branding, grid layout and visual aesthetics, bio optimization with high-converting CTAs, strategic hashtag research</p>
             </article>
-            <article class="home-service-card reveal">
+            <article class="sr-card reveal">
               <h4>Facebook</h4>
               <p>Business page setup and optimization, page categorization, CTA buttons, and content structure for organic reach</p>
             </article>
-            <article class="home-service-card reveal">
+            <article class="sr-card reveal">
               <h4>LinkedIn</h4>
               <p>Company page optimization and personal branding – especially relevant for B2B social media consulting and founder-led brand building</p>
             </article>
-            <article class="home-service-card reveal">
+            <article class="sr-card reveal">
               <h4>YouTube</h4>
               <p>Channel SEO and video metadata – titles, descriptions, and tags structured for discoverability, not just upload consistency</p>
             </article>
-            <article class="home-service-card reveal">
+            <article class="sr-card reveal">
               <h4>Twitter/X</h4>
               <p>Profile and bio optimization, positioning for the platform’s faster-moving, conversation-driven format</p>
             </article>
-            <article class="home-service-card reveal">
+            <article class="sr-card reveal">
               <h4>Pinterest &amp; Google Business Profile</h4>
               <p>Social signal optimization that also supports local business promotion in Delhi and Google Maps visibility</p>
             </article>
           </div>
           <h3>What’s Included in an SMO Engagement</h3>
           <p>A structured SMO engagement typically covers:</p>
-          <ul class="service-features">
+          <ul class="sr-list">
             <li>Social media audit &amp; profile scoring – a clear-eyed look at where each profile currently stands before anything gets changed</li>
             <li>Strategic hashtag research &amp; architecture – built around actual discoverability, not just trending tags</li>
             <li>Bio optimization with high-converting CTAs across every active platform</li>
@@ -125,7 +133,7 @@
             <li>Competitor social benchmarking – understanding what’s working for comparable brands before setting targets</li>
           </ul>
           <h3>Who This Is For</h3>
-          <ul class="service-features">
+          <ul class="sr-list">
             <li>Local businesses in Delhi wanting stronger local audience targeting and visibility across Instagram, Facebook, and Google Business Profile</li>
             <li>B2B companies that need LinkedIn-first social media consulting rather than a consumer-style content calendar</li>
             <li>B2C and D2C brands focused on organic social media growth and cross-platform brand identity</li>
@@ -135,18 +143,18 @@
           <p>Most business owners can post on social media. The gap is usually strategy and consistency: knowing which platform actually matters for your audience, what a real hashtag and content architecture looks like versus guesswork, and how to read engagement data well enough to adjust course. An SMO consultant also brings an outside, competitor-aware view of what’s actually working in your specific market – something that’s hard to see clearly from inside your own brand.</p>
           <h3>How Long Organic SMO Takes to Show Results</h3>
           <p>Organic social growth is genuinely slower than paid – that’s a fair expectation to set upfront rather than after the fact.</p>
-          <div class="service-grid">
-            <article class="home-service-card reveal">
+          <div class="sr-grid">
+            <article class="sr-card reveal">
               <span>1</span>
               <h4>Immediately</h4>
               <p>Early changes — a profile audit, bio and branding fixes — show up immediately.</p>
             </article>
-            <article class="home-service-card reveal">
+            <article class="sr-card reveal">
               <span>2</span>
               <h4>1–3 Months</h4>
               <p>Engagement rate improvements from better content and hashtag strategy typically build over one to three months.</p>
             </article>
-            <article class="home-service-card reveal">
+            <article class="sr-card reveal">
               <span>3</span>
               <h4>Several Months+</h4>
               <p>Meaningful organic reach and follower quality growth usually takes several months of consistent execution, since organic social algorithms reward sustained activity over sudden spikes.</p>
@@ -225,13 +233,13 @@
             </div>
           </div>
         </div>
-        <div class="cta-banner reveal">
+        <div class="sr-cta-banner reveal">
           <div class="cta-banner-content">
             <h3>Start Building a Social Presence That Actually Converts</h3>
             <p>If your social profiles look active but aren't driving real trust or organic reach, that's usually the right starting point for a conversation. Get in touch with Ritwik Sachdeva to talk through your social media optimization strategy.</p>
           </div>
           <div class="cta-banner-actions">
-            <a href="contact-us/" class="btn btn-primary">Book a Consultation</a>
+            <a href="contact-us/" class="sr-btn-primary">Book a Consultation</a>
           </div>
         </div>
       </div>
@@ -284,6 +292,7 @@
   <script src="js/forms.js?v=20261224"></script>
   <script src="js/popup.js?v=20261224"></script>
   <script src="js/chatbot.js"></script>
+  <script src="js/service-detail-v3.js?v=20261230"></script>
 </body>
 
 </html>

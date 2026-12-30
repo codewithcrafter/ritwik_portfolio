@@ -1,4 +1,4 @@
-<?php require_once __DIR__ . '/includes/service_urls.php'; ?>
+﻿<?php require_once __DIR__ . '/includes/service_urls.php'; ?>
 <!DOCTYPE html>
 <html lang="en" data-theme="light">
 
@@ -22,6 +22,8 @@
     href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,600;1,9..40,400&family=Plus+Jakarta+Sans:wght@500;600;700&display=swap"
     rel="stylesheet">
   <link rel="stylesheet" href="css/style.css?v=20261228">
+  <link rel="stylesheet" href="css/service-redesign.css?v=20261230">
+  <link rel="stylesheet" href="css/service-detail-v3.css?v=20261230">
   <style>
     .faq-item.is-open .faq-panel {
       max-height: 600px;
@@ -45,7 +47,7 @@
   <?php require_once __DIR__ . '/includes/service_urls.php'; renderSiteSchemaMarkup(basename(__FILE__)); ?>
 </head>
 
-<body class="service-detail-page">
+<body class="service-detail-page sr-page sr-v3">
   <div id="site-preloader" class="preloader" aria-hidden="true">
     <div class="preloader-mark">
       <svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="#FFF9F3" stroke-width="2"
@@ -61,67 +63,73 @@
   <?php include __DIR__ . '/includes/header.php'; ?>
 
   <main>
-    <section class="service-showcase-band bg-white">
-      <div class="container">
-        <div class="section-heading reveal">
-          <p>Turning social engagement into qualified leads and revenue.</p>
+    <section class="sr-hero">
+      <div class="sr-container">
+        <div class="sr-hero-grid">
+          <div class="sr-hero-copy reveal">
+            <span class="sr-eyebrow">Social Media Marketing</span>
+            <p>Turning social engagement into qualified leads and revenue.</p>
           <h2>Social Media Marketing (SMM) Consultant in Delhi — Ritwik Sachdeva</h2>
+            <p>Ritwik Sachdeva is a social media marketing consultant in Delhi built around one idea: social media should be judged by leads, conversions, and revenue — not just likes and follower counts. This covers the full scope of social media marketing, from strategy and content to paid advertising and performance tracking, for businesses that want their social channels to be a real growth engine, not a side project.</p>
+          <a href="contact-us/" class="sr-btn-primary">Book a Consultation <span aria-hidden="true">→</span></a>
+          </div>
+          <?php $heroServiceName = 'Social Media Marketing'; include __DIR__ . '/includes/service_hero_form.php'; ?>
         </div>
-        <div class="cta-banner reveal">
-          <p>Ritwik Sachdeva is a social media marketing consultant in Delhi built around one idea: social media should be judged by leads, conversions, and revenue — not just likes and follower counts. This covers the full scope of social media marketing, from strategy and content to paid advertising and performance tracking, for businesses that want their social channels to be a real growth engine, not a side project.</p>
-          <a href="contact-us/" class="btn btn-primary">Book a Consultation <span aria-hidden="true">→</span></a>
-        </div>
+      </div>
+    </section>
+    <section class="sr-section">
+      <div class="sr-container">
         <div class="service-info reveal">
           <h3>Social Media Management vs. Social Media Advertising</h3>
-          <div class="service-grid">
-            <article class="home-service-card reveal">
+          <div class="sr-grid">
+            <article class="sr-card reveal">
               <h4>▦  Social Media Management</h4>
               <p>is the ongoing work – content calendar, posting, community management, and brand voice consistency across platforms.</p>
             </article>
-            <article class="home-service-card reveal">
+            <article class="sr-card reveal">
               <h4>↗  Social Media Advertising</h4>
               <p>is paid: Meta Ads, LinkedIn campaigns, and other paid placements aimed at specific outcomes like leads or conversions, tracked against cost per lead (CPL) and cost per click (CPC).</p>
             </article>
           </div>
           <p>A strong SMM approach treats these as connected, not separate – organic content builds the audience and trust that make paid campaigns convert better, and paid data reveals what content and messaging actually resonate, which then feeds back into the organic strategy.</p>
           <h3>What Ritwik Sachdeva SMM Covers</h3>
-          <div class="service-grid">
-            <article class="home-service-card reveal">
+          <div class="sr-grid">
+            <article class="sr-card reveal">
               <span aria-hidden="true">◧</span>
               <h4>Social Media Management &amp; Strategy</h4>
               <p>End-to-end social media management and creative execution – planning, content calendars, and consistent posting built around actual brand goals, not just a fill-up content grid.</p>
             </article>
-            <article class="home-service-card reveal">
+            <article class="sr-card reveal">
               <span aria-hidden="true">♢</span>
               <h4>Meta Ads Management (Facebook &amp; Instagram Advertising)</h4>
               <p>Data-driven social media ad campaigns with high ROAS as the target metric – built on audience segmentation and lookalike audiences rather than broad, unoptimized targeting.</p>
             </article>
-            <article class="home-service-card reveal">
+            <article class="sr-card reveal">
               <span aria-hidden="true">♙</span>
               <h4>LinkedIn B2B Marketing &amp; Thought Leadership</h4>
               <p>Company page management and personal brand positioning for B2B founders and executives – relevant for corporate and B2B brands where LinkedIn drives more qualified conversations than consumer platforms.</p>
             </article>
-            <article class="home-service-card reveal">
+            <article class="sr-card reveal">
               <span aria-hidden="true">▣</span>
               <h4>Short-Form Video &amp; Instagram Reels Production</h4>
               <p>Reels and short-form content built for organic reach, close-form videos designed around the core narrative to give visibility without ad spend.</p>
             </article>
-            <article class="home-service-card reveal">
+            <article class="sr-card reveal">
               <span aria-hidden="true">▣</span>
               <h4>YouTube Video Marketing &amp; Ads</h4>
               <p>Channel strategy and video ad campaigns for brands where longer-form content supports trust and consideration, not just top-of-funnel awareness.</p>
             </article>
-            <article class="home-service-card reveal">
+            <article class="sr-card reveal">
               <span aria-hidden="true">♙</span>
               <h4>Influencer Marketing &amp; Brand Activations</h4>
               <p>Influencer partnerships and campaign-based activations aligned with brand positioning, rather than one-off paid shoutouts with no strategic fit.</p>
             </article>
-            <article class="home-service-card reveal">
+            <article class="sr-card reveal">
               <span aria-hidden="true">▢</span>
               <h4>Community Management &amp; Response Handling</h4>
               <p>Timely response handling and community engagement – the unglamorous part of SMM that directly affects how a brand is perceived by the people already following it.</p>
             </article>
-            <article class="home-service-card reveal">
+            <article class="sr-card reveal">
               <span aria-hidden="true">♢</span>
               <h4>Social Listening &amp; Online Reputation Management (ORM)</h4>
               <p>Monitoring brand mentions and sentiment across platforms, and managing reputation proactively rather than only reacting once something’s already gone wrong.</p>
@@ -129,47 +137,47 @@
           </div>
           <h3>Performance-Focused SMM: The Numbers That Actually Matter</h3>
           <p>A social media marketing agency that can’t explain its numbers isn’t really doing performance marketing. The metrics that matter most:</p>
-          <div class="service-grid">
-            <article class="home-service-card reveal">
+          <div class="sr-grid">
+            <article class="sr-card reveal">
               <span aria-hidden="true">⌁</span>
               <h4>Return on Ad Spend (ROAS)</h4>
               <p>the core measure of whether paid social spend is actually profitable</p>
             </article>
-            <article class="home-service-card reveal">
+            <article class="sr-card reveal">
               <span aria-hidden="true">$</span>
               <h4>Cost Per Lead (CPL) &amp; Cost Per Click (CPC)</h4>
               <p>tracked and optimized, not just reported after the fact</p>
             </article>
-            <article class="home-service-card reveal">
+            <article class="sr-card reveal">
               <span aria-hidden="true">♙</span>
               <h4>Target audience segmentation &amp; lookalike audiences</h4>
               <p>built from real customer data where available, not guesswork</p>
             </article>
-            <article class="home-service-card reveal">
+            <article class="sr-card reveal">
               <span aria-hidden="true">▣</span>
               <h4>Social media lead generation &amp; sales funnels</h4>
               <p>so campaigns are connected to an actual conversion path, not just engagement</p>
             </article>
-            <article class="home-service-card reveal">
+            <article class="sr-card reveal">
               <span aria-hidden="true">▦</span>
               <h4>Conversion Rate Optimization (CRO)</h4>
               <p>on landing pages and forms that receive social traffic, since a great ad with a weak landing page wastes spend</p>
             </article>
-            <article class="home-service-card reveal">
+            <article class="sr-card reveal">
               <span aria-hidden="true">◉</span>
               <h4>Brand recall &amp; viral reach analytics</h4>
               <p>for awareness-stage campaigns where the goal is visibility rather than an immediate click</p>
             </article>
           </div>
           <h3>Who This Is For</h3>
-          <div class="service-grid">
-            <article class="home-service-card reveal"><span aria-hidden="true">✓</span><p>D2C brands, e-commerce stores &amp; startups wanting performance-based social media that connects directly to sales</p></article>
-            <article class="home-service-card reveal"><span aria-hidden="true">✓</span><p>Small and medium enterprises (SMEs/MSMEs in Delhi) that need social media management without hiring a full in-house team</p></article>
-            <article class="home-service-card reveal"><span aria-hidden="true">✓</span><p>Corporate B2B brands that need LinkedIn-led thought leadership and lead generation rather than a consumer content calendar</p></article>
-            <article class="home-service-card reveal"><span aria-hidden="true">✓</span><p>Businesses across South Delhi, Gurgaon, Noida, West Delhi, and Faridabad – strategy fundamentals stay consistent, but audience and platform mix are adjusted to the local market</p></article>
+          <div class="sr-grid">
+            <article class="sr-card reveal"><span aria-hidden="true">✓</span><p>D2C brands, e-commerce stores &amp; startups wanting performance-based social media that connects directly to sales</p></article>
+            <article class="sr-card reveal"><span aria-hidden="true">✓</span><p>Small and medium enterprises (SMEs/MSMEs in Delhi) that need social media management without hiring a full in-house team</p></article>
+            <article class="sr-card reveal"><span aria-hidden="true">✓</span><p>Corporate B2B brands that need LinkedIn-led thought leadership and lead generation rather than a consumer content calendar</p></article>
+            <article class="sr-card reveal"><span aria-hidden="true">✓</span><p>Businesses across South Delhi, Gurgaon, Noida, West Delhi, and Faridabad – strategy fundamentals stay consistent, but audience and platform mix are adjusted to the local market</p></article>
           </div>
           <h3>Case Study Of Ngo Meta Ads Campaign</h3>
-          <div class="home-service-card reveal">
+          <div class="sr-card reveal">
             <h4>NGO Meta Ads Campaign</h4>
             <p>Reached 88,520 people with just ₹171.58 ad spend</p>
             <p>Service: Meta Ads</p>
@@ -298,13 +306,13 @@
             </div>
           </div>
         </div>
-        <div class="cta-banner reveal">
+        <div class="sr-cta-banner reveal">
           <div class="cta-banner-content">
             <h3>Start Turning Social Media Into Real Revenue</h3>
             <p>If your social channels are getting engagement but not translating into leads or sales, that's usually the right starting point for a conversation. Get in touch with Ritwik Sachdeva to talk through your social media marketing strategy.</p>
           </div>
           <div class="cta-banner-actions">
-            <a href="contact-us/" class="btn btn-primary">Book a Consultation</a>
+            <a href="contact-us/" class="sr-btn-primary">Book a Consultation</a>
           </div>
         </div>
       </div>
@@ -357,6 +365,7 @@
   <script src="js/forms.js?v=20261224"></script>
   <script src="js/popup.js?v=20261224"></script>
   <script src="js/chatbot.js"></script>
+  <script src="js/service-detail-v3.js?v=20261230"></script>
 </body>
 
 </html>

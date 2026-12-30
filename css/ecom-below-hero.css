@@ -1,0 +1,624 @@
+/* ==========================================================================
+   E-Commerce Management Services — Art-Directed Below-Hero Redesign
+   Scoped exclusively to .ecom-v2 (hero, header, footer untouched)
+   ========================================================================== */
+
+.ecom-v2 .ec-b-section {
+  padding: 64px 0;
+}
+
+.ecom-v2 .ec-b-section--white {
+  background: #FFFFFF;
+}
+
+.ecom-v2 .ec-b-section--surface {
+  background: #EAE6DF;
+}
+
+.ecom-v2 .ec-b-section--dark {
+  position: relative;
+  overflow: hidden;
+  background: radial-gradient(circle at 85% 20%, rgba(184, 155, 94, 0.16), transparent 45%),
+              linear-gradient(135deg, #1D2E2B 0%, #243A35 100%);
+  color: #FFFFFF;
+}
+
+/* Safe horizontal clearance so floating dock never overlaps content */
+@media (min-width: 1025px) {
+  .ecom-v2 .ec-b-section .sr-container {
+    width: min(1240px, calc(100% - 128px));
+    padding-left: 16px;
+    padding-right: 16px;
+  }
+}
+
+.ecom-v2 .ec-b-head {
+  margin-bottom: 28px;
+}
+
+.ecom-v2 .ec-b-head h2 {
+  font-size: clamp(1.6rem, 2.5vw, 2.15rem);
+  line-height: 1.2;
+  color: #1D2E2B;
+  margin: 0;
+}
+
+.ecom-v2 .ec-b-accent-line {
+  width: 52px;
+  height: 3px;
+  background: #B89B5E;
+  border-radius: 3px;
+  margin-top: 14px;
+}
+
+/* 1. End-to-End Asymmetrical Editorial + Connected System Visual */
+.ecom-v2 .ec-b-editorial {
+  display: grid;
+  grid-template-columns: minmax(0, 0.9fr) minmax(0, 1.1fr);
+  gap: 40px;
+  align-items: start;
+}
+
+.ecom-v2 .ec-b-system-map {
+  margin-top: 24px;
+  padding: 20px;
+  border-radius: 14px;
+  background: #FFFFFF;
+  border: 1px solid rgba(37, 43, 42, 0.1);
+  display: grid;
+  gap: 10px;
+}
+
+.ecom-v2 .ec-b-system-node {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 10px 12px;
+  border-radius: 9px;
+  background: #F7F5F0;
+  font-size: 0.88rem;
+  font-weight: 600;
+  color: #1D2E2B;
+}
+
+.ecom-v2 .ec-b-system-dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: #315B55;
+  flex-shrink: 0;
+}
+
+.ecom-v2 .ec-b-panels {
+  display: grid;
+  gap: 18px;
+}
+
+.ecom-v2 .ec-b-panel {
+  background: #FFFFFF;
+  border: 1px solid rgba(37, 43, 42, 0.1);
+  border-left: 4px solid #315B55;
+  border-radius: 14px;
+  padding: 24px 26px;
+}
+
+.ecom-v2 .ec-b-panel-head {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 10px;
+}
+
+.ecom-v2 .ec-b-icon {
+  width: 38px;
+  height: 38px;
+  border-radius: 10px;
+  background: rgba(49, 91, 85, 0.1);
+  color: #315B55;
+  display: grid;
+  place-items: center;
+  flex-shrink: 0;
+  transition: transform 0.24s cubic-bezier(0.22, 1, 0.36, 1), background 0.24s ease, color 0.24s ease;
+}
+
+.ecom-v2 .ec-b-panel h3 {
+  margin: 0;
+  font-size: 1.1rem;
+  color: #1D2E2B;
+}
+
+.ecom-v2 .ec-b-panel p {
+  margin: 0;
+  color: #525B59;
+  line-height: 1.7;
+}
+
+/* 2. Amazon & Flipkart 4x2 Bento Grid (Featured + Standard) */
+.ecom-v2 .ec-b-bento {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 18px;
+}
+
+.ecom-v2 .ec-b-card {
+  position: relative;
+  overflow: hidden;
+  background: linear-gradient(180deg, #FFFFFF 0%, #F7F5F0 100%);
+  border: 1px solid rgba(37, 43, 42, 0.1);
+  border-top: 3px solid rgba(49, 91, 85, 0.25);
+  border-radius: 14px;
+  padding: 22px;
+  transition: transform 0.24s cubic-bezier(0.22, 1, 0.36, 1), border-color 0.24s ease, box-shadow 0.24s ease;
+}
+
+.ecom-v2 .ec-b-card--featured {
+  background: linear-gradient(160deg, #1D2E2B 0%, #315B55 100%);
+  border-color: transparent;
+  border-top: 3px solid #B89B5E;
+}
+
+.ecom-v2 .ec-b-card--featured h3 {
+  color: #FFFFFF;
+}
+
+.ecom-v2 .ec-b-card--featured p {
+  color: rgba(255, 255, 255, 0.86);
+}
+
+.ecom-v2 .ec-b-card--featured .ec-b-icon {
+  background: rgba(255, 255, 255, 0.14);
+  color: #FFFFFF;
+}
+
+.ecom-v2 .ec-b-card:hover {
+  transform: translateY(-4px);
+  border-top-color: #315B55;
+  box-shadow: 0 14px 30px rgba(29, 46, 43, 0.08);
+}
+
+.ecom-v2 .ec-b-card--featured:hover {
+  border-top-color: #B89B5E;
+}
+
+.ecom-v2 .ec-b-card:hover .ec-b-icon {
+  transform: scale(1.08);
+}
+
+.ecom-v2 .ec-b-card h3 {
+  font-size: 1.03rem;
+  color: #1D2E2B;
+  margin: 14px 0 8px;
+}
+
+.ecom-v2 .ec-b-card p {
+  font-size: 0.92rem;
+  color: #525B59;
+  line-height: 1.65;
+  margin: 0;
+}
+
+.ecom-v2 .ec-b-card::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  opacity: 0;
+  background: radial-gradient(240px circle at var(--mx, 50%) var(--my, 50%), rgba(49, 91, 85, 0.08), transparent 70%);
+  transition: opacity 260ms ease;
+}
+
+.ecom-v2 .ec-b-card:hover::after {
+  opacity: 1;
+}
+
+/* 3. Shopify Split Layout */
+.ecom-v2 .ec-b-split {
+  display: grid;
+  grid-template-columns: minmax(0, 1.15fr) minmax(0, 0.85fr);
+  gap: 40px;
+  align-items: center;
+}
+
+.ecom-v2 .ec-b-visual-card {
+  background: #FFFFFF;
+  border: 1px solid rgba(37, 43, 42, 0.1);
+  border-top: 4px solid #315B55;
+  border-radius: 16px;
+  padding: 24px;
+  box-shadow: 0 16px 36px rgba(29, 46, 43, 0.07);
+}
+
+.ecom-v2 .ec-b-visual-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 12px 14px;
+  border-radius: 10px;
+  background: #F7F5F0;
+  margin-top: 10px;
+  font-size: 0.9rem;
+  font-weight: 600;
+  color: #1D2E2B;
+}
+
+.ecom-v2 .ec-b-visual-row span {
+  color: #315B55;
+  font-size: 0.82rem;
+}
+
+/* 4. Audience Segment Grid (Balanced 6-col: 3x2 + 2x3 = zero empty slot) */
+.ecom-v2 .ec-b-audience {
+  display: grid;
+  grid-template-columns: repeat(6, minmax(0, 1fr));
+  gap: 18px;
+}
+
+.ecom-v2 .ec-b-audience-card {
+  grid-column: span 2;
+  background: #FFFFFF;
+  border: 1px solid rgba(37, 43, 42, 0.1);
+  border-radius: 14px;
+  padding: 22px;
+  display: flex;
+  gap: 14px;
+  align-items: flex-start;
+  transition: transform 0.2s ease, border-color 0.2s ease;
+}
+
+.ecom-v2 .ec-b-audience-card:nth-child(4),
+.ecom-v2 .ec-b-audience-card:nth-child(5) {
+  grid-column: span 3;
+}
+
+.ecom-v2 .ec-b-audience-card:hover {
+  transform: translateY(-2px);
+  border-color: #315B55;
+}
+
+.ecom-v2 .ec-b-audience-card p {
+  margin: 0;
+  font-size: 0.94rem;
+  line-height: 1.65;
+  color: #252B2A;
+}
+
+/* 5. In-House vs Outsourcing Comparison */
+.ecom-v2 .ec-b-compare {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+  gap: 24px;
+  margin-top: 24px;
+}
+
+.ecom-v2 .ec-b-compare-col {
+  background: #F7F5F0;
+  border: 1px solid rgba(37, 43, 42, 0.1);
+  border-radius: 14px;
+  padding: 24px;
+}
+
+.ecom-v2 .ec-b-compare-col--accent {
+  background: #FFFFFF;
+  border-color: #315B55;
+  border-left: 4px solid #315B55;
+}
+
+.ecom-v2 .ec-b-compare-col h3 {
+  margin: 0 0 10px;
+  font-size: 1.08rem;
+  color: #1D2E2B;
+}
+
+.ecom-v2 .ec-b-compare-col p {
+  margin: 0;
+  color: #525B59;
+  line-height: 1.7;
+}
+
+/* 6. Compliance / Suspension Panel */
+.ecom-v2 .ec-b-compliance {
+  background: #FFFFFF;
+  border: 1px solid rgba(37, 43, 42, 0.12);
+  border-left: 5px solid #B89B5E;
+  border-radius: 16px;
+  padding: 32px;
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr);
+  gap: 24px;
+  align-items: start;
+}
+
+/* 7. RTO/DTO Workflow Visual */
+.ecom-v2 .ec-b-rto-flow {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 14px;
+  margin-top: 22px;
+}
+
+.ecom-v2 .ec-b-rto-node {
+  background: #FFFFFF;
+  border: 1px solid rgba(37, 43, 42, 0.1);
+  border-radius: 12px;
+  padding: 16px 18px;
+  font-size: 0.9rem;
+  font-weight: 600;
+  color: #1D2E2B;
+}
+
+/* 8. Pricing Models 3 Blocks */
+.ecom-v2 .ec-b-pricing {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 18px;
+  margin-top: 24px;
+}
+
+.ecom-v2 .ec-b-pricing-block {
+  background: #F7F5F0;
+  border: 1px solid rgba(37, 43, 42, 0.1);
+  border-top: 3px solid #B89B5E;
+  border-radius: 12px;
+  padding: 22px;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.ecom-v2 .ec-b-pricing-block h3 {
+  margin: 0;
+  font-size: 1.02rem;
+  color: #1D2E2B;
+}
+
+/* 9. Dark-Green Partner Section */
+.ecom-v2 .ec-b-section--dark h2 {
+  color: #FFFFFF;
+}
+
+.ecom-v2 .ec-b-section--dark p {
+  color: rgba(255, 255, 255, 0.88);
+  max-width: 72ch;
+}
+
+/* 10. FAQ Left-Alignment Enforcement */
+.ecom-v2 .faq-list {
+  max-width: 920px;
+}
+
+.ecom-v2 .faq-trigger {
+  text-align: left;
+  justify-content: space-between;
+}
+
+.ecom-v2 .faq-question {
+  text-align: left;
+}
+
+.ecom-v2 .faq-panel-inner p {
+  text-align: left;
+}
+
+.ecom-v2 .faq-chevron {
+  transition: transform 280ms cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.ecom-v2 .faq-item.is-open .faq-chevron {
+  transform: rotate(180deg);
+}
+
+/* 11. Final CTA */
+.ecom-v2 .ec-b-final-cta {
+  position: relative;
+  overflow: hidden;
+  background: radial-gradient(circle at top right, rgba(184, 155, 94, 0.24), transparent 55%),
+              linear-gradient(135deg, #1D2E2B 0%, #315B55 100%);
+  border-radius: 18px;
+  padding: 44px 40px;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 24px;
+}
+
+.ecom-v2 .ec-b-final-cta h3 {
+  color: #FFFFFF;
+  font-size: clamp(1.45rem, 2.3vw, 1.95rem);
+  margin: 0 0 8px;
+}
+
+.ecom-v2 .ec-b-final-cta p {
+  color: rgba(255, 255, 255, 0.88);
+  margin: 0;
+  max-width: 62ch;
+}
+
+.ecom-v2 .ec-b-cta-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 14px 26px;
+  border-radius: 10px;
+  background: #FFFFFF;
+  color: #1D2E2B;
+  font-weight: 700;
+  text-decoration: none;
+  white-space: nowrap;
+  transition: transform 0.2s ease, background 0.2s ease;
+}
+
+.ecom-v2 .ec-b-cta-btn span {
+  display: inline-block;
+  transition: transform 240ms cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.ecom-v2 .ec-b-cta-btn:hover {
+  transform: translateY(-2px);
+  background: #F7F5F0;
+}
+
+.ecom-v2 .ec-b-cta-btn:hover span {
+  transform: translateX(4px);
+}
+
+/* Motion Design System */
+.ecom-v2.ec-motion-ready .ec-b-section .reveal,
+.ecom-v2.ec-motion-ready .ec-b-section .ec-b-card,
+.ecom-v2.ec-motion-ready .ec-b-section .ec-b-audience-card,
+.ecom-v2.ec-motion-ready .ec-b-section .ec-b-pricing-block {
+  opacity: 0;
+  transform: translateY(26px);
+  transition: opacity 720ms cubic-bezier(0.22, 1, 0.36, 1),
+              transform 720ms cubic-bezier(0.22, 1, 0.36, 1);
+  transition-delay: var(--ec-delay, 0ms);
+}
+
+.ecom-v2.ec-motion-ready .ec-b-section .is-in-view {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.ecom-v2.ec-motion-ready .ec-b-accent-line {
+  transform-origin: left center;
+  transform: scaleX(0);
+  transition: transform 760ms cubic-bezier(0.22, 1, 0.36, 1) 120ms;
+}
+
+.ecom-v2.ec-motion-ready .is-in-view .ec-b-accent-line,
+.ecom-v2.ec-motion-ready .ec-b-head.is-in-view .ec-b-accent-line {
+  transform: scaleX(1);
+}
+
+/* Responsive */
+@media (max-width: 1024px) {
+  .ecom-v2 .ec-b-editorial,
+  .ecom-v2 .ec-b-split,
+  .ecom-v2 .ec-b-compare {
+    grid-template-columns: 1fr;
+  }
+  .ecom-v2 .ec-b-bento {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  .ecom-v2 .ec-b-audience {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  .ecom-v2 .ec-b-audience-card,
+  .ecom-v2 .ec-b-audience-card:nth-child(4),
+  .ecom-v2 .ec-b-audience-card:nth-child(5) {
+    grid-column: span 1;
+  }
+  .ecom-v2 .ec-b-rto-flow,
+  .ecom-v2 .ec-b-pricing {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 640px) {
+  .ecom-v2 .ec-b-section {
+    padding: 46px 0;
+  }
+  .ecom-v2 .ec-b-bento,
+  .ecom-v2 .ec-b-audience,
+  .ecom-v2 .ec-b-compliance {
+    grid-template-columns: 1fr;
+  }
+  .ecom-v2 .ec-b-final-cta {
+    padding: 30px 22px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .ecom-v2.ec-motion-ready .ec-b-section .reveal,
+  .ecom-v2.ec-motion-ready .ec-b-section .ec-b-card,
+  .ecom-v2.ec-motion-ready .ec-b-section .ec-b-audience-card,
+  .ecom-v2.ec-motion-ready .ec-b-section .ec-b-pricing-block,
+  .ecom-v2.ec-motion-ready .ec-b-accent-line {
+    opacity: 1;
+    transform: none;
+    transition: none;
+  }
+}
+
+/* ==========================================================================
+   Targeted UI Remediation Fixes
+   ========================================================================== */
+
+/* 1. Critical: Featured Dark Card Text Contrast (overrides .sr-page specificity) */
+.ecom-v2 .ec-b-section .ec-b-card.ec-b-card--featured h3,
+.ecom-v2 .ec-b-section .ec-b-card.ec-b-card--featured:hover h3 {
+  color: #FFFFFF;
+}
+
+.ecom-v2 .ec-b-section .ec-b-card.ec-b-card--featured p,
+.ecom-v2 .ec-b-section .ec-b-card.ec-b-card--featured:hover p {
+  color: rgba(255, 255, 255, 0.9);
+}
+
+/* 2. FAQ Left-Alignment Specificity Fix + Compact Spacing */
+.ecom-v2 .faq-list .faq-item {
+  margin-bottom: 8px;
+}
+
+.ecom-v2 .faq-list .faq-item .faq-trigger {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  width: 100%;
+  text-align: left;
+}
+
+.ecom-v2 .faq-list .faq-item .faq-trigger .faq-question {
+  text-align: left;
+  flex: 1;
+  margin-right: 16px;
+}
+
+.ecom-v2 .faq-list .faq-item .faq-panel-inner p {
+  text-align: left;
+}
+
+/* 3. Floating Dock Safe Clearance (Hero & Mobile Bottom) */
+@media (min-width: 1025px) {
+  .ecom-v2 .sr-hero .sr-container {
+    width: min(1240px, calc(100% - 136px));
+  }
+}
+
+@media (max-width: 768px) {
+  .ecom-v2 main {
+    padding-bottom: 84px;
+  }
+}
+
+/* 4. Final CTA Desktop Grid (Left Copy / Right Button) */
+.ecom-v2 .ec-b-final-cta {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  align-items: center;
+  gap: 32px;
+}
+
+@media (max-width: 768px) {
+  .ecom-v2 .ec-b-final-cta {
+    grid-template-columns: 1fr;
+    gap: 20px;
+  }
+}
+
+/* 5. Mobile Density Optimization */
+@media (max-width: 640px) {
+  .ecom-v2 .ec-b-section {
+    padding: 36px 0;
+  }
+  .ecom-v2 .ec-b-head {
+    margin-bottom: 18px;
+  }
+  .ecom-v2 .ec-b-card,
+  .ecom-v2 .ec-b-panel,
+  .ecom-v2 .ec-b-audience-card,
+  .ecom-v2 .ec-b-compliance,
+  .ecom-v2 .ec-b-pricing-block {
+    padding: 16px 18px;
+  }
+}

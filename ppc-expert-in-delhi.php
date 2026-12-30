@@ -1,4 +1,4 @@
-<?php require_once __DIR__ . '/includes/service_urls.php'; ?>
+﻿<?php require_once __DIR__ . '/includes/service_urls.php'; ?>
 <!DOCTYPE html>
 <html lang="en" data-theme="light">
 
@@ -22,6 +22,8 @@
     href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,600;1,9..40,400&family=Plus+Jakarta+Sans:wght@500;600;700&display=swap"
     rel="stylesheet">
   <link rel="stylesheet" href="css/style.css?v=20261228">
+  <link rel="stylesheet" href="css/service-redesign.css?v=20261230">
+  <link rel="stylesheet" href="css/service-detail-v3.css?v=20261230">
   <style>
     .faq-item.is-open .faq-panel {
       max-height: 600px;
@@ -45,7 +47,7 @@
   <?php require_once __DIR__ . '/includes/service_urls.php'; renderSiteSchemaMarkup(basename(__FILE__)); ?>
 </head>
 
-<body class="service-detail-page">
+<body class="service-detail-page sr-page sr-v3">
   <div id="site-preloader" class="preloader" aria-hidden="true">
     <div class="preloader-mark">
       <svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="#FFF9F3" stroke-width="2"
@@ -61,39 +63,45 @@
   <?php include __DIR__ . '/includes/header.php'; ?>
 
   <main>
-    <section id="campaign-planning" class="service-showcase-band bg-white">
-          <div class="container">
-            <div class="section-heading reveal">
-              <p>Maximizing return on ad spend (ROAS) and lowering acquisition costs through data-driven Google Ads management built for scalable lead generation, not just campaign activity.</p>
+    <section class="sr-hero">
+      <div class="sr-container">
+        <div class="sr-hero-grid">
+          <div class="sr-hero-copy reveal">
+            <span class="sr-eyebrow">PPC & Google Ads</span>
+            <p>Maximizing return on ad spend (ROAS) and lowering acquisition costs through data-driven Google Ads management built for scalable lead generation, not just campaign activity.</p>
               <h2>PPC Expert in Delhi | Google Ads Consultant Delhi — Ritwik Sachdeva</h2>
-            </div>
-            <div class="cta-banner reveal">
-              <p>Ritwik Sachdeva works as a PPC expert and Google Ads consultant for businesses across Delhi that want paid search to be judged by cost per acquisition and revenue, not just clicks and impressions. This covers Google Search, Shopping, Display, and YouTube advertising, along with the account structure and tracking work that determines whether a campaign can actually be optimized in the first place.</p>
-              <a href="contact-us/" class="btn btn-primary">Book a Consultation</a>
-            </div>
+            <p>Ritwik Sachdeva works as a PPC expert and Google Ads consultant for businesses across Delhi that want paid search to be judged by cost per acquisition and revenue, not just clicks and impressions. This covers Google Search, Shopping, Display, and YouTube advertising, along with the account structure and tracking work that determines whether a campaign can actually be optimized in the first place.</p>
+              <a href="contact-us/" class="sr-btn-primary">Book a Consultation</a>
+          </div>
+          <?php $heroServiceName = 'PPC & Google Ads'; include __DIR__ . '/includes/service_hero_form.php'; ?>
+        </div>
+      </div>
+    </section>
+    <section class="sr-section">
+      <div class="sr-container">
     
             <div class="service-info reveal">
               <h3>What a PPC / Google Ads Consultant Actually Does</h3>
               <p>A lot of Google Ads accounts underperform not because the ads are bad, but because the account structure, tracking, or targeting is quietly wasting budget — broad match keywords eating spend on irrelevant searches, missing negative keyword lists, or conversion tracking that isn’t set up correctly in the first place. A PPC consultant’s job starts with a comprehensive PPC account audit and performance restructuring before touching bids or budgets, since optimizing a campaign built on bad tracking data just optimizes toward the wrong signal.</p>
     
               <h3>Campaign Types &amp; Technical Setup</h3>
-              <div class="service-grid">
-                <article class="home-service-card reveal"><h4>Google Search Ads</h4><p>High-intent keyword targeting for users actively searching for a product or service</p></article>
-                <article class="home-service-card reveal"><h4>Google Shopping &amp; Performance Max (PMax)</h4><p>Product-led campaigns for e-commerce, optimized around product feed quality and conversion signals</p></article>
-                <article class="home-service-card reveal"><h4>Display Network &amp; Dynamic Remarketing</h4><p>Re-engaging past visitors and building awareness across the wider web, not just search</p></article>
-                <article class="home-service-card reveal"><h4>YouTube Video Advertising</h4><p>Video-based reach and consideration campaigns, often paired with search for a full-funnel approach</p></article>
+              <div class="sr-grid">
+                <article class="sr-card reveal"><h4>Google Search Ads</h4><p>High-intent keyword targeting for users actively searching for a product or service</p></article>
+                <article class="sr-card reveal"><h4>Google Shopping &amp; Performance Max (PMax)</h4><p>Product-led campaigns for e-commerce, optimized around product feed quality and conversion signals</p></article>
+                <article class="sr-card reveal"><h4>Display Network &amp; Dynamic Remarketing</h4><p>Re-engaging past visitors and building awareness across the wider web, not just search</p></article>
+                <article class="sr-card reveal"><h4>YouTube Video Advertising</h4><p>Video-based reach and consideration campaigns, often paired with search for a full-funnel approach</p></article>
               </div>
               <p>Underneath all of these, the technical foundation matters just as much as the campaign type: negative keyword lists and match types (exact, phrase, broad) to control where budget actually gets spent, quality score and ad rank optimization to keep costs down, and proper conversion tracking setup through Google Tag Manager (GTM) and GA4 — without accurate tracking, no bidding strategy can actually learn correctly. Ad copywriting and A/B testing round this out, since even a well-targeted campaign underperforms with weak ad copy.</p>
     
               <h3>Performance Metrics That Actually Matter</h3>
               <p>A PPC consultant should be able to explain every recommendation in terms of:</p>
-              <div class="service-grid">
-                <article class="home-service-card reveal"><h4>Return on Ad Spend (ROAS)</h4><p>The core measure of whether spend is generating proportionate revenue</p></article>
-                <article class="home-service-card reveal"><h4>Cost Per Acquisition (CPA) &amp; Cost Per Lead (CPL)</h4><p>Tracked at the campaign and keyword level, not just account-wide</p></article>
-                <article class="home-service-card reveal"><h4>Cost Per Click (CPC) &amp; Click-Through Rate (CTR)</h4><p>Useful diagnostics, but never the final measure of success on their own</p></article>
-                <article class="home-service-card reveal"><h4>Smart Bidding Strategies</h4><p>Target ROAS, Target CPA, Maximize Conversions — chosen based on account data volume and goals, not applied by default</p></article>
-                <article class="home-service-card reveal"><h4>Conversion Rate Optimization (CRO) &amp; Landing Page Audits</h4><p>Since a well-targeted ad sending traffic to a weak landing page wastes the click that was already paid for</p></article>
-                <article class="home-service-card reveal"><h4>Ad Spend Efficiency &amp; Wasted Budget Elimination</h4><p>Actively finding and cutting spend on searches, placements, or audiences that aren’t converting</p></article>
+              <div class="sr-grid">
+                <article class="sr-card reveal"><h4>Return on Ad Spend (ROAS)</h4><p>The core measure of whether spend is generating proportionate revenue</p></article>
+                <article class="sr-card reveal"><h4>Cost Per Acquisition (CPA) &amp; Cost Per Lead (CPL)</h4><p>Tracked at the campaign and keyword level, not just account-wide</p></article>
+                <article class="sr-card reveal"><h4>Cost Per Click (CPC) &amp; Click-Through Rate (CTR)</h4><p>Useful diagnostics, but never the final measure of success on their own</p></article>
+                <article class="sr-card reveal"><h4>Smart Bidding Strategies</h4><p>Target ROAS, Target CPA, Maximize Conversions — chosen based on account data volume and goals, not applied by default</p></article>
+                <article class="sr-card reveal"><h4>Conversion Rate Optimization (CRO) &amp; Landing Page Audits</h4><p>Since a well-targeted ad sending traffic to a weak landing page wastes the click that was already paid for</p></article>
+                <article class="sr-card reveal"><h4>Ad Spend Efficiency &amp; Wasted Budget Elimination</h4><p>Actively finding and cutting spend on searches, placements, or audiences that aren’t converting</p></article>
               </div>
     
               <h3>Who This Is For</h3>
@@ -237,13 +245,13 @@
                 </div>
               </div>
             </div>
-            <div class="cta-banner reveal">
+            <div class="sr-cta-banner reveal">
               <div class="cta-banner-content">
                 <h3>Start Getting Better Returns From Google Ads</h3>
                 <p>If your campaigns are generating clicks but not qualified leads, or your cost per acquisition keeps creeping up without a clear reason, that's usually the right starting point for a conversation. Get in touch with Ritwik Sachdeva to talk through your PPC and Google Ads strategy.</p>
               </div>
               <div class="cta-banner-actions">
-                <a href="contact-us/" class="btn btn-primary">Book a Consultation</a>
+                <a href="contact-us/" class="sr-btn-primary">Book a Consultation</a>
               </div>
             </div>
           </div>
@@ -296,6 +304,7 @@
   <script src="js/forms.js?v=20261224"></script>
   <script src="js/popup.js?v=20261224"></script>
   <script src="js/chatbot.js"></script>
+  <script src="js/service-detail-v3.js?v=20261230"></script>
 </body>
 
 </html>

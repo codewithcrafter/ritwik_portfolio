@@ -1,4 +1,4 @@
-<?php require_once __DIR__ . '/includes/service_urls.php'; ?>
+﻿<?php require_once __DIR__ . '/includes/service_urls.php'; ?>
 <!DOCTYPE html>
 <html lang="en" data-theme="light">
 
@@ -24,6 +24,8 @@
     href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,600;1,9..40,400&family=Plus+Jakarta+Sans:wght@500;600;700&display=swap"
     rel="stylesheet">
   <link rel="stylesheet" href="css/style.css?v=20261228">
+  <link rel="stylesheet" href="css/service-redesign.css?v=20261230">
+  <link rel="stylesheet" href="css/ecom-below-hero.css?v=20261230">
   <style>
     .faq-item.is-open .faq-panel {
       max-height: 600px;
@@ -45,9 +47,16 @@
     }
   </style>
   <?php require_once __DIR__ . '/includes/service_urls.php'; renderSiteSchemaMarkup(basename(__FILE__)); ?>
+  <style>
+    .ecom-v2 .sr-grid-4x2 { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 20px; margin-top: 24px; }
+    .ecom-v2 .sr-cta-banner .sr-btn-primary { background: #FFFFFF; color: #1D2E2B; }
+    .ecom-v2 .sr-cta-banner .sr-btn-primary:hover { background: #F7F5F0; }
+    @media (max-width: 1024px) { .ecom-v2 .sr-grid-4x2 { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+    @media (max-width: 640px) { .ecom-v2 .sr-grid-4x2 { grid-template-columns: 1fr; } }
+  </style>
 </head>
 
-<body class="service-detail-page">
+<body class="service-detail-page sr-page ecom-v2">
   <div id="site-preloader" class="preloader" aria-hidden="true">
     <div class="preloader-mark">
       <svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="#FFF9F3" stroke-width="2"
@@ -63,107 +72,239 @@
   <?php include __DIR__ . '/includes/header.php'; ?>
 
   <main>
-    <section class="section-pad">
-      <div class="container">
-        <div class="section-heading reveal">
-          <h1>E-Commerce Management Services in Delhi — Amazon, Flipkart &amp; Shopify | Ritwik Sachdeva</h1>
-        </div>
-        <div class="cta-banner reveal">
-          <div>
+    <section class="sr-hero">
+      <div class="sr-container">
+        <div class="sr-hero-grid">
+          <div class="sr-hero-copy reveal">
+            <span class="sr-eyebrow">E-Commerce Management</span>
+            <h1>E-Commerce Management Services in Delhi — Amazon, Flipkart &amp; Shopify | Ritwik Sachdeva</h1>
             <p>Running a seller account or online store well takes more than listing products and waiting for orders — cataloging accuracy, PPC management, inventory sync, account health, and store conversion all need ongoing attention, or growth stalls quietly without an obvious single cause.</p>
             <p>Ritwik Sachdeva provides e-commerce management services in Delhi across Amazon, Flipkart, and Shopify, handling the operational and growth work so sellers and D2C brands can scale without those details slipping through the cracks.</p>
+            <div class="sr-hero-actions">
+              <a href="contact-us/" class="sr-btn-primary">Book a Consultation</a>
+            </div>
           </div>
-          <a href="contact-us/" class="btn btn-primary">Book a Consultation</a>
+          <?php $heroServiceName = 'E-Commerce Management'; include __DIR__ . '/includes/service_hero_form.php'; ?>
         </div>
       </div>
     </section>
 
-    <section class="section-pad bg-pink">
-      <div class="container">
-        <div class="section-heading reveal"><h2>E-Commerce Management Services in Delhi</h2></div>
-        <div class="service-info reveal">
-          <h3>What End-to-End E-Commerce Account Management Includes</h3>
-          <p>A full-scope engagement typically covers product cataloging and SKU mapping, PPC and advertising management, inventory forecasting and stock sync, account health monitoring, and order fulfillment coordination. The goal is treating these as one connected system – a great ad campaign driving traffic to a poorly cataloged listing, or strong sales outpacing inventory sync, both quietly cap growth even when the individual pieces look fine in isolation.</p>
-          <h3>Multi-Channel E-Commerce Management</h3>
-          <p>Selling across multiple channels – Amazon Seller Central, Flipkart Seller Hub, Meesho, Myntra, a Shopify store, and increasingly Quick Commerce platforms like Blinkit, Zepto, and Instamart – means managing different listing formats, ad systems, and fulfillment rules on each. Multi-channel management keeps catalog data, pricing, and stock levels consistent across all of them, so a sale on one platform doesn’t create a stock-out or pricing mismatch on another.</p>
+        <!-- 2. End-to-End E-Commerce Management (Asymmetrical Editorial) -->
+    <section class="ec-b-section">
+      <div class="sr-container">
+        <div class="ec-b-editorial">
+          <div class="ec-b-editorial-left reveal">
+                        <div class="ec-b-head">
+              <h2>E-Commerce Management Services in Delhi</h2>
+              <div class="ec-b-accent-line" aria-hidden="true"></div>
+            </div>
+            <div class="ec-b-system-map" aria-label="Connected E-Commerce System">
+              <div class="ec-b-system-node"><span class="ec-b-system-dot"></span>Product Cataloging &amp; SKU Mapping</div>
+              <div class="ec-b-system-node"><span class="ec-b-system-dot"></span>PPC &amp; Advertising Management</div>
+              <div class="ec-b-system-node"><span class="ec-b-system-dot"></span>Inventory Forecasting &amp; Stock Sync</div>
+              <div class="ec-b-system-node"><span class="ec-b-system-dot"></span>Account Health &amp; Fulfillment</div>
+            </div>
+          </div>
+          <div class="ec-b-panels">
+            <div class="ec-b-panel reveal">
+              <div class="ec-b-panel-head">
+                <div class="ec-b-icon"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z"/></svg></div>
+                <h3>What End-to-End E-Commerce Account Management Includes</h3>
+              </div>
+              <p>A full-scope engagement typically covers product cataloging and SKU mapping, PPC and advertising management, inventory forecasting and stock sync, account health monitoring, and order fulfillment coordination. The goal is treating these as one connected system – a great ad campaign driving traffic to a poorly cataloged listing, or strong sales outpacing inventory sync, both quietly cap growth even when the individual pieces look fine in isolation.</p>
+            </div>
+            <div class="ec-b-panel reveal">
+              <div class="ec-b-panel-head">
+                <div class="ec-b-icon"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><line x1="2" y1="12" x2="22" y2="12"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg></div>
+                <h3>Multi-Channel E-Commerce Management</h3>
+              </div>
+              <p>Selling across multiple channels – Amazon Seller Central, Flipkart Seller Hub, Meesho, Myntra, a Shopify store, and increasingly Quick Commerce platforms like Blinkit, Zepto, and Instamart – means managing different listing formats, ad systems, and fulfillment rules on each. Multi-channel management keeps catalog data, pricing, and stock levels consistent across all of them, so a sale on one platform doesn’t create a stock-out or pricing mismatch on another.</p>
+            </div>
+          </div>
         </div>
       </div>
     </section>
 
-    <section class="section-pad">
-      <div class="container">
-        <div class="section-heading reveal"><h2>Amazon &amp; Flipkart Account Management Services</h2></div>
-        <div class="service-grid">
-          <article class="home-service-card reveal"><h3>PPC &amp; Sponsored Products</h3><p>Campaign management aimed at Return on Ad Spend (ROAS), not just visibility</p></article>
-          <article class="home-service-card reveal"><h3>Buy Box / Featured Offer Optimization</h3><p>Pricing, fulfillment, and account health factors that affect who wins the Buy Box</p></article>
-          <article class="home-service-card reveal"><h3>A+ Content &amp; Enhanced Brand Content</h3><p>Richer product pages built to improve conversion, not just meet minimum listing requirements</p></article>
-          <article class="home-service-card reveal"><h3>Amazon Brand Registry</h3><p>Setup and management support for registered brands, including the added protection and content tools it unlocks</p></article>
-          <article class="home-service-card reveal"><h3>Cataloging &amp; SKU Mapping</h3><p>Accurate, search-optimized listings structured to perform on Amazon’s A9/A10 algorithm</p></article>
-          <article class="home-service-card reveal"><h3>Account Reinstatement &amp; Plan of Action (POA)</h3><p>Drafting appeal documentation and POAs for suspended accounts or policy violations</p></article>
-          <article class="home-service-card reveal"><h3>FBA / Flipkart Smart-FA Coordination</h3><p>Inventory forecasting and fulfillment coordination to avoid stock-outs and storage inefficiencies</p></article>
-          <article class="home-service-card reveal"><h3>RTO / DTO Reduction</h3><p>Catalog accuracy, sizing chart optimization, and listing clarity aimed at reducing returns</p></article>
+    <!-- 3. Amazon & Flipkart Account Management Services (4x2 Bento Grid) -->
+    <section class="ec-b-section ec-b-section--white">
+      <div class="sr-container">
+        <div class="ec-b-head reveal">
+          <h2>Amazon &amp; Flipkart Account Management Services</h2>
+          <div class="ec-b-accent-line" aria-hidden="true"></div>
+        </div>
+        <div class="ec-b-bento">
+          <article class="ec-b-card ec-b-card--featured reveal">
+            <div class="ec-b-icon"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="12" y1="20" x2="12" y2="10"/><line x1="18" y1="20" x2="18" y2="4"/><line x1="6" y1="20" x2="6" y2="16"/></svg></div>
+            <h3>PPC &amp; Sponsored Products</h3>
+            <p>Campaign management aimed at Return on Ad Spend (ROAS), not just visibility</p>
+          </article>
+          <article class="ec-b-card ec-b-card--featured reveal">
+            <div class="ec-b-icon"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg></div>
+            <h3>Buy Box / Featured Offer Optimization</h3>
+            <p>Pricing, fulfillment, and account health factors that affect who wins the Buy Box</p>
+          </article>
+          <article class="ec-b-card reveal">
+            <div class="ec-b-icon"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="2" ry="2"/><circle cx="8.5" cy="8.5" r="1.5"/><polyline points="21 15 16 10 5 21"/></svg></div>
+            <h3>A+ Content &amp; Enhanced Brand Content</h3>
+            <p>Richer product pages built to improve conversion, not just meet minimum listing requirements</p>
+          </article>
+          <article class="ec-b-card reveal">
+            <div class="ec-b-icon"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg></div>
+            <h3>Amazon Brand Registry</h3>
+            <p>Setup and management support for registered brands, including the added protection and content tools it unlocks</p>
+          </article>
+          <article class="ec-b-card reveal">
+            <div class="ec-b-icon"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/></svg></div>
+            <h3>Cataloging &amp; SKU Mapping</h3>
+            <p>Accurate, search-optimized listings structured to perform on Amazon’s A9/A10 algorithm</p>
+          </article>
+          <article class="ec-b-card reveal">
+            <div class="ec-b-icon"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M10.29 3.86L1.82 18a2 2 0 0 0 1.71 3h16.94a2 2 0 0 0 1.71-3L13.71 3.86a2 2 0 0 0-3.42 0z"/><line x1="12" y1="9" x2="12" y2="13"/><line x1="12" y1="17" x2="12.01" y2="17"/></svg></div>
+            <h3>Account Reinstatement &amp; Plan of Action (POA)</h3>
+            <p>Drafting appeal documentation and POAs for suspended accounts or policy violations</p>
+          </article>
+          <article class="ec-b-card reveal">
+            <div class="ec-b-icon"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="1" y="3" width="15" height="13"/><polygon points="16 8 20 8 23 11 23 16 16 16 16 8"/><circle cx="5.5" cy="18.5" r="2.5"/><circle cx="18.5" cy="18.5" r="2.5"/></svg></div>
+            <h3>FBA / Flipkart Smart-FA Coordination</h3>
+            <p>Inventory forecasting and fulfillment coordination to avoid stock-outs and storage inefficiencies</p>
+          </article>
+          <article class="ec-b-card reveal">
+            <div class="ec-b-icon"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="23 4 23 10 17 10"/><path d="M20.49 15a9 9 0 1 1-2.12-9.36L23 10"/></svg></div>
+            <h3>RTO / DTO Reduction</h3>
+            <p>Catalog accuracy, sizing chart optimization, and listing clarity aimed at reducing returns</p>
+          </article>
         </div>
       </div>
     </section>
 
-    <section class="section-pad bg-peach">
-      <div class="container">
-        <div class="section-heading reveal"><h2>Shopify Store Management Services</h2></div>
-        <p class="reveal">For D2C brands running their own Shopify store, management typically covers app integrations and payment gateway setup (Razorpay, Cashfree), Meta and Google Ads pixel integration for accurate tracking, catalog and inventory management, and ongoing maintenance so the store doesn’t quietly accumulate broken links, outdated apps, or slow-loading pages. Conversion rate optimization (CRO) work – page speed, localized checkout, COD verification, and trust badges – is treated as ongoing, not a one-time fix, since small friction points in checkout compound into real lost revenue. Indian logistics integration with providers like Shiprocket and Delhivery is also part of keeping the store’s shipping and tracking automated rather than manually managed.</p>
+    <!-- 4. Shopify Store Management Services (Split Layout) -->
+    <section class="ec-b-section ec-b-section--surface">
+      <div class="sr-container">
+        <div class="ec-b-split">
+          <div class="reveal">
+            <div class="ec-b-head">
+              <h2>Shopify Store Management Services</h2>
+              <div class="ec-b-accent-line" aria-hidden="true"></div>
+            </div>
+            <p>For D2C brands running their own Shopify store, management typically covers app integrations and payment gateway setup (Razorpay, Cashfree), Meta and Google Ads pixel integration for accurate tracking, catalog and inventory management, and ongoing maintenance so the store doesn’t quietly accumulate broken links, outdated apps, or slow-loading pages. Conversion rate optimization (CRO) work – page speed, localized checkout, COD verification, and trust badges – is treated as ongoing, not a one-time fix, since small friction points in checkout compound into real lost revenue. Indian logistics integration with providers like Shiprocket and Delhivery is also part of keeping the store’s shipping and tracking automated rather than manually managed.</p>
+          </div>
+          <div class="ec-b-visual-card reveal" aria-label="Shopify Storefront Integrations">
+            <strong>Shopify D2C Operations</strong>
+            <div class="ec-b-visual-row">Payment Gateways <span>Razorpay &amp; Cashfree</span></div>
+            <div class="ec-b-visual-row">Ad Tracking <span>Meta &amp; Google Pixels</span></div>
+            <div class="ec-b-visual-row">Checkout CRO <span>COD Verification &amp; Speed</span></div>
+            <div class="ec-b-visual-row">Logistics Automation <span>Shiprocket &amp; Delhivery</span></div>
+          </div>
+        </div>
       </div>
     </section>
 
-    <section class="section-pad">
-      <div class="container">
-        <div class="section-heading reveal"><h2>Who This Is For</h2></div>
-        <ul class="service-features">
-          <li>D2C brands &amp; digital-native businesses in Delhi scaling across Amazon, Flipkart, and their own Shopify store</li>
-          <li>SME retailers transitioning to online marketplaces who need structured onboarding rather than a trial-and-error setup</li>
-          <li>Manufacturers and exporters based in hubs like Okhla, Gandhi Nagar (apparel), and Kirti Nagar (furniture) expanding their wholesale business into online marketplaces</li>
-          <li>Traders and wholesalers in Chandni Chowk, Sadar Bazar, and Karol Bagh moving inventory onto Amazon, Flipkart, or Meesho</li>
-          <li>South Delhi D2C brands (Saket, Malviya Nagar, Hauz Khas) running Shopify stores that need ongoing CRO and maintenance</li>
-        </ul>
+    <!-- 5. Who This Is For (Audience Segment Cards) -->
+    <section class="ec-b-section">
+      <div class="sr-container">
+        <div class="ec-b-head reveal">
+          <h2>Who This Is For</h2>
+          <div class="ec-b-accent-line" aria-hidden="true"></div>
+        </div>
+        <div class="ec-b-audience">
+          <div class="ec-b-audience-card reveal">
+            <div class="ec-b-icon"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 2L3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"/><line x1="3" y1="6" x2="21" y2="6"/></svg></div>
+            <p>D2C brands &amp; digital-native businesses in Delhi scaling across Amazon, Flipkart, and their own Shopify store</p>
+          </div>
+          <div class="ec-b-audience-card reveal">
+            <div class="ec-b-icon"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/></svg></div>
+            <p>SME retailers transitioning to online marketplaces who need structured onboarding rather than a trial-and-error setup</p>
+          </div>
+          <div class="ec-b-audience-card reveal">
+            <div class="ec-b-icon"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="7" width="20" height="14" rx="2" ry="2"/><path d="M16 21V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16"/></svg></div>
+            <p>Manufacturers and exporters based in hubs like Okhla, Gandhi Nagar (apparel), and Kirti Nagar (furniture) expanding their wholesale business into online marketplaces</p>
+          </div>
+          <div class="ec-b-audience-card reveal">
+            <div class="ec-b-icon"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z"/></svg></div>
+            <p>Traders and wholesalers in Chandni Chowk, Sadar Bazar, and Karol Bagh moving inventory onto Amazon, Flipkart, or Meesho</p>
+          </div>
+          <div class="ec-b-audience-card reveal">
+            <div class="ec-b-icon"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg></div>
+            <p>South Delhi D2C brands (Saket, Malviya Nagar, Hauz Khas) running Shopify stores that need ongoing CRO and maintenance</p>
+          </div>
+        </div>
       </div>
     </section>
 
-    <section class="section-pad bg-pink">
-      <div class="container">
-        <div class="section-heading reveal"><h2>In-House E-Commerce Manager vs. Outsourcing</h2></div>
+    <!-- 6. In-House vs Outsourcing -->
+    <section class="ec-b-section ec-b-section--white">
+      <div class="sr-container">
+        <div class="ec-b-head reveal">
+          <h2>In-House E-Commerce Manager vs. Outsourcing</h2>
+          <div class="ec-b-accent-line" aria-hidden="true"></div>
+        </div>
         <p class="reveal">An in-house hire makes sense once order volume and catalog size are large enough to justify a full-time salary dedicated to account and store management. For most growing sellers and D2C brands, outsourcing to a dedicated e-commerce manager is more cost-effective and brings a broader skill set – PPC, cataloging, account health, and CRO – than a single in-house generalist typically covers. It also means faster response to time-sensitive issues like account health warnings, which can affect sales immediately if left unaddressed.</p>
       </div>
     </section>
 
-    <section class="section-pad">
-      <div class="container">
-        <div class="section-heading reveal"><h2>Handling Suspended Accounts &amp; Policy Violations</h2></div>
-        <p class="reveal">Account suspensions and policy violation warnings need a structured response – understanding the specific reason for the suspension, correcting the underlying issue, and drafting a clear, evidence-backed Plan of Action (POA) for appeal. Reinstatement isn’t guaranteed and depends on the platform’s review process, but a well-documented, specific appeal consistently performs better than a generic response, and addressing the root cause (not just the symptom) matters for staying compliant afterward.</p>
+    <!-- 7. Handling Suspended Accounts & Policy Violations -->
+    <section class="ec-b-section">
+      <div class="sr-container">
+        <div class="ec-b-compliance reveal">
+          <div class="ec-b-icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg></div>
+          <div>
+            <h2>Handling Suspended Accounts &amp; Policy Violations</h2>
+            <p>Account suspensions and policy violation warnings need a structured response – understanding the specific reason for the suspension, correcting the underlying issue, and drafting a clear, evidence-backed Plan of Action (POA) for appeal. Reinstatement isn’t guaranteed and depends on the platform’s review process, but a well-documented, specific appeal consistently performs better than a generic response, and addressing the root cause (not just the symptom) matters for staying compliant afterward.</p>
+          </div>
+        </div>
       </div>
     </section>
 
-    <section class="section-pad bg-peach">
-      <div class="container">
-        <div class="section-heading reveal"><h2>Reducing RTO/DTO and Improving Profitability</h2></div>
+    <!-- 8. Reducing RTO/DTO and Improving Profitability -->
+    <section class="ec-b-section ec-b-section--surface">
+      <div class="sr-container">
+        <div class="ec-b-head reveal">
+          <h2>Reducing RTO/DTO and Improving Profitability</h2>
+          <div class="ec-b-accent-line" aria-hidden="true"></div>
+        </div>
         <p class="reveal">High return-to-origin (RTO) and delivery-to-origin (DTO) rates quietly erode margins even on products that are technically selling well. Reducing them usually comes down to catalog accuracy (correct sizing, materials, and images that match the actual product), COD verification to filter out low-intent orders, and clear product descriptions that set accurate expectations before purchase – since most returns trace back to a mismatch between what was expected and what arrived.</p>
+        <div class="ec-b-rto-flow reveal" aria-label="RTO Reduction Workflow">
+          <div class="ec-b-rto-node">Catalog Accuracy &amp; Sizing</div>
+          <div class="ec-b-rto-node">COD Order Verification</div>
+          <div class="ec-b-rto-node">Clear Pre-Purchase Descriptions</div>
+        </div>
       </div>
     </section>
 
-    <section class="section-pad">
-      <div class="container">
-        <div class="section-heading reveal"><h2>Pricing Models for E-Commerce Management in Delhi</h2></div>
+    <!-- 9. Pricing Models for E-Commerce Management in Delhi -->
+    <section class="ec-b-section ec-b-section--white">
+      <div class="sr-container">
+        <div class="ec-b-head reveal">
+          <h2>Pricing Models for E-Commerce Management in Delhi</h2>
+          <div class="ec-b-accent-line" aria-hidden="true"></div>
+        </div>
         <p class="reveal">E-commerce management is typically priced as a flat monthly retainer, a percentage of revenue or GMV, or a hybrid of both, depending on the platform mix and scope of work involved – cataloging and account management alone is priced differently from a full-service engagement that includes PPC and CRO. Because scope varies so much by seller size, catalog complexity, and platform mix, an accurate structure is best worked out after understanding your current setup and goals.</p>
+        <div class="ec-b-pricing">
+          <div class="ec-b-pricing-block reveal"><h3>Flat Monthly Retainer</h3></div>
+          <div class="ec-b-pricing-block reveal"><h3>Percentage of Revenue or GMV</h3></div>
+          <div class="ec-b-pricing-block reveal"><h3>Hybrid Model</h3></div>
+        </div>
       </div>
     </section>
 
-    <section class="section-pad bg-pink">
-      <div class="container">
-        <div class="section-heading reveal"><h2>Choosing the Right E-Commerce Management Partner in Delhi</h2></div>
+    <!-- 10. Choosing the Right E-Commerce Management Partner in Delhi (Dark Green) -->
+    <section class="ec-b-section ec-b-section--dark">
+      <div class="sr-container">
+        <div class="ec-b-head reveal">
+          <h2>Choosing the Right E-Commerce Management Partner in Delhi</h2>
+          <div class="ec-b-accent-line" aria-hidden="true"></div>
+        </div>
         <p class="reveal">The right partner is one who treats your account or store as an interconnected system – cataloging, ads, fulfillment, and conversion all working together – rather than optimizing one piece in isolation. If you’re looking for e-commerce management built with that kind of connected approach, Ritwik Sachdeva is a strong choice, particularly given the added advantage of hands-on experience across digital marketing and PPC, which directly feeds into how Amazon, Flipkart, and Shopify advertising campaigns are planned and run.</p>
       </div>
     </section>
 
-    <section class="section-pad">
-      <div class="container">
-        <div class="section-heading reveal"><h2>Frequently Asked Questions</h2></div>
+    <!-- 11. Frequently Asked Questions -->
+    <section class="ec-b-section ec-b-section--white">
+      <div class="sr-container">
+        <div class="ec-b-head reveal">
+          <h2>Frequently Asked Questions</h2>
+          <div class="ec-b-accent-line" aria-hidden="true"></div>
+        </div>
         <div class="faq-list">
           <div class="faq-item reveal">
             <button type="button" class="faq-trigger" aria-expanded="false" aria-controls="faq-panel-1">
@@ -309,13 +450,19 @@
             </div>
           </div>
         </div>
-        <div class="cta-banner reveal">
-          <div class="cta-banner-content">
+      </div>
+    </section>
+
+    <!-- 12. Final CTA -->
+    <section class="ec-b-section">
+      <div class="sr-container">
+        <div class="ec-b-final-cta reveal">
+          <div>
             <h3>Start Growing Your E-Commerce Business</h3>
             <p>If your Amazon, Flipkart, or Shopify store isn't converting the way it should — slow order growth, rising ad costs, or account health issues piling up — that's usually the right starting point for a conversation. Get in touch with Ritwik Sachdeva to talk through your e-commerce management needs.</p>
           </div>
-          <div class="cta-banner-actions">
-            <a href="contact-us/" class="btn btn-primary">Book a Consultation</a>
+          <div>
+            <a href="contact-us/" class="ec-b-cta-btn">Book a Consultation <span aria-hidden="true">→</span></a>
           </div>
         </div>
       </div>
@@ -368,6 +515,43 @@
   <script src="js/forms.js?v=20261224"></script>
   <script src="js/popup.js?v=20261224"></script>
   <script src="js/chatbot.js"></script>
+  <script>
+    (function () {
+      if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+      document.body.classList.add('ec-motion-ready');
+
+      var groups = document.querySelectorAll('.ec-b-bento, .ec-b-audience, .ec-b-pricing');
+      groups.forEach(function (group) {
+        var items = group.children;
+        for (var i = 0; i < items.length; i++) {
+          items[i].style.setProperty('--ec-delay', (i * 90) + 'ms');
+        }
+      });
+
+      var targets = document.querySelectorAll('.ec-b-section .reveal, .ec-b-section .ec-b-card, .ec-b-section .ec-b-audience-card, .ec-b-section .ec-b-pricing-block');
+      if ('IntersectionObserver' in window) {
+        var io = new IntersectionObserver(function (entries) {
+          entries.forEach(function (entry) {
+            if (entry.isIntersecting) {
+              entry.target.classList.add('is-in-view');
+              io.unobserve(entry.target);
+            }
+          });
+        }, { threshold: 0.12, rootMargin: '0px 0px -40px 0px' });
+        targets.forEach(function (el) { io.observe(el); });
+      } else {
+        targets.forEach(function (el) { el.classList.add('is-in-view'); });
+      }
+
+      document.querySelectorAll('.ec-b-card').forEach(function (card) {
+        card.addEventListener('mousemove', function (e) {
+          var rect = card.getBoundingClientRect();
+          card.style.setProperty('--mx', (e.clientX - rect.left) + 'px');
+          card.style.setProperty('--my', (e.clientY - rect.top) + 'px');
+        });
+      });
+    })();
+  </script>
 </body>
 
 </html>

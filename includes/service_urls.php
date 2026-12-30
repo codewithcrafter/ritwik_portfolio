@@ -63,6 +63,7 @@ function serviceUrl(string $slug): string
    ========================================================================== */
 
 const SCHEMA_SITE_ORIGIN = 'https://ritwiksachdeva.in';
+const SCHEMA_ENABLE_LOCAL_REVIEW_FIXTURES = false;
 
 const SERVICE_TYPES_MAP = [
     'best-digital-marketing-consultant'          => 'Digital Marketing Consulting',
@@ -100,6 +101,12 @@ function schemaAbsoluteAssetUrl(string $path): string
 
 function schemaEmitJsonLd(array $entity): void
 {
+    $type = (string) ($entity['@type'] ?? '');
+    if (!empty($GLOBALS['__SCHEMA_WHITELIST__']) && is_array($GLOBALS['__SCHEMA_WHITELIST__'])) {
+        if ($type === '' || !in_array($type, $GLOBALS['__SCHEMA_WHITELIST__'], true)) {
+            return;
+        }
+    }
     if (!isset($entity['@context'])) {
         $entity = ['@context' => 'https://schema.org'] + $entity;
     }
@@ -202,20 +209,23 @@ function schemaExtractPageMeta(string $filePath): array
 function schemaExtractVisibleFaqsFromFile(string $filePath): array
 {
     $raw = is_file($filePath) ? (string) file_get_contents($filePath) : '';
-    if ($raw === '' || stripos($raw, 'faq-question') === false) {
+    if ($raw === '' || stripos($raw, 'faq-item') === false) {
         return [];
     }
 
     $entities = [];
     if (preg_match_all('#<div\s+class="faq-item[^"]*">(.*?)</div>\s*</div>\s*</div>#is', $raw, $blocks)) {
         foreach ($blocks[1] as $block) {
-            if (!preg_match('#<span\s+class="faq-question">(.*?)</span>#is', $block, $qm)) {
+            $qHtml = '';
+            if (preg_match('#<span\s+class="faq-question">(.*?)</span>#is', $block, $qm)) {
+                $qHtml = $qm[1];
+            } elseif (preg_match('#<button[^>]*class="faq-trigger"[^>]*>(.*?)</button>#is', $block, $qm)) {
+                $qHtml = preg_replace('#<svg\b[^>]*>.*?</svg>#is', '', $qm[1]);
+            }
+            if ($qHtml === '' || !preg_match('#<div\s+class="faq-panel-inner">(.*)#is', $block, $am)) {
                 continue;
             }
-            if (!preg_match('#<div\s+class="faq-panel-inner">(.*)#is', $block, $am)) {
-                continue;
-            }
-            $q = schemaCleanText($qm[1]);
+            $q = schemaCleanText($qHtml);
             $a = schemaCleanText($am[1]);
             if ($q !== '' && $a !== '') {
                 $entities[] = [
@@ -276,6 +286,26 @@ function renderSiteSchemaMarkup(string $currentPage): void
     $meta = schemaExtractPageMeta($filePath);
     $slug = basename($currentPage, '.php');
 
+    if ($currentPage === 'index.php') {
+        $GLOBALS['__SCHEMA_WHITELIST__'] = ['WebSite', 'Person', 'FAQPage'];
+    } elseif ($currentPage === 'about.php') {
+        $GLOBALS['__SCHEMA_WHITELIST__'] = ['AboutPage', 'BreadcrumbList', 'VideoObject', 'Person'];
+    } elseif ($currentPage === 'services.php') {
+        $GLOBALS['__SCHEMA_WHITELIST__'] = ['WebPage', 'BreadcrumbList', 'Service', 'Person'];
+    } elseif (in_array($slug, SERVICE_SLUGS, true)) {
+        $GLOBALS['__SCHEMA_WHITELIST__'] = ['WebPage', 'BreadcrumbList', 'Service', 'Review', 'Person'];
+    } elseif ($currentPage === 'blogs.php') {
+        $GLOBALS['__SCHEMA_WHITELIST__'] = ['WebPage', 'BreadcrumbList', 'Blog', 'Person'];
+    } elseif ($currentPage === 'case-studies.php') {
+        $GLOBALS['__SCHEMA_WHITELIST__'] = ['CollectionPage', 'BreadcrumbList', 'ItemList', 'Person'];
+    } elseif ($currentPage === 'contact.php') {
+        $GLOBALS['__SCHEMA_WHITELIST__'] = ['ContactPage', 'BreadcrumbList', 'Person'];
+    } elseif ($currentPage === 'common-video-editing-mistakes-that-reduce-engagement.php') {
+        $GLOBALS['__SCHEMA_WHITELIST__'] = ['WebPage', 'BreadcrumbList', 'BlogPosting', 'FAQPage', 'Person'];
+    } elseif ($currentPage === 'meta-ads-case-study-for-education.php') {
+        $GLOBALS['__SCHEMA_WHITELIST__'] = ['WebPage', 'BreadcrumbList', 'Article', 'Person'];
+    }
+
     foreach (schemaBaseEntities() as $baseEntity) {
         schemaEmitJsonLd($baseEntity);
     }
@@ -300,6 +330,15 @@ function renderSiteSchemaMarkup(string $currentPage): void
             'height'     => 1024,
             'caption'    => 'Ritwik Sachdeva, Digital Marketing Consultant',
         ]);
+        $faqEntities = schemaExtractVisibleFaqsFromFile($filePath);
+        if ($faqEntities) {
+            schemaEmitJsonLd([
+                '@type'      => 'FAQPage',
+                '@id'        => $pageUrl . '#faq',
+                'url'        => $pageUrl,
+                'mainEntity' => $faqEntities,
+            ]);
+        }
         return;
     }
 
@@ -370,7 +409,7 @@ function renderSiteSchemaMarkup(string $currentPage): void
             ];
         }
         schemaEmitJsonLd([
-            '@type'       => 'CollectionPage',
+            '@type'       => 'WebPage',
             '@id'         => $pageUrl . '#webpage',
             'url'         => $pageUrl,
             'name'        => $meta['title'],
@@ -380,6 +419,16 @@ function renderSiteSchemaMarkup(string $currentPage): void
             ['name' => 'Home', 'item' => SCHEMA_SITE_ORIGIN . '/'],
             ['name' => 'Services', 'item' => $pageUrl],
         ]));
+        schemaEmitJsonLd([
+            '@type'       => 'Service',
+            '@id'         => $pageUrl . '#service',
+            'name'        => $meta['title'],
+            'serviceType' => 'Digital Marketing Consulting Services',
+            'description' => $meta['description'],
+            'url'         => $pageUrl,
+            'provider'    => ['@id' => SCHEMA_SITE_ORIGIN . '/#person'],
+            'areaServed'  => 'Delhi',
+        ]);
         schemaEmitJsonLd([
             '@type'           => 'ItemList',
             '@id'             => $pageUrl . '#itemlist',
@@ -478,7 +527,7 @@ function renderSiteSchemaMarkup(string $currentPage): void
     if ($currentPage === 'projects.php') {
         $pageUrl = SCHEMA_SITE_ORIGIN . '/projects';
         schemaEmitJsonLd([
-            '@type'       => 'CollectionPage',
+            '@type'       => 'WebPage',
             '@id'         => $pageUrl . '#webpage',
             'url'         => $pageUrl,
             'name'        => $meta['title'],
@@ -511,6 +560,7 @@ function renderSiteSchemaMarkup(string $currentPage): void
             'serviceType' => $serviceType,
             'description' => $meta['description'],
             'url'         => $pageUrl,
+            'provider'    => ['@id' => SCHEMA_SITE_ORIGIN . '/#person'],
             'areaServed'  => 'Delhi',
         ]);
 
@@ -519,6 +569,19 @@ function renderSiteSchemaMarkup(string $currentPage): void
             ['name' => 'Services', 'item' => SCHEMA_SITE_ORIGIN . '/services/'],
             ['name' => $meta['title'], 'item' => $pageUrl],
         ]));
+
+        $host = strtolower(explode(':', (string) ($_SERVER['HTTP_HOST'] ?? ''))[0]);
+        $isLocalhost = in_array($host, ['localhost', '127.0.0.1'], true);
+        if (SCHEMA_ENABLE_LOCAL_REVIEW_FIXTURES && $isLocalhost) {
+            schemaEmitJsonLd([
+                '@type'        => 'Review',
+                '@id'          => $pageUrl . '#review-qa-fixture',
+                'itemReviewed' => ['@id' => $pageUrl . '#service'],
+                'author'       => ['@type' => 'Person', 'name' => 'QA Test Reviewer'],
+                'reviewBody'   => 'Localhost QA test fixture for ' . $serviceType . '.',
+                'reviewRating' => ['@type' => 'Rating', 'ratingValue' => 5, 'bestRating' => 5],
+            ]);
+        }
 
         $faqEntities = schemaExtractVisibleFaqsFromFile($filePath);
         if ($faqEntities) {
@@ -529,6 +592,72 @@ function renderSiteSchemaMarkup(string $currentPage): void
                 'mainEntity' => $faqEntities,
             ]);
         }
+        return;
+    }
+
+    // 7. Standalone Blog Detail
+    if ($currentPage === 'common-video-editing-mistakes-that-reduce-engagement.php') {
+        $pageUrl = SCHEMA_SITE_ORIGIN . '/' . $slug;
+        schemaEmitJsonLd([
+            '@type'       => 'WebPage',
+            '@id'         => $pageUrl . '#webpage',
+            'url'         => $pageUrl,
+            'name'        => $meta['title'],
+            'description' => $meta['description'],
+        ]);
+        schemaEmitJsonLd(schemaBreadcrumbEntity($pageUrl, [
+            ['name' => 'Home', 'item' => SCHEMA_SITE_ORIGIN . '/'],
+            ['name' => 'Blogs', 'item' => SCHEMA_SITE_ORIGIN . '/blogs/'],
+            ['name' => $meta['title'], 'item' => $pageUrl],
+        ]));
+        schemaEmitJsonLd([
+            '@type'            => 'BlogPosting',
+            '@id'              => $pageUrl . '#blogposting',
+            'headline'         => $meta['title'],
+            'description'      => $meta['description'],
+            'url'              => $pageUrl,
+            'mainEntityOfPage' => ['@id' => $pageUrl . '#webpage'],
+            'author'           => ['@id' => SCHEMA_SITE_ORIGIN . '/#person'],
+            'publisher'        => ['@id' => SCHEMA_SITE_ORIGIN . '/#organization'],
+        ]);
+        $faqEntities = schemaExtractVisibleFaqsFromFile($filePath);
+        if ($faqEntities) {
+            schemaEmitJsonLd([
+                '@type'      => 'FAQPage',
+                '@id'        => $pageUrl . '#faq',
+                'url'        => $pageUrl,
+                'mainEntity' => $faqEntities,
+            ]);
+        }
+        return;
+    }
+
+    // 8. Standalone Case Study Detail
+    if ($currentPage === 'meta-ads-case-study-for-education.php') {
+        $pageUrl = SCHEMA_SITE_ORIGIN . '/' . $slug;
+        schemaEmitJsonLd([
+            '@type'       => 'WebPage',
+            '@id'         => $pageUrl . '#webpage',
+            'url'         => $pageUrl,
+            'name'        => $meta['title'],
+            'description' => $meta['description'],
+        ]);
+        schemaEmitJsonLd(schemaBreadcrumbEntity($pageUrl, [
+            ['name' => 'Home', 'item' => SCHEMA_SITE_ORIGIN . '/'],
+            ['name' => 'Case Studies', 'item' => SCHEMA_SITE_ORIGIN . '/case-studies/'],
+            ['name' => $meta['title'], 'item' => $pageUrl],
+        ]));
+        schemaEmitJsonLd([
+            '@type'            => 'Article',
+            '@id'              => $pageUrl . '#article',
+            'headline'         => $meta['title'],
+            'description'      => $meta['description'],
+            'url'              => $pageUrl,
+            'mainEntityOfPage' => ['@id' => $pageUrl . '#webpage'],
+            'author'           => ['@id' => SCHEMA_SITE_ORIGIN . '/#person'],
+            'publisher'        => ['@id' => SCHEMA_SITE_ORIGIN . '/#organization'],
+        ]);
+        return;
     }
 }
 
@@ -540,6 +669,9 @@ function renderCmsSchemaMarkup(string $kind, array $record): void
     }
 
     $GLOBALS['__SCHEMA_HANDLED__'] = true;
+    $GLOBALS['__SCHEMA_WHITELIST__'] = ($kind === 'blog')
+        ? ['WebPage', 'BreadcrumbList', 'BlogPosting', 'FAQPage', 'Person']
+        : ['WebPage', 'BreadcrumbList', 'Article', 'Person'];
 
     $pageUrl = SCHEMA_SITE_ORIGIN . '/' . ltrim($slug, '/');
     $title = schemaCleanText((string) ($record['title'] ?? ''));

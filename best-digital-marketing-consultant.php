@@ -1,4 +1,4 @@
-<?php require_once __DIR__ . '/includes/service_urls.php'; ?>
+﻿<?php require_once __DIR__ . '/includes/service_urls.php'; ?>
 <!DOCTYPE html>
 <html lang="en" data-theme="light">
 
@@ -22,6 +22,8 @@
     href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,600;1,9..40,400&family=Plus+Jakarta+Sans:wght@500;600;700&display=swap"
     rel="stylesheet">
   <link rel="stylesheet" href="css/style.css?v=20261228">
+  <link rel="stylesheet" href="css/service-redesign.css?v=20261230">
+  <link rel="stylesheet" href="css/service-detail-v3.css?v=20261230">
   <style>
     .skip-link {
       position: absolute;
@@ -41,7 +43,7 @@
   <?php require_once __DIR__ . '/includes/service_urls.php'; renderSiteSchemaMarkup(basename(__FILE__)); ?>
 </head>
 
-<body class="service-detail-page">
+<body class="service-detail-page sr-page sr-v3">
   <a class="skip-link" href="<?= $siteBase ?>best-digital-marketing-consultant/#main-content">Skip to content</a>
   <div id="site-preloader" class="preloader" aria-hidden="true">
     <div class="preloader-mark">
@@ -59,7 +61,7 @@
 
   <main id="main-content">
     <section id="brand-strategy" class="service-showcase-band">
-      <div class="container">
+      <div class="sr-container">
         <div class="service-row reveal">
           <div class="service-visual">
             <div class="service-visual-inner">
@@ -81,7 +83,7 @@
     </section>
 
     <section class="section-pad home-band-alt">
-      <div class="container">
+      <div class="sr-container">
         <div class="section-header reveal">
           <h2>Proven Digital Impact</h2>
           <p>Real numbers that showcase performance, consistency, and measurable growth.</p>
@@ -103,33 +105,33 @@
       </div>
     </section>
 
-    <section class="section-pad">
-      <div class="container">
+    <section class="sr-section">
+      <div class="sr-container">
         <div class="section-header reveal">
           <h2>Our Digital Marketing Services</h2>
         </div>
         <div class="home-services-grid">
-          <article class="home-service-card reveal">
+          <article class="sr-card reveal">
             <h3>Web Design &amp; Development</h3>
             <p>We create fast, responsive and high-converting websites tailored for your business growth.</p>
           </article>
-          <article class="home-service-card reveal">
+          <article class="sr-card reveal">
             <h3>Social Media Marketing</h3>
             <p>Grow your brand with strategic content, engagement, and targeted campaigns.</p>
           </article>
-          <article class="home-service-card reveal">
+          <article class="sr-card reveal">
             <h3>Content Writing</h3>
             <p>SEO-optimized content that drives traffic, builds trust, and converts visitors.</p>
           </article>
-          <article class="home-service-card reveal">
+          <article class="sr-card reveal">
             <h3>Video Production &amp; Editing</h3>
             <p>High-quality videos and reels designed to capture attention and boost engagement.</p>
           </article>
-          <article class="home-service-card reveal">
+          <article class="sr-card reveal">
             <h3>Performance Marketing</h3>
             <p>Data-driven ad campaigns focused on leads, sales, and ROI.</p>
           </article>
-          <article class="home-service-card reveal">
+          <article class="sr-card reveal">
             <h3>SEO Services</h3>
             <p>Improve your Google rankings and drive organic traffic with proven SEO strategies.</p>
           </article>
@@ -138,7 +140,7 @@
     </section>
 
     <section class="section-pad home-band-alt">
-      <div class="container">
+      <div class="sr-container">
         <div class="section-header reveal">
           <h2>Trusted by Leading Brands</h2>
         </div>
@@ -152,8 +154,8 @@
       </div>
     </section>
 
-    <section class="section-pad">
-      <div class="container">
+    <section class="sr-section">
+      <div class="sr-container">
         <div class="section-header reveal">
           <h2>🚀 Our Results</h2>
         </div>
@@ -170,7 +172,7 @@
     </section>
 
     <section class="section-pad home-band-alt">
-      <div class="container">
+      <div class="sr-container">
         <div class="reveal">
           <h2>Digital Marketing Results That Speak for Themselves</h2>
           <p class="home-results-intro">I help brands grow through data-driven digital marketing strategies focused on visibility, leads, and revenue. Every campaign is optimized for performance, scalability, and long-term success—because numbers matter more than promises.</p>
@@ -196,22 +198,22 @@
       </div>
     </section>
 
-    <section class="section-pad">
-      <div class="container">
-        <div class="cta-banner reveal">
+    <section class="sr-section">
+      <div class="sr-container">
+        <div class="sr-cta-banner reveal">
           <div class="cta-banner-content">
             <h2>Let's Build a Winning Digital Growth Strategy</h2>
             <p class="cta-banner-desc">Get a personalized digital marketing roadmap designed to increase traffic, leads, and revenue.</p>
           </div>
           <div class="cta-banner-actions">
-            <a href="<?= $siteBase ?>best-digital-marketing-consultant/#strategy-call-form" class="btn btn-primary">Start Your Growth Plan</a>
+            <a href="<?= $siteBase ?>best-digital-marketing-consultant/#strategy-call-form" class="sr-btn-primary">Start Your Growth Plan</a>
           </div>
         </div>
       </div>
     </section>
 
     <section class="section-pad home-band-alt">
-      <div class="container">
+      <div class="sr-container">
         <div class="section-header reveal">
           <h2>The Person Behind The Work</h2>
           <h3>About Ritwik Sachdeva</h3>
@@ -242,7 +244,7 @@
     </section>
 
     <section id="strategy-call-form" class="section-pad contact-form-band">
-      <div class="container">
+      <div class="sr-container">
         <div class="compact-form-card contact-form-wrapper reveal">
           <div class="contact-form-header">
             <h2><a href="contact-us/">Schedule Your Free Strategy Call Today</a></h2>
@@ -275,13 +277,13 @@
             <div class="form-feedback" aria-live="polite"></div>
           </form>
         </div>
-        <div class="cta-banner reveal" style="margin-top:40px;">
+        <div class="sr-cta-banner reveal" style="margin-top:40px;">
           <div class="cta-banner-content">
             <h2>Want to Talk About Your Marketing?</h2>
             <p class="cta-banner-desc">Start with a short conversation about where things stand today.</p>
           </div>
           <div class="cta-banner-actions">
-            <a href="https://ritwiksachdeva.in/contact-us/" class="btn btn-primary">Book a Consultation</a>
+            <a href="https://ritwiksachdeva.in/contact-us/" class="sr-btn-primary">Book a Consultation</a>
           </div>
         </div>
       </div>
@@ -334,6 +336,7 @@
   <script src="js/forms.js?v=20261224"></script>
   <script src="js/popup.js?v=20261224"></script>
   <script src="js/chatbot.js"></script>
+  <script src="js/service-detail-v3.js?v=20261230"></script>
 </body>
 
 </html>

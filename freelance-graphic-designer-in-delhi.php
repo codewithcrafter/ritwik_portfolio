@@ -1,4 +1,4 @@
-<?php require_once __DIR__ . '/includes/service_urls.php'; ?>
+﻿<?php require_once __DIR__ . '/includes/service_urls.php'; ?>
 <!DOCTYPE html>
 <html lang="en" data-theme="light">
 
@@ -24,6 +24,8 @@
     href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,600;1,9..40,400&family=Plus+Jakarta+Sans:wght@500;600;700&display=swap"
     rel="stylesheet">
   <link rel="stylesheet" href="css/style.css?v=20261228">
+  <link rel="stylesheet" href="css/service-redesign.css?v=20261230">
+  <link rel="stylesheet" href="css/service-detail-v3.css?v=20261230">
   <style>
     .faq-item.is-open .faq-panel {
       max-height: 600px;
@@ -47,7 +49,7 @@
   <?php require_once __DIR__ . '/includes/service_urls.php'; renderSiteSchemaMarkup(basename(__FILE__)); ?>
 </head>
 
-<body class="service-detail-page">
+<body class="service-detail-page sr-page sr-v3">
   <div id="site-preloader" class="preloader" aria-hidden="true">
     <div class="preloader-mark">
       <svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="#FFF9F3" stroke-width="2"
@@ -63,21 +65,28 @@
   <?php include __DIR__ . '/includes/header.php'; ?>
 
   <main>
-    <section class="section-pad">
-      <div class="container">
-        <div class="section-heading reveal">
-          <span class="eyebrow">Custom design solutions that build a cohesive, memorable brand identity — not just one-off graphics.</span>
+    <section class="sr-hero">
+      <div class="sr-container">
+        <div class="sr-hero-grid">
+          <div class="sr-hero-copy reveal">
+            <span class="sr-eyebrow">Graphic Design & Branding</span>
+            <span class="eyebrow">Custom design solutions that build a cohesive, memorable brand identity — not just one-off graphics.</span>
           <h1>Freelance Graphic Designer &amp; Branding Design Consultant in Delhi — Ritwik Sachdeva</h1>
+            <div><p>Ritwik Sachdeva works as a freelance graphic designer and branding design consultant in Delhi, building brand identities that hold together across every touchpoint — logo, business card, social media creative, and pitch deck all pulling from the same visual system instead of looking like they were designed by different people at different times.</p>
+          </div>
+          <?php $heroServiceName = 'Graphic Design & Branding'; include __DIR__ . '/includes/service_hero_form.php'; ?>
         </div>
-        <div class="cta-banner reveal">
-          <div><p>Ritwik Sachdeva works as a freelance graphic designer and branding design consultant in Delhi, building brand identities that hold together across every touchpoint — logo, business card, social media creative, and pitch deck all pulling from the same visual system instead of looking like they were designed by different people at different times.</p></div>
-          <a href="contact-us/" class="btn btn-primary">Book a Consultation <span aria-hidden="true">→</span></a>
+      </div>
+    </section>
+    <section class="sr-section">
+      <div class="sr-container">
+          <a href="contact-us/" class="sr-btn-primary">Book a Consultation <span aria-hidden="true">→</span></a>
         </div>
       </div>
     </section>
 
-    <section class="section-pad bg-pink">
-      <div class="container">
+    <section class="sr-section sr-section--surface">
+      <div class="sr-container">
         <div class="gd-comparison-section reveal">
           <div class="section-heading gd-comparison-heading">
             <h3>Graphic Designer vs. Branding Design Consultant: What’s the Difference?</h3>
@@ -97,47 +106,47 @@
       </div>
     </section>
 
-    <section class="section-pad">
-      <div class="container">
+    <section class="sr-section">
+      <div class="sr-container">
         <div class="section-heading reveal"><h2>Brand Identity Design Services</h2></div>
-        <div class="service-grid">
-          <article class="home-service-card reveal"><h3>Logo Design &amp; Visual Identity</h3><p>Logo design built alongside typography, color palette, and visual hierarchy decisions – not as an isolated deliverable disconnected from the rest of the brand.</p></article>
-          <article class="home-service-card reveal"><h3>Brand Style Guide &amp; Brand Book</h3><p>A documented brand guidelines system covering logo usage, color codes, typography, and tone, so the brand stays consistent even as more people touch it over time.</p></article>
-          <article class="home-service-card reveal"><h3>Rebranding &amp; Brand Architecture</h3><p>Rebranding strategy for businesses that have outgrown their original identity or need repositioning against a changed market or competitive landscape.</p></article>
-          <article class="home-service-card reveal"><h3>Creative Direction</h3><p>Overarching creative direction across campaigns and collateral, so new design work stays aligned with brand messaging and visual tone of voice instead of drifting over time.</p></article>
+        <div class="sr-grid">
+          <article class="sr-card reveal"><h3>Logo Design &amp; Visual Identity</h3><p>Logo design built alongside typography, color palette, and visual hierarchy decisions – not as an isolated deliverable disconnected from the rest of the brand.</p></article>
+          <article class="sr-card reveal"><h3>Brand Style Guide &amp; Brand Book</h3><p>A documented brand guidelines system covering logo usage, color codes, typography, and tone, so the brand stays consistent even as more people touch it over time.</p></article>
+          <article class="sr-card reveal"><h3>Rebranding &amp; Brand Architecture</h3><p>Rebranding strategy for businesses that have outgrown their original identity or need repositioning against a changed market or competitive landscape.</p></article>
+          <article class="sr-card reveal"><h3>Creative Direction</h3><p>Overarching creative direction across campaigns and collateral, so new design work stays aligned with brand messaging and visual tone of voice instead of drifting over time.</p></article>
         </div>
       </div>
     </section>
 
-    <section class="section-pad bg-peach">
-      <div class="container">
+    <section class="sr-section sr-section--surface">
+      <div class="sr-container">
         <div class="section-heading reveal"><h2>Design Collateral &amp; Marketing Assets</h2></div>
-        <div class="service-grid">
-          <article class="home-service-card reveal"><h3>Business Card, Letterhead &amp; Corporate Stationery</h3><p>the everyday brand touchpoints that quietly signal professionalism (or the lack of it)</p></article>
-          <article class="home-service-card reveal"><h3>Company Profile &amp; Brochure Design</h3><p>for businesses that need a polished, print-ready leave-behind for clients or investors</p></article>
-          <article class="home-service-card reveal"><h3>Pitch Deck &amp; Presentation Design</h3><p>visual storytelling built to support the narrative, not distract from it</p></article>
-          <article class="home-service-card reveal"><h3>Packaging &amp; Label Design</h3><p>for product-based brands where the packaging often is the first (and sometimes only) brand impression</p></article>
-          <article class="home-service-card reveal"><h3>Social Media Creatives &amp; Ad Creatives</h3><p>digital banners and campaign assets designed with actual platform specs and performance in mind, not resized print graphics</p></article>
+        <div class="sr-grid">
+          <article class="sr-card reveal"><h3>Business Card, Letterhead &amp; Corporate Stationery</h3><p>the everyday brand touchpoints that quietly signal professionalism (or the lack of it)</p></article>
+          <article class="sr-card reveal"><h3>Company Profile &amp; Brochure Design</h3><p>for businesses that need a polished, print-ready leave-behind for clients or investors</p></article>
+          <article class="sr-card reveal"><h3>Pitch Deck &amp; Presentation Design</h3><p>visual storytelling built to support the narrative, not distract from it</p></article>
+          <article class="sr-card reveal"><h3>Packaging &amp; Label Design</h3><p>for product-based brands where the packaging often is the first (and sometimes only) brand impression</p></article>
+          <article class="sr-card reveal"><h3>Social Media Creatives &amp; Ad Creatives</h3><p>digital banners and campaign assets designed with actual platform specs and performance in mind, not resized print graphics</p></article>
         </div>
       </div>
     </section>
 
-    <section class="section-pad">
-      <div class="container">
+    <section class="sr-section">
+      <div class="sr-container">
         <div class="section-heading reveal"><h2>Strategic Branding, Not Just Visual Design</h2></div>
         <p class="reveal">Good branding work starts with brand strategy and target audience alignment before any visual design begins – understanding brand positioning, how the brand should be perceived, and how it needs to differentiate in a crowded market. Visual storytelling and brand messaging are built from that strategic foundation, which is why identity work that skips this step often produces visuals that look fine but don’t actually communicate anything specific about the business.</p>
       </div>
     </section>
 
-    <section class="section-pad bg-pink">
-      <div class="container">
+    <section class="sr-section sr-section--surface">
+      <div class="sr-container">
         <div class="section-heading reveal"><h2>Tools &amp; Process</h2></div>
         <p class="reveal">Design work is done using Adobe Creative Cloud (Illustrator, Photoshop, InDesign) for professional-grade vector and raster assets, and Figma for collaborative design and layout work where needed. Every project is delivered with proper, print-ready files and scalable vector assets – so a logo works as well on a billboard as it does on a favicon, without quality loss or last-minute file format issues.</p>
       </div>
     </section>
 
-    <section class="section-pad">
-      <div class="container">
+    <section class="sr-section">
+      <div class="sr-container">
         <div class="section-heading reveal"><h2>Why Hire a Freelance Graphic Designer Instead of a Design Agency?</h2></div>
         <p class="reveal">A freelance designer typically means working directly with the person actually doing the design – no account manager relaying feedback, no junior designer executing someone else’s brief. That usually means faster turnaround and more consistent creative direction across a project, since the same person who understands the brand strategy is the one making every visual decision. An agency can make sense for very large, multi-team projects, but for most brand identity and collateral work, a freelance consultant offers a tighter, more accountable process.</p>
 
@@ -152,8 +161,8 @@
       </div>
     </section>
 
-    <section class="section-pad bg-pink">
-      <div class="container">
+    <section class="sr-section sr-section--surface">
+      <div class="sr-container">
         <div class="section-heading reveal"><h2>Frequently Asked Questions</h2></div>
         <div class="faq-list">
           <div class="faq-item reveal">
@@ -276,13 +285,13 @@
             </div>
           </div>
         </div>
-        <div class="cta-banner reveal">
+        <div class="sr-cta-banner reveal">
           <div class="cta-banner-content">
             <h2>Want to Talk About Your Marketing?</h2>
             <p class="cta-banner-desc">Start with a short conversation about where things stand today.</p>
           </div>
           <div class="cta-banner-actions">
-            <a href="https://ritwiksachdeva.in/contact-us/" class="btn btn-primary">Book a Consultation</a>
+            <a href="https://ritwiksachdeva.in/contact-us/" class="sr-btn-primary">Book a Consultation</a>
           </div>
         </div>
       </div>
@@ -335,6 +344,7 @@
   <script src="js/forms.js?v=20261224"></script>
   <script src="js/popup.js?v=20261224"></script>
   <script src="js/chatbot.js"></script>
+  <script src="js/service-detail-v3.js?v=20261230"></script>
 </body>
 
 </html>

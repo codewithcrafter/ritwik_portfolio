@@ -1,4 +1,4 @@
-<?php require_once __DIR__ . '/includes/service_urls.php'; ?>
+﻿<?php require_once __DIR__ . '/includes/service_urls.php'; ?>
 <!DOCTYPE html>
 <html lang="en" data-theme="light">
 
@@ -22,6 +22,8 @@
     href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,600;1,9..40,400&family=Plus+Jakarta+Sans:wght@500;600;700&display=swap"
     rel="stylesheet">
   <link rel="stylesheet" href="css/style.css?v=20261228">
+  <link rel="stylesheet" href="css/service-redesign.css?v=20261230">
+  <link rel="stylesheet" href="css/service-detail-v3.css?v=20261230">
   <style>
     .faq-item.is-open .faq-panel {
       max-height: 600px;
@@ -45,7 +47,7 @@
   <?php require_once __DIR__ . '/includes/service_urls.php'; renderSiteSchemaMarkup(basename(__FILE__)); ?>
 </head>
 
-<body class="service-detail-page">
+<body class="service-detail-page sr-page sr-v3">
   <div id="site-preloader" class="preloader" aria-hidden="true">
     <div class="preloader-mark">
       <svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="#FFF9F3" stroke-width="2"
@@ -61,45 +63,51 @@
   <?php include __DIR__ . '/includes/header.php'; ?>
 
   <main>
-    <section class="service-showcase-band bg-white">
-      <div class="container">
-        <div class="section-heading reveal">
-          <p>High-Converting Video Ads and ROI-Driven Video Marketing, Edited to Actually Hold Attention.</p>
+    <section class="sr-hero">
+      <div class="sr-container">
+        <div class="sr-hero-grid">
+          <div class="sr-hero-copy reveal">
+            <span class="sr-eyebrow">Video Editing</span>
+            <p>High-Converting Video Ads and ROI-Driven Video Marketing, Edited to Actually Hold Attention.</p>
           <h2>Video Editing Services in Delhi | Freelance Video Editor &amp; Reels Editor — Ritwik Sachdeva</h2>
+            <p>Ritwik Sachdeva provides freelance video editing services in Delhi for businesses and content creators who need video that's edited with a purpose — Instagram Reels and YouTube Shorts built for retention, corporate and promotional videos built for clarity, and ad creatives built to convert, not just look polished.</p>
+          <a href="contact-us/" class="sr-btn-primary">Book a Consultation <span aria-hidden="true">→</span></a>
+          </div>
+          <?php $heroServiceName = 'Video Editing'; include __DIR__ . '/includes/service_hero_form.php'; ?>
         </div>
-        <div class="cta-banner reveal">
-          <p>Ritwik Sachdeva provides freelance video editing services in Delhi for businesses and content creators who need video that's edited with a purpose — Instagram Reels and YouTube Shorts built for retention, corporate and promotional videos built for clarity, and ad creatives built to convert, not just look polished.</p>
-          <a href="contact-us/" class="btn btn-primary">Book a Consultation <span aria-hidden="true">→</span></a>
-        </div>
+      </div>
+    </section>
+    <section class="sr-section">
+      <div class="sr-container">
         <div class="service-info reveal">
           <h3>Video Editing Services in Delhi</h3>
-          <div class="service-grid">
-            <article class="home-service-card reveal">
+          <div class="sr-grid">
+            <article class="sr-card reveal">
               <span>01</span>
               <h4>Instagram Reels &amp; YouTube Shorts Editing</h4>
               <p>Short-form video editing built around fast-paced cuts, trend alignment, and scroll-stopping hooks in the first few seconds – since most short-form content loses viewers before it ever gets to the point.</p>
             </article>
-            <article class="home-service-card reveal">
+            <article class="sr-card reveal">
               <span>02</span>
               <h4>Corporate Video Editing</h4>
               <p>Clean, structured editing for corporate videos and internal or client-facing content, where clarity and brand consistency matter more than flashy transitions.</p>
             </article>
-            <article class="home-service-card reveal">
+            <article class="sr-card reveal">
               <span>03</span>
               <h4>Podcast Video Editing</h4>
               <p>Full podcast video editing with dynamic captions and subtitles, multi-camera cuts where applicable, and pacing that keeps long-form conversational content watchable.</p>
             </article>
-            <article class="home-service-card reveal">
+            <article class="sr-card reveal">
               <span>04</span>
               <h4>E-Commerce Product Video Editing</h4>
               <p>Product videos and ads edited specifically for e-commerce platforms and social feeds, where the first two seconds usually decide whether someone keeps watching or scrolls past.</p>
             </article>
-            <article class="home-service-card reveal">
+            <article class="sr-card reveal">
               <span>05</span>
               <h4>Promotional &amp; Performance Ad Video Editing</h4>
               <p>Video ad editing for Meta and Google Ads campaigns, built around actual campaign goals – view-through rate (VTR) and conversion, not just visual appeal.</p>
             </article>
-            <article class="home-service-card reveal">
+            <article class="sr-card reveal">
               <span>06</span>
               <h4>Motion Graphics</h4>
               <p>Motion graphics work for brand intros, explainer videos, and data or product visualizations that need more than straight cuts to communicate clearly.</p>
@@ -114,11 +122,11 @@
           <h3>Performance-Focused Video Editing</h3>
           <p>Editing decisions are made with actual outcomes in mind, not just visual preference – view-through rate (VTR) for ad and awareness content, conversion rate optimization (CRO) for anything driving traffic to a landing page or product, and brand recall for top-of-funnel brand content. This comes from working across video editing and performance marketing together, rather than treating the edit as disconnected from how the video will actually be used in a campaign.</p>
           <h3>Who This Is For</h3>
-          <div class="service-grid">
-            <article class="home-service-card reveal"><span aria-hidden="true">✓</span><p>Content creators &amp; influencers needing consistent, fast-turnaround Reels and Shorts editing</p></article>
-            <article class="home-service-card reveal"><span aria-hidden="true">✓</span><p>D2C brands &amp; e-commerce stores needing product and ad video editing built for conversion</p></article>
-            <article class="home-service-card reveal"><span aria-hidden="true">✓</span><p>Corporate &amp; B2B businesses needing polished, brand-consistent video content and motion graphics</p></article>
-            <article class="home-service-card reveal"><span aria-hidden="true">✓</span><p>Local Delhi businesses wanting affordable, reliable video editing without hiring an in-house editor</p></article>
+          <div class="sr-grid">
+            <article class="sr-card reveal"><span aria-hidden="true">✓</span><p>Content creators &amp; influencers needing consistent, fast-turnaround Reels and Shorts editing</p></article>
+            <article class="sr-card reveal"><span aria-hidden="true">✓</span><p>D2C brands &amp; e-commerce stores needing product and ad video editing built for conversion</p></article>
+            <article class="sr-card reveal"><span aria-hidden="true">✓</span><p>Corporate &amp; B2B businesses needing polished, brand-consistent video content and motion graphics</p></article>
+            <article class="sr-card reveal"><span aria-hidden="true">✓</span><p>Local Delhi businesses wanting affordable, reliable video editing without hiring an in-house editor</p></article>
           </div>
           <h3>Freelance Video Editor vs. Video Editing Agency</h3>
           <p>For most businesses – especially content creators, startups, and SMEs – a freelance video editor working directly on the project tends to mean faster turnaround, more consistent style across videos, and more flexibility to jump on trends quickly, since there’s no brief being passed between multiple people. A larger agency can make sense for high-volume, multi-editor production needs, but for most Reels, Shorts, and campaign video work, a dedicated freelance editor is usually the more practical and cost-effective choice.</p>
@@ -264,13 +272,13 @@
             </div>
           </div>
         </div>
-        <div class="cta-banner reveal">
+        <div class="sr-cta-banner reveal">
           <div class="cta-banner-content">
             <h3>Start Getting Videos That Actually Convert</h3>
             <p>If your Reels aren't holding attention or your ad creatives aren't driving results, that's usually the right starting point for a conversation. Get in touch with Ritwik Sachdeva to talk through your video editing needs.</p>
           </div>
           <div class="cta-banner-actions">
-            <a href="contact-us/" class="btn btn-primary">Book a Consultation</a>
+            <a href="contact-us/" class="sr-btn-primary">Book a Consultation</a>
           </div>
         </div>
       </div>
@@ -323,6 +331,7 @@
   <script src="js/forms.js?v=20261224"></script>
   <script src="js/popup.js?v=20261224"></script>
   <script src="js/chatbot.js"></script>
+  <script src="js/service-detail-v3.js?v=20261230"></script>
 </body>
 
 </html>

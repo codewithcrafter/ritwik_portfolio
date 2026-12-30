@@ -1,4 +1,4 @@
-<?php require_once __DIR__ . '/includes/service_urls.php'; ?>
+﻿<?php require_once __DIR__ . '/includes/service_urls.php'; ?>
 <!DOCTYPE html>
 <html lang="en" data-theme="light">
 
@@ -22,6 +22,8 @@
     href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,600;1,9..40,400&family=Plus+Jakarta+Sans:wght@500;600;700&display=swap"
     rel="stylesheet">
   <link rel="stylesheet" href="css/style.css?v=20261228">
+  <link rel="stylesheet" href="css/service-redesign.css?v=20261230">
+  <link rel="stylesheet" href="css/service-detail-v3.css?v=20261230">
   <style>
     .faq-item.is-open .faq-panel {
       max-height: 600px;
@@ -45,7 +47,7 @@
   <?php require_once __DIR__ . '/includes/service_urls.php'; renderSiteSchemaMarkup(basename(__FILE__)); ?>
 </head>
 
-<body class="service-detail-page">
+<body class="service-detail-page sr-page sr-v3">
   <div id="site-preloader" class="preloader" aria-hidden="true">
     <div class="preloader-mark">
       <svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="#FFF9F3" stroke-width="2"
@@ -61,37 +63,43 @@
   <?php include __DIR__ . '/includes/header.php'; ?>
 
   <main>
-  <section class="service-showcase-band bg-white">
-    <div class="container">
-      <div class="section-heading reveal">
-        <h2>Product Photography &amp; Product Shoot Services in Delhi — Ritwik Sachdeva</h2>
-      </div>
-      <div class="cta-banner reveal">
-        <p>Product images are often the single biggest factor in whether a listing converts — before a customer reads a description or a review, the photo has already shaped their first impression.</p>
+    <section class="sr-hero">
+      <div class="sr-container">
+        <div class="sr-hero-grid">
+          <div class="sr-hero-copy reveal">
+            <span class="sr-eyebrow">Product Shoot & Photography</span>
+            <h2>Product Photography &amp; Product Shoot Services in Delhi — Ritwik Sachdeva</h2>
+            <p>Product images are often the single biggest factor in whether a listing converts — before a customer reads a description or a review, the photo has already shaped their first impression.</p>
         <p>Ritwik Sachdeva provides product photography and product shoot services in Delhi for D2C brands, garment manufacturers, wholesalers, and e-commerce sellers who need images built to perform on marketplaces, Shopify stores, and catalogs — not just look good in isolation.</p>
-        <a href="contact-us/" class="btn btn-primary">Book a Consultation</a>
+        <a href="contact-us/" class="sr-btn-primary">Book a Consultation</a>
+          </div>
+          <?php $heroServiceName = 'Product Shoot & Photography'; include __DIR__ . '/includes/service_hero_form.php'; ?>
+        </div>
       </div>
+    </section>
+    <section class="sr-section">
+      <div class="sr-container">
       <div class="service-info reveal">
         <h3>Types of Product Shoots</h3>
-        <div class="service-grid">
-          <article class="home-service-card reveal"><h4>Pure White Background E-Commerce Shots</h4><p>Clean, marketplace-compliant white background images built for Amazon, Flipkart, and similar listing requirements.</p></article>
-          <article class="home-service-card reveal"><h4>Ghost Mannequin / Invisible Neck-Joint Photography</h4><p>Apparel shot to show natural garment shape and fit without a visible mannequin or model — standard for most fashion e-commerce listings.</p></article>
-          <article class="home-service-card reveal"><h4>Flat Lay &amp; Tabletop Styled Shoots</h4><p>Overhead or angled compositions for products that benefit from styled arrangement rather than a straight product-only shot.</p></article>
-          <article class="home-service-card reveal"><h4>Editorial &amp; Lifestyle Model Shoots</h4><p>In-context shots with a model, used for fashion, lifestyle, and brand storytelling content rather than pure listing images.</p></article>
-          <article class="home-service-card reveal"><h4>360-Degree Product Spin Imagery</h4><p>Interactive, rotating product views for Shopify or catalog pages where shoppers benefit from seeing a product from every angle.</p></article>
-          <article class="home-service-card reveal"><h4>Macro &amp; Detail Shots</h4><p>Close-up imagery for texture, finish, and fine detail — particularly relevant for jewelry, fabric, and premium products where quality perception depends on visible craftsmanship.</p></article>
+        <div class="sr-grid">
+          <article class="sr-card reveal"><h4>Pure White Background E-Commerce Shots</h4><p>Clean, marketplace-compliant white background images built for Amazon, Flipkart, and similar listing requirements.</p></article>
+          <article class="sr-card reveal"><h4>Ghost Mannequin / Invisible Neck-Joint Photography</h4><p>Apparel shot to show natural garment shape and fit without a visible mannequin or model — standard for most fashion e-commerce listings.</p></article>
+          <article class="sr-card reveal"><h4>Flat Lay &amp; Tabletop Styled Shoots</h4><p>Overhead or angled compositions for products that benefit from styled arrangement rather than a straight product-only shot.</p></article>
+          <article class="sr-card reveal"><h4>Editorial &amp; Lifestyle Model Shoots</h4><p>In-context shots with a model, used for fashion, lifestyle, and brand storytelling content rather than pure listing images.</p></article>
+          <article class="sr-card reveal"><h4>360-Degree Product Spin Imagery</h4><p>Interactive, rotating product views for Shopify or catalog pages where shoppers benefit from seeing a product from every angle.</p></article>
+          <article class="sr-card reveal"><h4>Macro &amp; Detail Shots</h4><p>Close-up imagery for texture, finish, and fine detail — particularly relevant for jewelry, fabric, and premium products where quality perception depends on visible craftsmanship.</p></article>
         </div>
         <h3>Equipment &amp; Technical Setup</h3>
-        <div class="service-grid">
-          <article class="home-service-card reveal"><h4>Cameras</h4><p>Full-frame mirrorless bodies suited to high-resolution commercial work</p></article>
-          <article class="home-service-card reveal"><h4>Lighting</h4><p>Strobes, monolights, and continuous LED panels with softboxes, octaboxes, and diffusers for controlled, consistent light</p></article>
-          <article class="home-service-card reveal"><h4>Backdrops</h4><p>Pure white (RGB 255,255,255) seamless paper for marketplace-compliant shots</p></article>
-          <article class="home-service-card reveal"><h4>Turntables</h4><p>Motorized 360-degree spin rigs for interactive product imagery</p></article>
-          <article class="home-service-card reveal"><h4>Color Accuracy</h4><p>Color calibration targets used to keep fabric and product color true to life</p></article>
-          <article class="home-service-card reveal"><h4>Styling Support</h4><p>Acrylic riser stands, props, and reflection boards for tabletop and flat lay compositions</p></article>
+        <div class="sr-grid">
+          <article class="sr-card reveal"><h4>Cameras</h4><p>Full-frame mirrorless bodies suited to high-resolution commercial work</p></article>
+          <article class="sr-card reveal"><h4>Lighting</h4><p>Strobes, monolights, and continuous LED panels with softboxes, octaboxes, and diffusers for controlled, consistent light</p></article>
+          <article class="sr-card reveal"><h4>Backdrops</h4><p>Pure white (RGB 255,255,255) seamless paper for marketplace-compliant shots</p></article>
+          <article class="sr-card reveal"><h4>Turntables</h4><p>Motorized 360-degree spin rigs for interactive product imagery</p></article>
+          <article class="sr-card reveal"><h4>Color Accuracy</h4><p>Color calibration targets used to keep fabric and product color true to life</p></article>
+          <article class="sr-card reveal"><h4>Styling Support</h4><p>Acrylic riser stands, props, and reflection boards for tabletop and flat lay compositions</p></article>
         </div>
         <h3>Product Verticals Covered</h3>
-        <ul class="service-features">
+        <ul class="sr-list">
           <li>Garments, ethnic wear &amp; western apparel</li>
           <li>Fine jewelry, kundan, polki &amp; gemstones</li>
           <li>Cosmetics, skincare &amp; beauty products</li>
@@ -105,7 +113,7 @@
         <h3>Marketplace-Compliant Photography</h3>
         <p>Different platforms have different image requirements, and non-compliant images can mean listing rejections or lower search visibility. Shoots are planned around the specific guidelines for Amazon Seller Central, Flipkart Seller Hub, and other marketplaces like Nykaa, Ajio, and Tata CLiQ – covering white background compliance, frame fill percentage, and dimension and crop standards. For sellers with Amazon Brand Registry, A+ Content and Enhanced Brand Content (EBC) banners, along with product dimension infographics and feature callout images, are available as part of the photography scope.</p>
         <h3>Who This Is For</h3>
-        <ul class="service-features">
+        <ul class="sr-list">
           <li>D2C brands &amp; digital-native startups needing consistent, on-brand product imagery across channels</li>
           <li>Garment exporters &amp; apparel mills (Okhla and surrounding manufacturing hubs) needing bulk catalog shoots for seasonal launches</li>
           <li>Jewelry and gemstone traders needing macro-level detail photography that does justice to fine craftsmanship</li>
@@ -119,7 +127,7 @@
         <p>Product photography is typically priced either per image (suited to smaller or occasional shoots) or per day (more cost-effective for high-volume catalog work covering many SKUs in one session). Which makes more sense depends on your total product count and how frequently you need new shoots – a quick conversation about your catalog size usually makes the more economical option clear.</p>
         <h3>Preparing Products for a Shoot</h3>
         <p>Well-prepped products make a real difference to both quality and turnaround. That generally means:</p>
-        <ul class="service-features">
+        <ul class="sr-list">
           <li>Steaming or pressing garments beforehand</li>
           <li>Organizing products by SKU in the order they’ll be shot</li>
           <li>Labeling clearly if multiple variants are involved</li>
@@ -250,13 +258,13 @@
             </div>
           </div>
         </div>
-        <div class="cta-banner reveal">
+        <div class="sr-cta-banner reveal">
           <div class="cta-banner-content">
             <h3>Start Getting Product Photos That Actually Convert</h3>
             <p>If your current product images aren't holding up on marketplaces or your Shopify store — inconsistent lighting, angles that don't match competitors, or shots that don't build trust — that's usually the right starting point for a conversation. Get in touch with Ritwik Sachdeva to talk through your product photography needs.</p>
           </div>
           <div class="cta-banner-actions">
-            <a href="contact-us/" class="btn btn-primary">Book a Consultation</a>
+            <a href="contact-us/" class="sr-btn-primary">Book a Consultation</a>
           </div>
         </div>
       </div>
@@ -310,6 +318,7 @@
   <script src="js/forms.js?v=20261224"></script>
   <script src="js/popup.js?v=20261224"></script>
   <script src="js/chatbot.js"></script>
+  <script src="js/service-detail-v3.js?v=20261230"></script>
 </body>
 
 </html>

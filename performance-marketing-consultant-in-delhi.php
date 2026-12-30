@@ -1,4 +1,4 @@
-<?php require_once __DIR__ . '/includes/service_urls.php'; ?>
+﻿<?php require_once __DIR__ . '/includes/service_urls.php'; ?>
 <!DOCTYPE html>
 <html lang="en" data-theme="light">
 
@@ -22,10 +22,12 @@
     href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,600;1,9..40,400&family=Plus+Jakarta+Sans:wght@500;600;700&display=swap"
     rel="stylesheet">
   <link rel="stylesheet" href="css/style.css?v=20261228">
+  <link rel="stylesheet" href="css/service-redesign.css?v=20261230">
+  <link rel="stylesheet" href="css/service-detail-v3.css?v=20261230">
   <?php require_once __DIR__ . '/includes/service_urls.php'; renderSiteSchemaMarkup(basename(__FILE__)); ?>
 </head>
 
-<body class="service-detail-page">
+<body class="service-detail-page sr-page sr-v3">
   <div id="site-preloader" class="preloader" aria-hidden="true">
     <div class="preloader-mark">
       <svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="#FFF9F3" stroke-width="2"
@@ -42,14 +44,14 @@
 
   <main>
     <section id="digital-marketing" class="service-showcase-band bg-peach">
-          <div class="container">
+          <div class="sr-container">
             <div class="section-heading reveal">
               <span class="eyebrow eyebrow-pink">Deliver verified performance against clear metrics — not just campaign activity.</span>
               <h2>Performance Marketing Consultant &amp; Agency in Delhi — Ritwik Sachdeva</h2>
             </div>
-            <div class="cta-banner reveal">
+            <div class="sr-cta-banner reveal">
               <p>Ritwik Sachdeva works as a performance marketing consultant in Delhi for D2C brands, B2B companies, and service businesses that want paid media judged by CAC, ROAS, and actual revenue — not impressions or reach. This covers strategy, media buying, and the tracking infrastructure behind it, across Meta, Google, LinkedIn, and beyond.</p>
-              <a href="contact-us/" class="btn btn-primary">Book a Consultation</a>
+              <a href="contact-us/" class="sr-btn-primary">Book a Consultation</a>
             </div>
     
             <div class="service-info reveal">
@@ -58,26 +60,26 @@
               <p>Performance marketing is paid advertising where success is measured against specific, trackable business outcomes — a lead, a sale, a signup — rather than brand awareness metrics alone. The difference between a performance marketing consultant and a broader digital marketing agency usually comes down to depth versus breadth: a consultant typically brings direct, hands-on strategic oversight across paid channels, while a larger agency often delegates execution across a bigger team with more standardized processes. Neither is automatically better — it depends on how hands-on you want the relationship to be and how complex your account is.</p>
     
               <h3>Platforms &amp; Channels Managed</h3>
-              <div class="service-grid">
-                <article class="home-service-card reveal"><h4>Meta Ads Manager (Facebook &amp; Instagram Ads)</h4><p>for D2C, e-commerce, and awareness-to-conversion campaigns</p></article>
-                <article class="home-service-card reveal"><h4>Google Ads</h4><p>Search, Display, Performance Max (PMax), and YouTube Ads for high-intent and video-driven demand</p></article>
-                <article class="home-service-card reveal"><h4>LinkedIn Campaign Manager</h4><p>for B2B lead generation and account-based targeting</p></article>
-                <article class="home-service-card reveal"><h4>Amazon Advertising</h4><p>Sponsored Products and related formats for sellers running paid alongside organic listings</p></article>
-                <article class="home-service-card reveal"><h4>Microsoft Advertising (Bing Ads)</h4><p>a frequently overlooked channel that can lower blended CAC for the right audience</p></article>
-                <article class="home-service-card reveal"><h4>WhatsApp Business API Marketing</h4><p>for retention and conversion-focused messaging in the Indian market specifically</p></article>
+              <div class="sr-grid">
+                <article class="sr-card reveal"><h4>Meta Ads Manager (Facebook &amp; Instagram Ads)</h4><p>for D2C, e-commerce, and awareness-to-conversion campaigns</p></article>
+                <article class="sr-card reveal"><h4>Google Ads</h4><p>Search, Display, Performance Max (PMax), and YouTube Ads for high-intent and video-driven demand</p></article>
+                <article class="sr-card reveal"><h4>LinkedIn Campaign Manager</h4><p>for B2B lead generation and account-based targeting</p></article>
+                <article class="sr-card reveal"><h4>Amazon Advertising</h4><p>Sponsored Products and related formats for sellers running paid alongside organic listings</p></article>
+                <article class="sr-card reveal"><h4>Microsoft Advertising (Bing Ads)</h4><p>a frequently overlooked channel that can lower blended CAC for the right audience</p></article>
+                <article class="sr-card reveal"><h4>WhatsApp Business API Marketing</h4><p>for retention and conversion-focused messaging in the Indian market specifically</p></article>
               </div>
     
               <h3>Tracking &amp; Attribution Infrastructure</h3>
               <p>Performance marketing is only as good as the data behind it. This means Google Analytics 4 (GA4) and proper e-commerce event tracking, Google Tag Manager (GTM) with server-side tagging where needed, Meta’s Conversions API (CAPI) to recover data lost to browser-level tracking restrictions, and UTM architecture that actually supports multi-touch attribution instead of guesswork. Reporting is built around Looker Studio dashboards showing the metrics that matter to your business specifically, not a generic template.</p>
     
               <h3>Metrics That Define Performance Marketing</h3>
-              <div class="service-grid">
-                <article class="home-service-card reveal"><span>↗</span><h4>Return on Ad Spend (ROAS) &amp; Blended ROAS</h4><p>the core measure of paid efficiency across channels</p></article>
-                <article class="home-service-card reveal"><span>$</span><h4>Marketing Efficiency Ratio (MER)</h4><p>total revenue against total marketing spend, a useful check against channel-level ROAS</p></article>
-                <article class="home-service-card reveal"><span>◉</span><h4>Customer Acquisition Cost (CAC) and Customer Lifetime Value (LTV)</h4><p>together, the real measure of whether acquisition is actually profitable</p></article>
-                <article class="home-service-card reveal"><span>▣</span><h4>Cost Per Acquisition (CPA) &amp; Cost Per Lead (CPL)</h4><p>tracked at the campaign level, not just account-wide</p></article>
-                <article class="home-service-card reveal"><span>▥</span><h4>Average Order Value (AOV), CTR &amp; Conversion Rate (CVR)</h4><p>diagnostic metrics that explain why the top-line numbers move</p></article>
-                <article class="home-service-card reveal"><span>⊞</span><h4>Contribution Margin &amp; Net Profit per Order</h4><p>because a high ROAS on a low-margin product can still be an unprofitable campaign</p></article>
+              <div class="sr-grid">
+                <article class="sr-card reveal"><span>↗</span><h4>Return on Ad Spend (ROAS) &amp; Blended ROAS</h4><p>the core measure of paid efficiency across channels</p></article>
+                <article class="sr-card reveal"><span>$</span><h4>Marketing Efficiency Ratio (MER)</h4><p>total revenue against total marketing spend, a useful check against channel-level ROAS</p></article>
+                <article class="sr-card reveal"><span>◉</span><h4>Customer Acquisition Cost (CAC) and Customer Lifetime Value (LTV)</h4><p>together, the real measure of whether acquisition is actually profitable</p></article>
+                <article class="sr-card reveal"><span>▣</span><h4>Cost Per Acquisition (CPA) &amp; Cost Per Lead (CPL)</h4><p>tracked at the campaign level, not just account-wide</p></article>
+                <article class="sr-card reveal"><span>▥</span><h4>Average Order Value (AOV), CTR &amp; Conversion Rate (CVR)</h4><p>diagnostic metrics that explain why the top-line numbers move</p></article>
+                <article class="sr-card reveal"><span>⊞</span><h4>Contribution Margin &amp; Net Profit per Order</h4><p>because a high ROAS on a low-margin product can still be an unprofitable campaign</p></article>
               </div>
     
               <h3>Media Buying &amp; Optimization Frameworks</h3>
@@ -93,7 +95,7 @@
               <p>No credible performance marketing consultant guarantees a specific ROAS outcome — too much depends on factors outside anyone’s direct control, including product-market fit, competition, seasonality, and platform algorithm changes. What a good consultant can commit to is a structured testing framework, transparent reporting, and a disciplined process for cutting what isn’t working and scaling what is — which is what actually drives ROAS up over time, rather than a number promised upfront.</p>
     
               <h3>Who This Is For</h3>
-              <ul class="service-features">
+              <ul class="sr-list">
                 <li>✓ D2C brands &amp; digital-native startups needing full-funnel paid media management</li>
                 <li>✓ B2B SaaS &amp; tech companies needing LinkedIn-led lead generation and account-based targeting</li>
                 <li>✓ EdTech, FinTech &amp; HealthTech businesses needing compliant, conversion-focused paid campaigns</li>
@@ -127,13 +129,13 @@
                 <div class="faq-item reveal"><button type="button" class="faq-trigger" aria-expanded="false" aria-controls="performance-faq-panel-10"><span>How does ROI-driven performance marketing reduce wasted ad spend?</span><span class="faq-chevron">⌄</span></button><div id="performance-faq-panel-10" class="faq-panel" aria-hidden="true"><div class="faq-panel-inner"><p>By continuously testing campaigns, audiences, creative, landing pages, bidding strategies, and tracking signals, underperforming spend can be identified and cut while stronger campaigns are scaled.</p></div></div></div>
               </div>
             </div>
-            <div class="cta-banner reveal">
+            <div class="sr-cta-banner reveal">
               <div class="cta-banner-content">
                 <h3>Start Getting Measurable Returns From Your Ad Spend</h3>
                 <p>If your campaigns are burning budget without a clear read on CAC or ROAS, that's usually the right starting point for a conversation. Get in touch with Ritwik Sachdeva to talk through your performance marketing strategy.</p>
               </div>
               <div class="cta-banner-actions">
-                <a href="contact-us/" class="btn btn-primary">Book a Consultation</a>
+                <a href="contact-us/" class="sr-btn-primary">Book a Consultation</a>
               </div>
             </div>
           </div>
@@ -186,6 +188,7 @@
   <script src="js/forms.js?v=20261224"></script>
   <script src="js/popup.js?v=20261224"></script>
   <script src="js/chatbot.js"></script>
+  <script src="js/service-detail-v3.js?v=20261230"></script>
 </body>
 
 </html>

@@ -1,4 +1,4 @@
-<?php require_once __DIR__ . '/includes/service_urls.php'; ?>
+﻿<?php require_once __DIR__ . '/includes/service_urls.php'; ?>
 <!DOCTYPE html>
 <html lang="en" data-theme="light">
 
@@ -22,6 +22,8 @@
     href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,600;1,9..40,400&family=Plus+Jakarta+Sans:wght@500;600;700&display=swap"
     rel="stylesheet">
   <link rel="stylesheet" href="css/style.css?v=20261228">
+  <link rel="stylesheet" href="css/service-redesign.css?v=20261230">
+  <link rel="stylesheet" href="css/service-detail-v3.css?v=20261230">
   <style>
     .faq-item.is-open .faq-panel {
       max-height: 600px;
@@ -45,7 +47,7 @@
   <?php require_once __DIR__ . '/includes/service_urls.php'; renderSiteSchemaMarkup(basename(__FILE__)); ?>
 </head>
 
-<body class="service-detail-page">
+<body class="service-detail-page sr-page sr-v3">
   <div id="site-preloader" class="preloader" aria-hidden="true">
     <div class="preloader-mark">
       <svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="#FFF9F3" stroke-width="2"
@@ -61,89 +63,95 @@
   <?php include __DIR__ . '/includes/header.php'; ?>
 
   <main>
-    <section class="service-showcase-band bg-white">
-      <div class="container">
-        <div class="section-heading reveal">
-          <p>Driving sustainable organic traffic and first-page Google rankings through data-based SEO strategies built for startups and local businesses in Delhi NCR.</p>
+    <section class="sr-hero">
+      <div class="sr-container">
+        <div class="sr-hero-grid">
+          <div class="sr-hero-copy reveal">
+            <span class="sr-eyebrow">SEO Services</span>
+            <p>Driving sustainable organic traffic and first-page Google rankings through data-based SEO strategies built for startups and local businesses in Delhi NCR.</p>
           <h2>SEO Expert in Delhi — Ritwik Sachdeva</h2>
+            <p>Ritwik Sachdeva works as an SEO consultant and specialist for businesses in Delhi that need organic search to actually produce something — rankings that hold up after a Google core update, not just a short-term bump. The work covers organic search marketing strategy end to end: technical SEO and auditing, on-page and off-page structure, and increasingly, how a site shows up in AI Overviews and generative search results, not just the traditional 10 blue links.</p>
+          <a href="contact-us/" class="sr-btn-primary">Book a Consultation <span aria-hidden="true">→</span></a>
+          </div>
+          <?php $heroServiceName = 'SEO Services'; include __DIR__ . '/includes/service_hero_form.php'; ?>
         </div>
-        <div class="cta-banner reveal">
-          <p>Ritwik Sachdeva works as an SEO consultant and specialist for businesses in Delhi that need organic search to actually produce something — rankings that hold up after a Google core update, not just a short-term bump. The work covers organic search marketing strategy end to end: technical SEO and auditing, on-page and off-page structure, and increasingly, how a site shows up in AI Overviews and generative search results, not just the traditional 10 blue links.</p>
-          <a href="contact-us/" class="btn btn-primary">Book a Consultation <span aria-hidden="true">→</span></a>
-        </div>
+      </div>
+    </section>
+    <section class="sr-section">
+      <div class="sr-container">
         <div class="service-info reveal">
           <h3>Technical SEO &amp; Auditing</h3>
           <p>Most ranking problems aren’t a content problem – they’re a technical one that’s quietly capping how much a site can rank, no matter how good the content is. A technical SEO audit typically looks at:</p>
-          <div class="service-grid">
-            <article class="home-service-card reveal">
+          <div class="sr-grid">
+            <article class="sr-card reveal">
               <span aria-hidden="true">◉</span>
               <h4>Crawlability &amp; Indexability</h4>
               <p>Whether Google can actually find and index the pages that matter</p>
             </article>
-            <article class="home-service-card reveal">
+            <article class="sr-card reveal">
               <span aria-hidden="true">♧</span>
               <h4>Site Architecture</h4>
               <p>Internal linking structure and how authority flows through the site</p>
             </article>
-            <article class="home-service-card reveal">
+            <article class="sr-card reveal">
               <span aria-hidden="true">▦</span>
               <h4>Structured Data</h4>
               <p>JSON-LD structured data &amp; schema markup for products, articles, FAQs, and local business info</p>
             </article>
-            <article class="home-service-card reveal">
+            <article class="sr-card reveal">
               <span aria-hidden="true">ϟ</span>
               <h4>Core Web Vitals</h4>
               <p>Page speed and loading performance, since it’s a confirmed ranking factor</p>
             </article>
-            <article class="home-service-card reveal">
+            <article class="sr-card reveal">
               <span aria-hidden="true">▥</span>
               <h4>Google Search Console &amp; GA4</h4>
               <p>Diagnosing what’s actually happening – impressions, click-through rate, indexing errors – instead of guessing</p>
             </article>
-            <article class="home-service-card reveal">
+            <article class="sr-card reveal">
               <span aria-hidden="true">☆</span>
               <h4>Algorithm Impact</h4>
               <p>Checking whether a traffic drop lines up with a known Google update or points to something else entirely</p>
             </article>
           </div>
           <h3>SEO Services in Delhi</h3>
-          <div class="service-grid">
-            <article class="home-service-card reveal">
+          <div class="sr-grid">
+            <article class="sr-card reveal">
               <span aria-hidden="true">⌁</span>
               <h4>Organic Search Marketing Strategy</h4>
               <p>Expanded research and topic clustering built around search intent, relevance and volume – so content targets what people are actually looking for, not just what’s easy to write.</p>
             </article>
-            <article class="home-service-card reveal">
+            <article class="sr-card reveal">
               <span aria-hidden="true">▣</span>
               <h4>Technical SEO Consultant Delhi</h4>
               <p>Fixing technical foundations and indexation issues, structured data implementation, and on-page architecture work for businesses that need a site search engines can actually understand.</p>
             </article>
-            <article class="home-service-card reveal">
+            <article class="sr-card reveal">
               <span aria-hidden="true">◎</span>
               <h4>Local SEO Expert in Delhi</h4>
               <p>Google Business Profile (GBP) optimization and local landing work for businesses competing in the Delhi NCR market – especially for service businesses in South Delhi, West Delhi, or specific neighbourhood locations.</p>
             </article>
-            <article class="home-service-card reveal">
+            <article class="sr-card reveal">
               <span aria-hidden="true">▣</span>
               <h4>E-commerce SEO Specialist Delhi</h4>
               <p>SEO for Shopify and WooCommerce stores – product page optimization, category structure, and information architecture built to help e-commerce platforms handle indexing and duplicate content.</p>
             </article>
-            <article class="home-service-card reveal">
+            <article class="sr-card reveal">
               <span aria-hidden="true">▦</span>
               <h4>Enterprise &amp; Programmatic SEO</h4>
               <p>Scalable SEO architecture for larger websites that need to work across many similar pages, locations, categories, product variants without those pages competing against each other.</p>
             </article>
-            <article class="home-service-card reveal">
+            <article class="sr-card reveal">
               <span aria-hidden="true">○</span>
               <h4>Google Penalty Recovery &amp; Algorithmic Audit</h4>
               <p>Diagnosing and fixing when your local rankings align with a known algorithm update – separating what actually caused the drop from what just coincided with it.</p>
             </article>
-            <article class="home-service-card reveal">
+            <article class="sr-card reveal">
               <span aria-hidden="true">↗</span>
               <h4>Off-Page &amp; Link Building Architecture</h4>
               <p>What the SEO link building foundation structure and authority flow looks like, aligned with how Google’s current algorithms actually evaluate links.</p>
             </article>
-            <article class="home-service-card reveal">
+            <article class="sr-card reveal">
               <span aria-hidden="true">◉</span>
               <h4>B2B Lead Generation &amp; Organic SEO</h4>
               <p>SEO that’s built specifically around lead and revenue value – not just ranking positions – since if ranking doesn’t convert into something for the business, it’s not really doing its job.</p>
@@ -227,13 +235,13 @@
             </div>
           </div>
         </div>
-        <div class="cta-banner reveal">
+        <div class="sr-cta-banner reveal">
           <div class="cta-banner-content">
             <h3>Start Ranking Higher on Google</h3>
             <p>If your organic traffic has plateaued, your rankings dropped after a core update, or your site barely shows up in AI Overviews, that's usually the right starting point for a conversation. Get in touch with Ritwik Sachdeva to talk through your SEO strategy.</p>
           </div>
           <div class="cta-banner-actions">
-            <a href="contact-us/" class="btn btn-primary">Book a Consultation</a>
+            <a href="contact-us/" class="sr-btn-primary">Book a Consultation</a>
           </div>
         </div>
       </div>
@@ -286,6 +294,7 @@
   <script src="js/forms.js?v=20261224"></script>
   <script src="js/popup.js?v=20261224"></script>
   <script src="js/chatbot.js"></script>
+  <script src="js/service-detail-v3.js?v=20261230"></script>
 </body>
 
 </html>
