@@ -55,11 +55,11 @@ Instead of asking “organic or paid,” ask these three questions about the spe
 2. **Is the goal this month’s revenue, or a durable brand presence a year from now?** Immediate goal → paid-led. Durable goal → organic-led, with paid supporting the content that’s already working.
 3. **What’s the actual cost of a click or lead in this specific category right now?** Expensive categories need organic doing more of the trust-building; cheaper categories can lean on paid reach more comfortably.
 
-There isn’t a single right answer here — the right mix is specific to the brand, the category, and where the business is right now. That’s usually where a dedicated [Social Media Marketing Agency](https://ritwiksachdeva.in/service/social-media-marketing-consultant-in-delhi) earns its keep — not by picking organic or paid as a philosophy, but by running both in a way that’s actually tied to what the numbers are showing month to month.
+There isn’t a single right answer here — the right mix is specific to the brand, the category, and where the business is right now. That’s usually where a dedicated [Social Media Marketing Agency](https://ritwiksachdeva.in/social-media-marketing-consultant-in-delhi/) earns its keep — not by picking organic or paid as a philosophy, but by running both in a way that’s actually tied to what the numbers are showing month to month.
 
 ##### Where Paid Strategy Needs a Sharper Hand
 
-Getting the organic-to-paid ratio right is only half the equation — the other half is whether the paid budget itself is being spent well. Poorly targeted, poorly tested paid campaigns can burn through budget without ever giving organic content the runway to compound. This is usually where working with a [Performance Marketing Consultant](https://ritwiksachdeva.in/service/social-media-marketing-consultant-in-delhi) makes a measurable difference — sharpening targeting, testing creative faster, and making sure paid spend is actually buying results instead of just impressions.
+Getting the organic-to-paid ratio right is only half the equation — the other half is whether the paid budget itself is being spent well. Poorly targeted, poorly tested paid campaigns can burn through budget without ever giving organic content the runway to compound. This is usually where working with a [Performance Marketing Consultant](https://ritwiksachdeva.in/social-media-marketing-consultant-in-delhi/) makes a measurable difference — sharpening targeting, testing creative faster, and making sure paid spend is actually buying results instead of just impressions.
 
 ##### FAQs
 

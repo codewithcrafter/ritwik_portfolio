@@ -2,6 +2,8 @@
 <html lang="en" data-theme="light">
 <head>
   <meta charset="UTF-8">
+  <?php require_once __DIR__ . '/includes/service_urls.php'; $siteBase = htmlspecialchars(siteBasePath(), ENT_QUOTES, 'UTF-8'); ?>
+  <base href="<?= $siteBase ?>">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>404 — Page Not Found | Ritwik Sachdeva</title>
   <meta name="description" content="The page you are looking for could not be found on Ritwik Sachdeva's Marketing Consultant Portfolio.">
@@ -24,8 +26,8 @@
           <p style="max-width:500px;margin:6px auto 12px;">The link may have moved or the URL might have a typo. Let&rsquo;s get you back to exploring case studies and marketing services.</p>
           <div style="display:flex;flex-wrap:wrap;gap:14px;justify-content:center;">
             <a href="./" class="btn btn-primary">Back to Home</a>
-            <a href="services" class="btn btn-outline">View Services</a>
-            <a href="contact" class="btn btn-secondary">Contact Ritwik</a>
+            <a href="<?= $siteBase ?>services/" class="btn btn-outline">View Services</a>
+            <a href="<?= $siteBase ?>contact-us/" class="btn btn-secondary">Contact Ritwik</a>
           </div>
         </div>
       </div>

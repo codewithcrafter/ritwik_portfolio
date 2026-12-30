@@ -4,10 +4,13 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <?php require_once __DIR__ . '/includes/service_urls.php'; $siteBase = htmlspecialchars(siteBasePath(), ENT_QUOTES, 'UTF-8'); ?>
+  <base href="<?= $siteBase ?>">
   <title>Contact Ritwik Sachdeva | Let&rsquo;s Grow Your Brand</title>
   <meta name="description"
     content="Have a question, a project in mind, or want a second opinion on your current strategy? Reach out directly or send a message below.">
-  <link rel="canonical" href="https://ritwiksachdeva.in/contact">
+  <link rel="canonical" href="https://ritwiksachdeva.in/contact-us/">
+  <meta property="og:url" content="https://ritwiksachdeva.in/contact-us/">
   <meta property="og:title" content="Contact Ritwik Sachdeva | Marketing Consultant">
   <meta property="og:description"
     content="Get in touch with Ritwik Sachdeva to discuss brand strategy, digital marketing, or upcoming campaign goals.">
@@ -20,6 +23,7 @@
     href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,600;1,9..40,400&family=Plus+Jakarta+Sans:wght@500;600;700&display=swap"
     rel="stylesheet">
   <link rel="stylesheet" href="css/style.css?v=20261228">
+  <?php require_once __DIR__ . '/includes/service_urls.php'; renderSiteSchemaMarkup(basename(__FILE__)); ?>
 </head>
 
 <body>
@@ -54,7 +58,7 @@
     <section class="section-pad">
       <div class="container">
         <div class="contact-cards-grid">
-          <a href="tel:8178501096" class="contact-info-card contact-card-link reveal">
+          <a href="tel:+918178501096" class="contact-info-card contact-card-link reveal">
             <div class="contact-icon-wrap" aria-hidden="true">
               <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
                 stroke-linecap="round" stroke-linejoin="round">
@@ -64,7 +68,7 @@
             </div>
             <div class="contact-card-body">
               <h2 class="contact-card-title">Call</h2>
-              <p class="contact-card-value">8178501096</p>
+              <p class="contact-card-value">+91 8178501096</p>
             </div>
           </a>
 
@@ -167,8 +171,11 @@
       <div class="container">
         <div class="cta-banner reveal">
           <div class="cta-banner-content">
-            <p>Book a Call with Ritwik Sachdeva | <a href="https://wa.me/918178501096" target="_blank" rel="noopener noreferrer">WhatsApp</a> | <a href="tel:8178501096">Call</a></p>
-            <p>Book a Call with Ritwik Sachdeva | <a href="https://wa.me/918178501096" target="_blank" rel="noopener noreferrer">💬 WhatsApp</a> | <a href="tel:8178501096">📞 Call</a></p>
+            <p>Book a Call with Ritwik Sachdeva | <a href="https://wa.me/918178501096" target="_blank" rel="noopener noreferrer">WhatsApp</a> | <a href="tel:+918178501096">Call</a></p>
+            <p>Book a Call with Ritwik Sachdeva | <a href="https://wa.me/918178501096" target="_blank" rel="noopener noreferrer">💬 WhatsApp</a> | <a href="tel:+918178501096">📞 Call</a></p>
+          </div>
+          <div class="cta-banner-actions">
+            <a href="https://ritwiksachdeva.in/contact-us/" class="btn btn-primary">Book a Call</a>
           </div>
         </div>
       </div>
@@ -179,7 +186,7 @@
   <?php include __DIR__ . '/includes/footer.php'; ?>
 
   <aside class="floating-dock" aria-label="Quick Contact and Scroll Actions">
-    <a href="tel:8178501096" class="dock-btn dock-call" data-tooltip="Call" aria-label="Call Ritwik Sachdeva">
+    <a href="tel:+918178501096" class="dock-btn dock-call" data-tooltip="Call" aria-label="Call Ritwik Sachdeva">
       <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
         <path
           d="M6.62 10.79a15.05 15.05 0 0 0 6.59 6.59l2.2-2.2a1 1 0 0 1 1.01-.24c1.12.37 2.33.57 3.58.57a1 1 0 0 1 1 1V20a1 1 0 0 1-1 1C10.61 21 3 13.39 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.46.57 3.58a1 1 0 0 1-.25 1.01l-2.2 2.2z" />

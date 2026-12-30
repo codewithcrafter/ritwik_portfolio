@@ -315,7 +315,7 @@ function ensureInitialCmsData(PDO $pdo): void
             $ctaHeading = preg_match('/<h2>(.*?)<\/h2>/s', $tail, $m) ? html_entity_decode(trim($m[1]), ENT_QUOTES, 'UTF-8') : '';
             $ctaText = preg_match('/<p>(.*?)<\/p>/s', $tail, $m) ? html_entity_decode(trim($m[1]), ENT_QUOTES, 'UTF-8') : '';
             $ctaBtnText = 'Contact Us';
-            $ctaBtnUrl = 'https://ritwiksachdeva.in/contact';
+            $ctaBtnUrl = 'https://ritwiksachdeva.in/contact-us/';
             if (preg_match('/<a href="([^"]+)"[^>]*>(.*?)<\/a>/s', $tail, $m)) {
                 $ctaBtnUrl = trim($m[1]);
                 $ctaBtnText = html_entity_decode(trim($m[2]), ENT_QUOTES, 'UTF-8');
@@ -420,7 +420,7 @@ function ensureInitialCmsData(PDO $pdo): void
             'site_title'     => 'Ritwik Sachdeva',
             'tagline'        => 'Digital Marketing Consultant in Delhi',
             'contact_email'  => 'work@ritwiksachdeva.in',
-            'phone'          => '8178501096',
+            'phone'          => '+91 8178501096',
             'location'       => 'Delhi, India',
             'seo_separator'  => '|',
             'instagram_url'  => 'https://www.instagram.com/ritwik_sachdeva_official/',

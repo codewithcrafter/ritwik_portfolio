@@ -1,6 +1,6 @@
 # Freelance Graphic Designer in Delhi
 
-* Original page: https://ritwiksachdeva.in/service/freelance-graphic-designer-in-delhi
+* Original page: https://ritwiksachdeva.in/freelance-graphic-designer-in-delhi/
 * Page type: Service
 
 ## Summary
@@ -139,4 +139,4 @@ Design work uses Adobe Creative Cloud including Illustrator, Photoshop and InDes
 
 ## Canonical URL
 
-https://ritwiksachdeva.in/service/freelance-graphic-designer-in-delhi
+https://ritwiksachdeva.in/freelance-graphic-designer-in-delhi/

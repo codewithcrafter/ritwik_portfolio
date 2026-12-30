@@ -1,7 +1,7 @@
 # Social Media Marketing Consultant in Delhi
 
 * Original page: https://ritwiksachdeva.in/social-media-marketing-consultant-in-delhi/
-* Page type: Blog
+* Page type: Service
 
 ## Summary
 

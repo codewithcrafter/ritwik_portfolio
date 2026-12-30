@@ -1,7 +1,7 @@
 # SMO Services in Delhi
 
 * Original page: https://ritwiksachdeva.in/smo-services-in-delhi
-* Page type: Blog
+* Page type: Service
 
 ## Summary
 

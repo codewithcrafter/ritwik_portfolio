@@ -77,6 +77,7 @@ $metaDesc = ($firstBlog && trim((string) ($firstBlog['short_description'] ?? '')
       }
     }
   </style>
+  <?php require_once __DIR__ . '/includes/service_urls.php'; renderSiteSchemaMarkup(basename(__FILE__)); ?>
 </head>
 
 <body>
@@ -144,6 +145,27 @@ $metaDesc = ($firstBlog && trim((string) ($firstBlog['short_description'] ?? '')
 
 <?php endforeach; ?>
 <?php endif; ?>
+        </div>
+      </div>
+    </section>
+
+    <section class="section-pad">
+      <div class="container">
+        <div class="cta-banner reveal">
+          <div class="cta-banner-content">
+            <h2>Want to Talk About Your Marketing?</h2>
+            <p class="cta-banner-desc">Start with a short conversation about where things stand today.</p>
+          </div>
+          <div class="cta-banner-actions">
+            <a href="contact-us/" class="btn btn-primary">
+              Book a Call
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                stroke-linejoin="round" aria-hidden="true">
+                <path d="M5 12h14" />
+                <path d="m12 5 7 7-7 7" />
+              </svg>
+            </a>
+          </div>
         </div>
       </div>
     </section>

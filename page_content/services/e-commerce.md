@@ -1,7 +1,7 @@
 # E-Commerce Management Services in Delhi
 
 * Original page: https://ritwiksachdeva.in/e-commerce-management-services-in-delhi
-* Page type: Blog
+* Page type: Service
 
 ## Summary
 

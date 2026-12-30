@@ -1,16 +1,18 @@
+<?php require_once __DIR__ . '/includes/service_urls.php'; ?>
 <!DOCTYPE html>
 <html lang="en" data-theme="light">
 
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <?php $basePath = rtrim(str_replace(DIRECTORY_SEPARATOR, '/', dirname($_SERVER['SCRIPT_NAME'])), '/'); ?>
-  <base href="<?= htmlspecialchars(($basePath === '' ? '' : $basePath) . '/', ENT_QUOTES, 'UTF-8') ?>">
+  <?php $siteBase = htmlspecialchars(siteBasePath(), ENT_QUOTES, 'UTF-8'); ?>
+  <base href="<?= $siteBase ?>">
   <title>PPC Expert in Delhi</title>
   <meta name="description" content="Hire a PPC expert in Delhi for Google Ads &amp; Shopping campaigns focused on ROAS and scalable lead generation. Ritwik Sachdeva. Book a free consultation!">
-  <link rel="canonical" href="https://ritwiksachdeva.in/service/ppc-expert-in-delhi">
+  <link rel="canonical" href="<?= htmlspecialchars(serviceUrl('ppc-expert-in-delhi'), ENT_QUOTES, 'UTF-8') ?>">
   <meta property="og:title" content="PPC Expert in Delhi | Google Ads Consultant Delhi — Ritwik Sachdeva">
   <meta property="og:description" content="Ritwik Sachdeva works as a PPC expert and Google Ads consultant for businesses across Delhi that want paid search to be judged by cost per acquisition and revenue, not just clicks and impressions. This covers Google Search, Shopping, Display, and YouTube advertising, along with the account structure and tracking work that determines whether a campaign can actually be optimized in the first place.">
+  <meta property="og:url" content="<?= htmlspecialchars(serviceUrl('ppc-expert-in-delhi'), ENT_QUOTES, 'UTF-8') ?>">
   <meta property="og:type" content="website">
   <meta property="og:image" content="assets/images/about-developer.jpg">
   <link rel="icon" type="image/svg+xml" href="assets/icons/favicon.svg">
@@ -40,6 +42,7 @@
       }
     }
   </style>
+  <?php require_once __DIR__ . '/includes/service_urls.php'; renderSiteSchemaMarkup(basename(__FILE__)); ?>
 </head>
 
 <body class="service-detail-page">
@@ -66,11 +69,10 @@
             </div>
             <div class="cta-banner reveal">
               <p>Ritwik Sachdeva works as a PPC expert and Google Ads consultant for businesses across Delhi that want paid search to be judged by cost per acquisition and revenue, not just clicks and impressions. This covers Google Search, Shopping, Display, and YouTube advertising, along with the account structure and tracking work that determines whether a campaign can actually be optimized in the first place.</p>
-              <a href="contact" class="btn btn-primary">Book a Consultation</a>
+              <a href="contact-us/" class="btn btn-primary">Book a Consultation</a>
             </div>
     
             <div class="service-info reveal">
-              <h3>PPC Expert in Delhi | Google Ads Consultant Delhi</h3>
               <h3>What a PPC / Google Ads Consultant Actually Does</h3>
               <p>A lot of Google Ads accounts underperform not because the ads are bad, but because the account structure, tracking, or targeting is quietly wasting budget — broad match keywords eating spend on irrelevant searches, missing negative keyword lists, or conversion tracking that isn’t set up correctly in the first place. A PPC consultant’s job starts with a comprehensive PPC account audit and performance restructuring before touching bids or budgets, since optimizing a campaign built on bad tracking data just optimizes toward the wrong signal.</p>
     
@@ -241,7 +243,7 @@
                 <p>If your campaigns are generating clicks but not qualified leads, or your cost per acquisition keeps creeping up without a clear reason, that's usually the right starting point for a conversation. Get in touch with Ritwik Sachdeva to talk through your PPC and Google Ads strategy.</p>
               </div>
               <div class="cta-banner-actions">
-                <a href="contact" class="btn btn-primary">Book a Consultation</a>
+                <a href="contact-us/" class="btn btn-primary">Book a Consultation</a>
               </div>
             </div>
           </div>
@@ -252,7 +254,7 @@
   <?php include __DIR__ . '/includes/footer.php'; ?>
 
   <aside class="floating-dock" aria-label="Quick Contact and Scroll Actions">
-    <a href="tel:8178501096" class="dock-btn dock-call" data-tooltip="Call" aria-label="Call Ritwik Sachdeva">
+    <a href="tel:+918178501096" class="dock-btn dock-call" data-tooltip="Call" aria-label="Call Ritwik Sachdeva">
       <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
         <path
           d="M6.62 10.79a15.05 15.05 0 0 0 6.59 6.59l2.2-2.2a1 1 0 0 1 1.01-.24c1.12.37 2.33.57 3.58.57a1 1 0 0 1 1 1V20a1 1 0 0 1-1 1C10.61 21 3 13.39 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.46.57 3.58a1 1 0 0 1-.25 1.01l-2.2 2.2z" />

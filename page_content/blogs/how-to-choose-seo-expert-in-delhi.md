@@ -11,7 +11,7 @@ Learn how to choose the right SEO expert in Delhi. Check case studies, white-hat
 
 # How to Choose the Right SEO Expert in Delhi
 
-If you’re evaluating an [SEO expert in Delhi](https://ritwiksachdeva.in/service/seo-expert-in-delhi), the short answer is this: don’t hire on promises, hire on proof. Ask for real case studies with before-and-after numbers, insist on a transparent breakdown of what work is actually being done each month, confirm the strategy is entirely white hat, and lock in a reporting cadence before you sign anything. Everything else — pricing, personality, pitch decks — is secondary to those four checks.
+If you’re evaluating an [SEO expert in Delhi](https://ritwiksachdeva.in/seo-expert-in-delhi/), the short answer is this: don’t hire on promises, hire on proof. Ask for real case studies with before-and-after numbers, insist on a transparent breakdown of what work is actually being done each month, confirm the strategy is entirely white hat, and lock in a reporting cadence before you sign anything. Everything else — pricing, personality, pitch decks — is secondary to those four checks.
 
 Delhi has no shortage of people who’ll call themselves an SEO consultant. What it has far less of is people who can show you a ranking graph, explain why it moved, and tell you honestly what didn’t work. That gap is where most businesses lose months and budget.
 
@@ -78,9 +78,9 @@ If reporting is left vague — “we’ll update you as needed” — that’s t
 
 When evaluating an [SEO expert](https://ritwikksachdeva.wikikarts.com/article-new) or agency in Delhi, a genuinely useful first conversation should cover your current traffic and ranking baseline, a specific audit of what’s technically holding your site back, and a rough month-by-month plan — not a one-size-fits-all package pitch. That’s the standard this piece has been building toward, and it’s the standard worth holding any consultant to, including us.
 
-Ritwik Sachdeva works with Delhi-based and India-wide ecommerce and service businesses on exactly this kind of grounded, transparent SEO — reporting access from day one, a clear breakdown of monthly work, and a strict no-black-hat policy. If you want a second opinion on your current SEO setup or a straightforward audit before you commit to anyone, reach out at [ritwiksachdeva.in](https://ritwiksachdeva.in/service/seo-expert-in-delhi) or call 8178501096.
+Ritwik Sachdeva works with Delhi-based and India-wide ecommerce and service businesses on exactly this kind of grounded, transparent SEO — reporting access from day one, a clear breakdown of monthly work, and a strict no-black-hat policy. If you want a second opinion on your current SEO setup or a straightforward audit before you commit to anyone, reach out at [ritwiksachdeva.in](https://ritwiksachdeva.in/seo-expert-in-delhi/) or call 8178501096.
 
-For a broader look at what SEO expertise should cover end-to-end, see the [SEO Expert](https://ritwiksachdeva.in/service/seo-expert-in-delhi) pillar page.
+For a broader look at what SEO expertise should cover end-to-end, see the [SEO Expert](https://ritwiksachdeva.in/seo-expert-in-delhi/) pillar page.
 
 ###### FAQs
 

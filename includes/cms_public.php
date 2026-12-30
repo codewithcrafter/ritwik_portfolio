@@ -126,7 +126,7 @@ function cmsRenderFloatingDockAndScripts(): void
 {
     ?>
   <aside class="floating-dock" aria-label="Quick Contact and Scroll Actions">
-    <a href="tel:8178501096" class="dock-btn dock-call" data-tooltip="Call" aria-label="Call Ritwik Sachdeva">
+    <a href="tel:+918178501096" class="dock-btn dock-call" data-tooltip="Call" aria-label="Call Ritwik Sachdeva">
       <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
         <path
           d="M6.62 10.79a15.05 15.05 0 0 0 6.59 6.59l2.2-2.2a1 1 0 0 1 1.01-.24c1.12.37 2.33.57 3.58.57a1 1 0 0 1 1 1V20a1 1 0 0 1-1 1C10.61 21 3 13.39 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.46.57 3.58a1 1 0 0 1-.25 1.01l-2.2 2.2z" />
@@ -248,7 +248,12 @@ function cmsRenderBlogDetailPage(array $blog): void
         $canonicalUrl = 'https://ritwiksachdeva.in/' . ltrim(trim((string) $blog['slug']), '/');
     }
 
-    $contentHtml = (string) ($blog['content_html'] ?? '');
+    $normalizePhone = static function (string $html): string {
+        $html = str_replace('href="tel:8178501096"', 'href="tel:+918178501096"', $html);
+        return (string) preg_replace('/(?<!\+91\s)(?<!tel:\+91)(?<!wa\.me\/91)8178501096/', '+91 8178501096', $html);
+    };
+
+    $contentHtml = $normalizePhone((string) ($blog['content_html'] ?? ''));
     $faqHeading = trim((string) ($blog['faq_heading'] ?? ''));
     if ($faqHeading === '') {
         $faqHeading = 'FAQs';
@@ -257,7 +262,7 @@ function cmsRenderBlogDetailPage(array $blog): void
     if (!is_array($faqs)) {
         $faqs = [];
     }
-    $afterFaqHtml = trim((string) ($blog['after_faq_html'] ?? ''));
+    $afterFaqHtml = $normalizePhone(trim((string) ($blog['after_faq_html'] ?? '')));
     $hasEmbeddedImage = stripos($contentHtml, 'blog-featured-figure') !== false || stripos($contentHtml, '<img') !== false;
     ?>
 <!DOCTYPE html>
@@ -462,6 +467,7 @@ function cmsRenderBlogDetailPage(array $blog): void
       }
     }
   </style>
+<?php require_once __DIR__ . '/service_urls.php'; renderCmsSchemaMarkup('blog', $blog); ?>
 </head>
 
 <body>
@@ -511,6 +517,27 @@ function cmsRenderBlogDetailPage(array $blog): void
         </div>
       </div>
     </section>
+
+    <section class="section-pad">
+      <div class="container">
+        <div class="cta-banner reveal">
+          <div class="cta-banner-content">
+            <h2>Want to Talk About Your Marketing?</h2>
+            <p class="cta-banner-desc">Start with a short conversation about where things stand today.</p>
+          </div>
+          <div class="cta-banner-actions">
+            <a href="contact-us/" class="btn btn-primary">
+              Book a Call
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                stroke-linejoin="round" aria-hidden="true">
+                <path d="M5 12h14" />
+                <path d="m12 5 7 7-7 7" />
+              </svg>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
   </main>
 
   <!-- FOOTER -->
@@ -557,7 +584,10 @@ function cmsRenderCaseStudyDetailPage(array $cs): void
     $ctaHeading = trim((string) ($cs['cta_heading'] ?? ''));
     $ctaText = trim((string) ($cs['cta_text'] ?? ''));
     $ctaBtnText = trim((string) ($cs['cta_btn_text'] ?? 'Contact Us'));
-    $ctaBtnUrl = trim((string) ($cs['cta_btn_url'] ?? 'https://ritwiksachdeva.in/contact'));
+    $ctaBtnUrl = trim((string) ($cs['cta_btn_url'] ?? 'https://ritwiksachdeva.in/contact-us/'));
+    if ($ctaBtnUrl === 'https://ritwiksachdeva.in/contact' || $ctaBtnUrl === 'https://ritwiksachdeva.in/contact/') {
+        $ctaBtnUrl = 'https://ritwiksachdeva.in/contact-us/';
+    }
     $hasLeadImage = stripos($leadIntroHtml, '<img') !== false;
     ?>
 <!DOCTYPE html>
@@ -794,6 +824,7 @@ function cmsRenderCaseStudyDetailPage(array $cs): void
       }
     }
   </style>
+<?php require_once __DIR__ . '/service_urls.php'; renderCmsSchemaMarkup('case_study', $cs); ?>
 </head>
 
 <body>

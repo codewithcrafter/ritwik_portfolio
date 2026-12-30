@@ -415,12 +415,13 @@ code {
   top: 0;
   left: 0;
   right: 0;
-  z-index: 1000;
+  z-index: 1050;
   background-color: rgba(23, 33, 31, 0.92);
   backdrop-filter: blur(14px);
   -webkit-backdrop-filter: blur(14px);
   border-bottom: 1px solid var(--border-subtle);
   transition: box-shadow 0.3s ease, background-color 0.3s ease;
+  overflow: visible;
 }
 
 .site-header.is-scrolled {
@@ -491,6 +492,8 @@ code {
 }
 
 .header-main {
+  position: relative;
+  z-index: 2;
   max-width: var(--container-max);
   margin: 0 auto;
   padding: 12px 24px;
@@ -498,6 +501,7 @@ code {
   align-items: center;
   justify-content: space-between;
   gap: 24px;
+  overflow: visible;
 }
 
 /* Logo */
@@ -624,13 +628,18 @@ code {
   transform: rotate(180deg);
 }
 
+.nav-item.has-dropdown {
+  position: relative;
+  z-index: 1100;
+}
+
 .nav-item.has-dropdown::after {
   content: "";
   position: absolute;
-  left: 0;
-  right: 0;
+  left: -10px;
+  right: -10px;
   top: 100%;
-  height: 12px;
+  height: 14px;
   display: none;
 }
 
@@ -643,26 +652,29 @@ code {
 /* Dropdown Menu */
 .dropdown-menu {
   position: absolute;
-  top: calc(100% + 10px);
-  left: 0;
-  min-width: 255px;
+  top: calc(100% + 6px);
+  left: 50%;
+  min-width: 280px;
   background-color: var(--bg-secondary);
   border: 1px solid var(--border-strong);
   border-radius: var(--radius-md);
-  box-shadow: var(--shadow-medium);
+  box-shadow: 0 18px 40px -12px rgba(23, 33, 31, 0.24), 0 4px 12px -4px rgba(23, 33, 31, 0.1);
   padding: 10px;
   opacity: 0;
   visibility: hidden;
   pointer-events: none;
-  transform: translateY(10px);
-  transition: opacity 0.25s ease, transform 0.25s var(--transition-smooth), visibility 0.25s;
-  z-index: 1050;
+  transform: translate(-50%, 6px);
+  transition: opacity 0.2s ease, transform 0.22s var(--transition-smooth), visibility 0.2s;
+  z-index: 1200;
 }
 
 .dropdown-menu-wide {
-  min-width: 330px;
-  max-height: 75vh;
+  min-width: 320px;
+  width: max-content;
+  max-width: min(360px, calc(100vw - 32px));
+  max-height: min(72vh, 520px);
   overflow-y: auto;
+  overscroll-behavior: contain;
 }
 
 .nav-item.has-dropdown:hover .dropdown-menu,
@@ -671,25 +683,33 @@ code {
   opacity: 1;
   visibility: visible;
   pointer-events: auto;
-  transform: translateY(0);
+  transform: translate(-50%, 0);
 }
 
 .dropdown-link {
   display: flex;
   align-items: center;
   justify-content: space-between;
-  padding: 9px 13px;
+  padding: 10px 14px;
   border-radius: var(--radius-sm);
-  font-size: 0.89rem;
+  font-size: 0.9rem;
   font-weight: 500;
+  line-height: 1.38;
+  white-space: normal;
   color: var(--text-main);
-  transition: background-color 0.2s ease, color 0.2s ease, padding-left 0.2s ease;
+  transition: background-color 0.18s ease, color 0.18s ease, padding-left 0.18s ease;
 }
 
-.dropdown-link:hover {
+.dropdown-link + .dropdown-link {
+  margin-top: 2px;
+}
+
+.dropdown-link:hover,
+.dropdown-link:focus-visible {
   background-color: rgba(142, 173, 157, 0.2);
   color: var(--accent-secondary);
-  padding-left: 17px;
+  padding-left: 18px;
+  outline: none;
 }
 
 .dropdown-badge {
@@ -6050,6 +6070,109 @@ html[data-theme="light"] main .case-study-card ol {
 }
 
 /* ==========================================================================
+   SERVICE DETAIL PAGES — VERTICAL RHYTHM & CONTENT SPACING
+   ========================================================================== */
+html[data-theme="light"] .service-detail-page main > section > .container > p {
+  max-width: 78ch;
+  line-height: 1.8;
+  margin: 0 0 20px;
+  color: #3E4846;
+}
+
+html[data-theme="light"] .service-detail-page main > section > .container > p:last-child {
+  margin-bottom: 0;
+}
+
+html[data-theme="light"] .service-detail-page main > section > .container > p + .section-heading,
+html[data-theme="light"] .service-detail-page main > section > .container > ul + .section-heading,
+html[data-theme="light"] .service-detail-page main > section > .container > ol + .section-heading,
+html[data-theme="light"] .service-detail-page main > section > .container > .service-grid + .section-heading,
+html[data-theme="light"] .service-detail-page main > section > .container > .service-info + .section-heading,
+html[data-theme="light"] .service-detail-page main > section > .container > .cta-banner + .section-heading {
+  margin-top: 40px;
+}
+
+html[data-theme="light"] .service-detail-page main .service-info:first-child,
+html[data-theme="light"] .service-detail-page main .service-row:first-child > .service-info {
+  margin-top: 0;
+}
+
+html[data-theme="light"] .service-detail-page main .service-info > h4 {
+  margin: 22px 0 8px;
+  line-height: 1.38;
+  color: #2B4944;
+}
+
+html[data-theme="light"] .service-detail-page main .service-info > h4:first-child {
+  margin-top: 0;
+}
+
+html[data-theme="light"] .service-detail-page main .service-info > p:last-child {
+  margin-bottom: 0;
+}
+
+html[data-theme="light"] .service-detail-page main .service-features,
+html[data-theme="light"] .service-detail-page main > section > .container > ul,
+html[data-theme="light"] .service-detail-page main > section > .container > ol {
+  display: grid;
+  gap: 12px;
+  margin: 14px 0 26px;
+  padding-left: 24px;
+  line-height: 1.7;
+  color: #3E4846;
+}
+
+html[data-theme="light"] .service-detail-page main .service-features:last-child,
+html[data-theme="light"] .service-detail-page main > section > .container > ul:last-child,
+html[data-theme="light"] .service-detail-page main > section > .container > ol:last-child {
+  margin-bottom: 0;
+}
+
+html[data-theme="light"] .service-detail-page main .home-service-card p {
+  margin-top: 8px;
+  line-height: 1.68;
+}
+
+html[data-theme="light"] .service-detail-page main .cta-banner {
+  gap: 24px;
+}
+
+html[data-theme="light"] .service-detail-page main .cta-banner p + p {
+  margin-top: 12px;
+}
+
+html[data-theme="light"] .service-detail-page main .section-heading:last-child {
+  margin-bottom: 0;
+}
+
+@media (max-width: 680px) {
+  html[data-theme="light"] .service-detail-page main > section > .container > p + .section-heading,
+  html[data-theme="light"] .service-detail-page main > section > .container > ul + .section-heading,
+  html[data-theme="light"] .service-detail-page main > section > .container > ol + .section-heading,
+  html[data-theme="light"] .service-detail-page main > section > .container > .service-grid + .section-heading,
+  html[data-theme="light"] .service-detail-page main > section > .container > .service-info + .section-heading,
+  html[data-theme="light"] .service-detail-page main > section > .container > .cta-banner + .section-heading {
+    margin-top: 30px;
+  }
+
+  html[data-theme="light"] .service-detail-page main .service-info > h2 {
+    margin: 28px 0 12px;
+  }
+
+  html[data-theme="light"] .service-detail-page main .service-info > h3 {
+    margin: 24px 0 10px;
+  }
+
+  html[data-theme="light"] .service-detail-page main .service-info > h4 {
+    margin: 18px 0 6px;
+  }
+
+  html[data-theme="light"] .service-detail-page main .cta-banner {
+    gap: 18px;
+  }
+}
+
+/* ==========================================================================
    FAQ CENTER ALIGNMENT (ALL PAGES) & FIXED BOTTOM HORIZONTAL ACTION BAR
    ========================================================================== */
 html main .section-header:has(+ .faq-list),
@@ -6282,5 +6405,145 @@ html[data-theme="light"] .dock-btn:hover {
   .dock-btn svg {
     width: 17px;
     height: 17px;
+  }
+}
+
+/* ==========================================================================
+   ABOUT PAGE — BRANDS HE WORKED WITH LOGOS
+   ========================================================================== */
+.about-brands-grid {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: stretch;
+  gap: 20px;
+  margin-top: 28px;
+}
+
+.about-brand-item {
+  flex: 1 1 190px;
+  max-width: 240px;
+  min-height: 124px;
+  padding: 18px 20px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-color: #FFFFFF;
+  border: 1px solid rgba(49, 91, 85, 0.16);
+  border-radius: var(--radius-md);
+  box-shadow: var(--shadow-soft);
+}
+
+.about-brand-item img {
+  max-width: 100%;
+  max-height: 88px;
+  width: auto;
+  height: auto;
+  object-fit: contain;
+  display: block;
+}
+
+@media (max-width: 680px) {
+  .about-brands-grid {
+    gap: 14px;
+    margin-top: 20px;
+  }
+
+  .about-brand-item {
+    flex: 1 1 calc(50% - 7px);
+    max-width: calc(50% - 7px);
+    min-height: 104px;
+    padding: 14px 12px;
+  }
+
+  .about-brand-item img {
+    max-height: 74px;
+  }
+}
+
+/* ==========================================================================
+   GRAPHIC DESIGNER VS. BRANDING DESIGN CONSULTANT — FULL-WIDTH COMPARISON
+   ========================================================================== */
+.gd-comparison-section {
+  width: 100%;
+}
+
+html[data-theme="light"] main .gd-comparison-heading {
+  max-width: none;
+  width: 100%;
+  margin: 0 0 24px;
+}
+
+.gd-comparison-heading h3 {
+  margin: 0;
+  font-size: clamp(1.35rem, 2.3vw, 1.85rem);
+  line-height: 1.28;
+  color: #1F3632;
+}
+
+.gd-comparison-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 24px;
+  align-items: stretch;
+  width: 100%;
+}
+
+.gd-comparison-card {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  padding: clamp(22px, 2.8vw, 30px);
+}
+
+.gd-comparison-card h4 {
+  margin: 0 0 10px;
+  font-size: clamp(1.12rem, 1.6vw, 1.3rem);
+  line-height: 1.32;
+  color: #1F3632;
+}
+
+.gd-comparison-card p {
+  margin: 0;
+  line-height: 1.75;
+  color: #3E4846;
+}
+
+.gd-comparison-note {
+  width: 100%;
+  max-width: none;
+  margin: 24px 0 0;
+  padding: 18px 22px;
+  background-color: rgba(255, 255, 255, 0.78);
+  border: 1px solid rgba(49, 91, 85, 0.18);
+  border-left: 4px solid #B28B62;
+  border-radius: var(--radius-md);
+  line-height: 1.78;
+  color: #3E4846;
+}
+
+@media (max-width: 960px) {
+  .gd-comparison-grid {
+    gap: 18px;
+  }
+}
+
+@media (max-width: 680px) {
+  html[data-theme="light"] main .gd-comparison-heading {
+    margin-bottom: 18px;
+  }
+
+  .gd-comparison-grid {
+    grid-template-columns: 1fr;
+    gap: 14px;
+  }
+
+  .gd-comparison-card {
+    padding: 18px 16px;
+  }
+
+  .gd-comparison-note {
+    margin-top: 16px;
+    padding: 15px 16px;
   }
 }

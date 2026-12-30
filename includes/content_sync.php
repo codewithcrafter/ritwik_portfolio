@@ -609,9 +609,9 @@ function cmsSyncUpsertSitemapXml(string $section, string $url, string $lastmod, 
         . "    <priority>0.7</priority>{$nl}"
         . "  </url>{$nl}";
 
-    // Place blogs before /case-studies; case studies before /contact; fallback before </urlset>
+    // Place blogs before /case-studies; case studies before /contact-us/; fallback before </urlset>
     $anchorLoc = $section === 'case_studies'
-        ? CMS_SYNC_SITE_ORIGIN . '/contact'
+        ? CMS_SYNC_SITE_ORIGIN . '/contact-us/'
         : CMS_SYNC_SITE_ORIGIN . '/case-studies';
     $anchorRx = '#([ \t]*<url>\s*<loc>' . preg_quote($anchorLoc, '#') . '</loc>)#';
     if (preg_match($anchorRx, $raw)) {

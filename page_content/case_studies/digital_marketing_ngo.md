@@ -1,7 +1,7 @@
 # NGO Meta Ads Case Study
 
 * Original page: https://ritwiksachdeva.in/case-studies/ngo-meta-ads-case-study/
-* Page type: Blog
+* Page type: Case study
 
 ## Summary
 
@@ -51,7 +51,7 @@ The execution stayed practical - no elaborate creative rollout, no bloated ad se
 
 Real Meta Ads Manager performance proof showing 88,520 total reach for just ₹171.58 ad spend.
 
-[Get Social Media Marketing Consultation](https://ritwiksachdeva.in/service/social-media-marketing-consultant-in-delhi)
+[Get Social Media Marketing Consultation](https://ritwiksachdeva.in/social-media-marketing-consultant-in-delhi/)
 
 88,520
 

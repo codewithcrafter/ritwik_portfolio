@@ -4,6 +4,10 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <?php require_once __DIR__ . '/includes/service_urls.php'; $siteBase = htmlspecialchars(siteBasePath(), ENT_QUOTES, 'UTF-8'); ?>
+  <base href="<?= $siteBase ?>">
+  <link rel="canonical" href="<?= serviceSiteOrigin() ?>/services/">
+  <meta property="og:url" content="<?= serviceSiteOrigin() ?>/services/">
   <title>Services | Ritwik Sachdeva &mdash; Marketing Consulting Services</title>
   <meta name="description" content="Explore 11 dedicated marketing consulting service pages by Ritwik Sachdeva.">
   <meta property="og:title" content="Services | Ritwik Sachdeva &mdash; Marketing Consultant">
@@ -18,6 +22,7 @@
     href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,600;1,9..40,400&family=Plus+Jakarta+Sans:wght@500;600;700&display=swap"
     rel="stylesheet">
   <link rel="stylesheet" href="css/style.css?v=20261228">
+  <?php require_once __DIR__ . '/includes/service_urls.php'; renderSiteSchemaMarkup(basename(__FILE__)); ?>
 </head>
 
 <body>
@@ -56,37 +61,37 @@
     <section class="section-pad service-showcase-band">
       <div class="container">
         <div class="home-services-grid">
-          <a class="home-service-card reveal" href="service/best-digital-marketing-consultant">
+          <a class="home-service-card reveal" href="<?= $siteBase ?>best-digital-marketing-consultant/">
             <h3>Best Marketing Consultant in Delhi | Ritwik Sachdeva</h3>
           </a>
-          <a class="home-service-card reveal" href="service/performance-marketing-consultant-in-delhi">
+          <a class="home-service-card reveal" href="<?= $siteBase ?>performance-marketing-consultant-in-delhi/">
             <h3>Performance Marketing Consultant &amp; Agency in Delhi — Ritwik Sachdeva</h3>
           </a>
-          <a class="home-service-card reveal" href="service/ppc-expert-in-delhi">
+          <a class="home-service-card reveal" href="<?= $siteBase ?>ppc-expert-in-delhi/">
             <h3>PPC Expert in Delhi | Google Ads Consultant Delhi — Ritwik Sachdeva</h3>
           </a>
-          <a class="home-service-card reveal" href="service/social-media-marketing-consultant-in-delhi">
+          <a class="home-service-card reveal" href="<?= $siteBase ?>social-media-marketing-consultant-in-delhi/">
             <h3>Social Media Marketing (SMM) Consultant in Delhi — Ritwik Sachdeva</h3>
           </a>
-          <a class="home-service-card reveal" href="service/e-commerce-management-services-in-delhi">
+          <a class="home-service-card reveal" href="<?= $siteBase ?>e-commerce-management-services-in-delhi/">
             <h3>E-Commerce Management Services in Delhi — Amazon, Flipkart &amp; Shopify | Ritwik Sachdeva</h3>
           </a>
-          <a class="home-service-card reveal" href="service/freelance-graphic-designer-in-delhi">
+          <a class="home-service-card reveal" href="<?= $siteBase ?>freelance-graphic-designer-in-delhi/">
             <h3>Freelance Graphic Designer &amp; Branding Design Consultant in Delhi — Ritwik Sachdeva</h3>
           </a>
-          <a class="home-service-card reveal" href="service/product-shoot-services-in-delhi">
+          <a class="home-service-card reveal" href="<?= $siteBase ?>product-shoot-services-in-delhi/">
             <h3>Product Photography &amp; Product Shoot Services in Delhi — Ritwik Sachdeva</h3>
           </a>
-          <a class="home-service-card reveal" href="service/seo-expert-in-delhi">
+          <a class="home-service-card reveal" href="<?= $siteBase ?>seo-expert-in-delhi/">
             <h3>SEO Expert in Delhi — Ritwik Sachdeva</h3>
           </a>
-          <a class="home-service-card reveal" href="service/smo-services-in-delhi">
+          <a class="home-service-card reveal" href="<?= $siteBase ?>smo-services-in-delhi/">
             <h3>SMO Services in Delhi — Social Media Optimization Consultant | Ritwik Sachdeva</h3>
           </a>
-          <a class="home-service-card reveal" href="service/video-editing-services-in-delhi">
+          <a class="home-service-card reveal" href="<?= $siteBase ?>video-editing-services-in-delhi/">
             <h3>Video Editing Services in Delhi | Freelance Video Editor &amp; Reels Editor — Ritwik Sachdeva</h3>
           </a>
-          <a class="home-service-card reveal" href="service/website-designer-in-delhi">
+          <a class="home-service-card reveal" href="<?= $siteBase ?>website-designer-in-delhi/">
             <h3>Website Designer in Delhi | Web Development Services — Ritwik Sachdeva</h3>
           </a>
         </div>
@@ -103,7 +108,7 @@
             <p style="margin-top:12px;">Describe your brand goals in plain words and I&rsquo;ll help you select the
               right consulting scope and timeline.</p>
             <div style="margin-top:22px;display:grid;gap:8px;font-size:0.94rem;color:var(--color-chocolate);">
-              <span><strong>Phone:</strong> <a href="tel:8178501096">8178501096</a></span>
+              <span><strong>Phone:</strong> <a href="tel:+918178501096">+91 8178501096</a></span>
               <span><strong>Email:</strong> <a
                   href="mailto:work@ritwiksachdeva.in">work@ritwiksachdeva.in</a></span>
               <span><strong>Instagram:</strong> <a href="https://www.instagram.com/ritwik_sachdeva_official/" target="_blank"
@@ -167,7 +172,7 @@
   <?php include __DIR__ . '/includes/footer.php'; ?>
 
   <aside class="floating-dock" aria-label="Quick Contact and Scroll Actions">
-    <a href="tel:8178501096" class="dock-btn dock-call" data-tooltip="Call" aria-label="Call Ritwik Sachdeva">
+    <a href="tel:+918178501096" class="dock-btn dock-call" data-tooltip="Call" aria-label="Call Ritwik Sachdeva">
       <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
         <path
           d="M6.62 10.79a15.05 15.05 0 0 0 6.59 6.59l2.2-2.2a1 1 0 0 1 1.01-.24c1.12.37 2.33.57 3.58.57a1 1 0 0 1 1 1V20a1 1 0 0 1-1 1C10.61 21 3 13.39 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.46.57 3.58a1 1 0 0 1-.25 1.01l-2.2 2.2z" />

@@ -11,7 +11,7 @@ Discover what to expect from professional product Shoot in Delhi, from product p
 
 # What to Expect From a Professional Product Shoot in Delhi
 
-If you’ve never booked a [professional product shoot](https://ritwiksachdeva.in/service/product-shoot-services-in-delhi) before, the biggest surprise is usually how much happens before the camera even comes out. A proper [product photography Delhi](https://ritwiksachdeva.in/service/product-shoot-services-in-delhi) session isn’t someone snapping a few shots against a white sheet — it’s a structured process covering lighting, styling, angles, and post-production, built specifically for how your product will be used: Amazon listing, Shopify store, Instagram feed, or a print catalog. Knowing what that process actually looks like helps you prep faster, avoid reshoots, and get usable files on the first try.
+If you’ve never booked a [professional product shoot](https://ritwiksachdeva.in/product-shoot-services-in-delhi/) before, the biggest surprise is usually how much happens before the camera even comes out. A proper [product photography Delhi](https://ritwiksachdeva.in/product-shoot-services-in-delhi/) session isn’t someone snapping a few shots against a white sheet — it’s a structured process covering lighting, styling, angles, and post-production, built specifically for how your product will be used: Amazon listing, Shopify store, Instagram feed, or a print catalog. Knowing what that process actually looks like helps you prep faster, avoid reshoots, and get usable files on the first try.
 
 ## Why the Process Matters More Than the Camera
 
@@ -121,7 +121,7 @@ For consistency, shooting related SKUs (same category, same lighting needs) in o
 
 ###### Thinking About a Product Shoot for Your Catalog?
 
-If you’re planning to list on Amazon, Flipkart, or your own website and want images that are shot and edited specifically for how those platforms actually display and rank products, it helps to work with someone who handles the full process end to end — not just the shoot day. You can see how this fits into a complete [Product Shoot Services](https://ritwiksachdeva.in/service/product-shoot-services-in-delhi) setup, or reach out directly to talk through your catalog size and timeline.
+If you’re planning to list on Amazon, Flipkart, or your own website and want images that are shot and edited specifically for how those platforms actually display and rank products, it helps to work with someone who handles the full process end to end — not just the shoot day. You can see how this fits into a complete [Product Shoot Services](https://ritwiksachdeva.in/product-shoot-services-in-delhi/) setup, or reach out directly to talk through your catalog size and timeline.
 
 **Ritwik Sachdeva** |[ritwiksachdeva.in](https://ritwiksachdeva.in/) | 8178501096
 

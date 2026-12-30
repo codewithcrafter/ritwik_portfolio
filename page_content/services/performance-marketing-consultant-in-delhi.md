@@ -1,7 +1,7 @@
 # Performance Marketing Consultant in Delhi
 
 * Original page: https://ritwiksachdeva.in/performance-marketing-consultant-in-delhi/
-* Page type: Blog
+* Page type: Service
 
 ## Summary
 

@@ -65,7 +65,7 @@ A realistic split for most growing brands looks less like “reels vs long-form�
 
 **Ignoring platform-specific algorithm behavior.** Instagram, YouTube, and TikTok don’t distribute content the same way — what works as a growth lever on one can underperform on another. Treating “post everywhere identically” as a strategy usually means none of the content is actually optimized for the platform it’s on.
 
-Getting the editing and pacing right for each format is where a lot of this either works or falls flat — a reel cut like a mini-documentary underperforms, just like a long-form video edited with jump-cuts every two seconds loses the depth that makes it worth watching. This is exactly the kind of platform-specific editing our [Video Editing Services](https://ritwiksachdeva.in/service/social-media-marketing-consultant-in-delhi) are built around — shaping the same raw footage differently depending on whether it’s headed for a 15-second reel or a 10-minute upload.
+Getting the editing and pacing right for each format is where a lot of this either works or falls flat — a reel cut like a mini-documentary underperforms, just like a long-form video edited with jump-cuts every two seconds loses the depth that makes it worth watching. This is exactly the kind of platform-specific editing our [Video Editing Services](https://ritwiksachdeva.in/social-media-marketing-consultant-in-delhi/) are built around — shaping the same raw footage differently depending on whether it’s headed for a 15-second reel or a 10-minute upload.
 
 ##### FAQs
 
@@ -113,7 +113,7 @@ This usually points to a retention problem rather than a reach problem — peopl
 
 Reels and long-form video aren’t competitors — they’re stages of the same funnel. Reels get attention; long-form earns trust. Brands that grow consistently usually aren’t the ones that picked a side, they’re the ones that built a repeatable system connecting the two.
 
-If you’re trying to figure out how this split should look for your specific brand — how much to invest in each format, and how to keep both consistent without burning out your team — that’s exactly the kind of planning our [Social Media Marketing Agency](https://ritwiksachdeva.in/service/social-media-marketing-consultant-in-delhi) work covers, alongside the editing itself. You can reach out directly at **8178501096** or through [ritwiksachdeva.in](https://ritwiksachdeva.in/) to talk through what your current content mix looks like and where the gaps are.
+If you’re trying to figure out how this split should look for your specific brand — how much to invest in each format, and how to keep both consistent without burning out your team — that’s exactly the kind of planning our [Social Media Marketing Agency](https://ritwiksachdeva.in/social-media-marketing-consultant-in-delhi/) work covers, alongside the editing itself. You can reach out directly at **8178501096** or through [ritwiksachdeva.in](https://ritwiksachdeva.in/) to talk through what your current content mix looks like and where the gaps are.
 
 ### [Common Video Editing Mistakes That Reduce Engagement](https://ritwiksachdeva.in/common-video-editing-mistakes-that-reduce-engagement)
 

@@ -1,7 +1,7 @@
 # PPC Expert in Delhi
 
 * Original page: https://ritwiksachdeva.in/ppc-expert-in-delhi
-* Page type: Blog
+* Page type: Service
 
 ## Summary
 

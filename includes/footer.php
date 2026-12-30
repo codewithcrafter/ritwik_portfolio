@@ -1,4 +1,6 @@
 <?php
+require_once __DIR__ . '/service_urls.php';
+$siteBase = htmlspecialchars(siteBasePath(), ENT_QUOTES, 'UTF-8');
 $currentPage = isset($_SERVER['SCRIPT_NAME']) ? basename($_SERVER['SCRIPT_NAME']) : '';
 ?>
 <?php if (in_array($currentPage, ['404.php'], true)) { ?>
@@ -24,23 +26,23 @@ $currentPage = isset($_SERVER['SCRIPT_NAME']) ? basename($_SERVER['SCRIPT_NAME']
           <h3 class="footer-heading">Quick Links</h3>
           <ul class="footer-links">
             <li><a href="https://ritwiksachdeva.in/">Home</a></li>
-            <li><a href="https://ritwiksachdeva.in/about">About Us</a></li>
+            <li><a href="https://ritwiksachdeva.in/about-us/">About Us</a></li>
             <li><a href="https://ritwiksachdeva.in/blogs">Blogs</a></li>
-            <li><a href="https://ritwiksachdeva.in/contact">Contact Us</a></li>
+            <li><a href="https://ritwiksachdeva.in/contact-us/">Contact Us</a></li>
           </ul>
         </div>
         <div>
           <h3 class="footer-heading">Services</h3>
           <ul class="footer-links">
-            <li><a href="service/best-digital-marketing-consultant">Marketing Consultant</a></li>
-            <li><a href="service/e-commerce-management-services-in-delhi">E-Commerce</a></li>
-            <li><a href="service/freelance-graphic-designer-in-delhi">Graphic Designer</a></li>
-            <li><a href="service/performance-marketing-consultant-in-delhi">Performance Marketing</a></li>
-            <li><a href="service/ppc-expert-in-delhi">PPC</a></li>
-            <li><a href="service/product-shoot-services-in-delhi">Product Shoot</a></li>
+            <li><a href="<?= $siteBase ?>best-digital-marketing-consultant/">Marketing Consultant</a></li>
+            <li><a href="<?= $siteBase ?>e-commerce-management-services-in-delhi/">E-Commerce</a></li>
+            <li><a href="<?= $siteBase ?>freelance-graphic-designer-in-delhi/">Graphic Designer</a></li>
+            <li><a href="<?= $siteBase ?>performance-marketing-consultant-in-delhi/">Performance Marketing</a></li>
+            <li><a href="<?= $siteBase ?>ppc-expert-in-delhi/">PPC</a></li>
+            <li><a href="<?= $siteBase ?>product-shoot-services-in-delhi/">Product Shoot</a></li>
             <li><a>SEO</a></li>
             <li><a>SMO</a></li>
-            <li><a href="service/social-media-marketing-consultant-in-delhi">Social Media Marketing</a></li>
+            <li><a href="<?= $siteBase ?>social-media-marketing-consultant-in-delhi/">Social Media Marketing</a></li>
             <li><a>Video Editor</a></li>
             <li><a>Website Designer</a></li>
           </ul>
@@ -49,7 +51,7 @@ $currentPage = isset($_SERVER['SCRIPT_NAME']) ? basename($_SERVER['SCRIPT_NAME']
           <h3 class="footer-heading">Let's Connect</h3>
           <ul class="footer-links">
             <li><a href="mailto:work@ritwiksachdeva.in">work@ritwiksachdeva.in</a></li>
-            <li><a href="tel:8178501096">8178501096</a></li>
+            <li><a href="tel:+918178501096">+91 8178501096</a></li>
             <li><span class="footer-connect-text">Delhi, India</span></li>
           </ul>
         </div>
@@ -104,24 +106,24 @@ $currentPage = isset($_SERVER['SCRIPT_NAME']) ? basename($_SERVER['SCRIPT_NAME']
           <h3 class="footer-heading">Quick Links</h3>
           <ul class="footer-links">
             <li><a href="https://ritwiksachdeva.in/">Home</a></li>
-            <li><a href="https://ritwiksachdeva.in/about">About Us</a></li>
+            <li><a href="https://ritwiksachdeva.in/about-us/">About Us</a></li>
             <li><a href="https://ritwiksachdeva.in/blogs">Blogs</a></li>
-            <li><a href="https://ritwiksachdeva.in/contact">Contact Us</a></li>
+            <li><a href="https://ritwiksachdeva.in/contact-us/">Contact Us</a></li>
           </ul>
         </div>
         <div>
           <h3 class="footer-heading">Services</h3>
           <ul class="footer-links">
-            <li><a href="service/best-digital-marketing-consultant">Marketing Consultant</a></li>
-            <li><a href="service/e-commerce-management-services-in-delhi">E-Commerce</a></li>
-            <li><a href="service/freelance-graphic-designer-in-delhi">Graphic Designer</a></li>
-            <li><a href="service/performance-marketing-consultant-in-delhi">Performance Marketing</a>
+            <li><a href="<?= $siteBase ?>best-digital-marketing-consultant/">Marketing Consultant</a></li>
+            <li><a href="<?= $siteBase ?>e-commerce-management-services-in-delhi/">E-Commerce</a></li>
+            <li><a href="<?= $siteBase ?>freelance-graphic-designer-in-delhi/">Graphic Designer</a></li>
+            <li><a href="<?= $siteBase ?>performance-marketing-consultant-in-delhi/">Performance Marketing</a>
             </li>
-            <li><a href="service/ppc-expert-in-delhi">PPC</a></li>
-            <li><a href="service/product-shoot-services-in-delhi">Product Shoot</a></li>
+            <li><a href="<?= $siteBase ?>ppc-expert-in-delhi/">PPC</a></li>
+            <li><a href="<?= $siteBase ?>product-shoot-services-in-delhi/">Product Shoot</a></li>
             <li><a>SEO</a></li>
             <li><a>SMO</a></li>
-            <li><a href="service/social-media-marketing-consultant-in-delhi">Social Media
+            <li><a href="<?= $siteBase ?>social-media-marketing-consultant-in-delhi/">Social Media
                 Marketing</a></li>
             <li><a>Video Editor</a></li>
             <li><a>Website Designer</a></li>
@@ -131,7 +133,7 @@ $currentPage = isset($_SERVER['SCRIPT_NAME']) ? basename($_SERVER['SCRIPT_NAME']
           <h3 class="footer-heading">Let's Connect</h3>
           <ul class="footer-links">
             <li><a href="mailto:work@ritwiksachdeva.in">work@ritwiksachdeva.in</a></li>
-            <li><a href="tel:8178501096">8178501096</a></li>
+            <li><a href="tel:+918178501096">+91 8178501096</a></li>
             <li><span class="footer-connect-text">Delhi, India</span></li>
           </ul>
         </div>
@@ -186,32 +188,32 @@ $currentPage = isset($_SERVER['SCRIPT_NAME']) ? basename($_SERVER['SCRIPT_NAME']
           <h3 class="footer-heading">Quick Links</h3>
           <ul class="footer-links">
             <li><a href="./">Home</a></li>
-            <li><a href="about">About Us</a></li>
+            <li><a href="<?= $siteBase ?>about-us/">About Us</a></li>
             <li><a href="blogs">Blogs</a></li>
-            <li><a href="contact">Contact Us</a></li>
+            <li><a href="<?= $siteBase ?>contact-us/">Contact Us</a></li>
           </ul>
         </div>
         <div>
           <h3 class="footer-heading">Services</h3>
           <ul class="footer-links">
-            <li><a href="service/best-digital-marketing-consultant">Marketing Consultant</a></li>
-            <li><a href="service/e-commerce-management-services-in-delhi">E-Commerce</a></li>
-            <li><a href="service/freelance-graphic-designer-in-delhi">Graphic Designer</a></li>
-            <li><a href="service/performance-marketing-consultant-in-delhi">Performance Marketing</a></li>
-            <li><a href="service/ppc-expert-in-delhi">PPC</a></li>
-            <li><a href="service/product-shoot-services-in-delhi">Product Shoot</a></li>
-            <li><a href="service/seo-expert-in-delhi">SEO</a></li>
-            <li><a href="service/smo-services-in-delhi">SMO</a></li>
-            <li><a href="service/social-media-marketing-consultant-in-delhi">Social Media Marketing</a></li>
-            <li><a href="service/video-editing-services-in-delhi">Video Editor</a></li>
-            <li><a href="service/website-designer-in-delhi">Website Designer</a></li>
+            <li><a href="<?= $siteBase ?>best-digital-marketing-consultant/">Marketing Consultant</a></li>
+            <li><a href="<?= $siteBase ?>e-commerce-management-services-in-delhi/">E-Commerce</a></li>
+            <li><a href="<?= $siteBase ?>freelance-graphic-designer-in-delhi/">Graphic Designer</a></li>
+            <li><a href="<?= $siteBase ?>performance-marketing-consultant-in-delhi/">Performance Marketing</a></li>
+            <li><a href="<?= $siteBase ?>ppc-expert-in-delhi/">PPC</a></li>
+            <li><a href="<?= $siteBase ?>product-shoot-services-in-delhi/">Product Shoot</a></li>
+            <li><a href="<?= $siteBase ?>seo-expert-in-delhi/">SEO</a></li>
+            <li><a href="<?= $siteBase ?>smo-services-in-delhi/">SMO</a></li>
+            <li><a href="<?= $siteBase ?>social-media-marketing-consultant-in-delhi/">Social Media Marketing</a></li>
+            <li><a href="<?= $siteBase ?>video-editing-services-in-delhi/">Video Editor</a></li>
+            <li><a href="<?= $siteBase ?>website-designer-in-delhi/">Website Designer</a></li>
           </ul>
         </div>
         <div>
           <h3 class="footer-heading">Let's Connect</h3>
           <ul class="footer-links">
             <li><a href="mailto:work@ritwiksachdeva.in">work@ritwiksachdeva.in</a></li>
-            <li><a href="tel:8178501096">8178501096</a></li>
+            <li><a href="tel:+918178501096">+91 8178501096</a></li>
             <li><span class="footer-connect-text">Delhi, India</span></li>
           </ul>
         </div>
@@ -266,33 +268,33 @@ $currentPage = isset($_SERVER['SCRIPT_NAME']) ? basename($_SERVER['SCRIPT_NAME']
           <h3 class="footer-heading">Quick Links</h3>
           <ul class="footer-links">
             <li><a href="./">Home</a></li>
-            <li><a href="about">About Us</a></li>
+            <li><a href="<?= $siteBase ?>about-us/">About Us</a></li>
             <li><a href="blogs">Blogs</a></li>
             <li><a href="case-studies">Case Studies</a></li>
-            <li><a href="contact">Contact Us</a></li>
+            <li><a href="<?= $siteBase ?>contact-us/">Contact Us</a></li>
           </ul>
         </div>
         <div>
           <h3 class="footer-heading">Services</h3>
           <ul class="footer-links">
-            <li><a href="service/best-digital-marketing-consultant">Marketing Consultant</a></li>
-            <li><a href="service/e-commerce-management-services-in-delhi">E-Commerce</a></li>
-            <li><a href="service/freelance-graphic-designer-in-delhi">Graphic Designer</a></li>
-            <li><a href="service/performance-marketing-consultant-in-delhi">Performance Marketing</a></li>
-            <li><a href="service/ppc-expert-in-delhi">PPC</a></li>
-            <li><a href="service/product-shoot-services-in-delhi">Product Shoot</a></li>
-            <li><a href="service/seo-expert-in-delhi">SEO</a></li>
-            <li><a href="service/smo-services-in-delhi">SMO</a></li>
-            <li><a href="service/social-media-marketing-consultant-in-delhi">Social Media Marketing</a></li>
-            <li><a href="service/video-editing-services-in-delhi">Video Editor</a></li>
-            <li><a href="service/website-designer-in-delhi">Website Designer</a></li>
+            <li><a href="<?= $siteBase ?>best-digital-marketing-consultant/">Marketing Consultant</a></li>
+            <li><a href="<?= $siteBase ?>e-commerce-management-services-in-delhi/">E-Commerce</a></li>
+            <li><a href="<?= $siteBase ?>freelance-graphic-designer-in-delhi/">Graphic Designer</a></li>
+            <li><a href="<?= $siteBase ?>performance-marketing-consultant-in-delhi/">Performance Marketing</a></li>
+            <li><a href="<?= $siteBase ?>ppc-expert-in-delhi/">PPC</a></li>
+            <li><a href="<?= $siteBase ?>product-shoot-services-in-delhi/">Product Shoot</a></li>
+            <li><a href="<?= $siteBase ?>seo-expert-in-delhi/">SEO</a></li>
+            <li><a href="<?= $siteBase ?>smo-services-in-delhi/">SMO</a></li>
+            <li><a href="<?= $siteBase ?>social-media-marketing-consultant-in-delhi/">Social Media Marketing</a></li>
+            <li><a href="<?= $siteBase ?>video-editing-services-in-delhi/">Video Editor</a></li>
+            <li><a href="<?= $siteBase ?>website-designer-in-delhi/">Website Designer</a></li>
           </ul>
         </div>
         <div>
           <h3 class="footer-heading">Let's Connect</h3>
           <ul class="footer-links">
             <li><a href="mailto:work@ritwiksachdeva.in">work@ritwiksachdeva.in</a></li>
-            <li><a href="tel:8178501096">8178501096</a></li>
+            <li><a href="tel:+918178501096">+91 8178501096</a></li>
             <li><span class="footer-connect-text">Delhi, India</span></li>
           </ul>
         </div>
@@ -347,32 +349,32 @@ $currentPage = isset($_SERVER['SCRIPT_NAME']) ? basename($_SERVER['SCRIPT_NAME']
           <h3 class="footer-heading">Quick Links</h3>
           <ul class="footer-links">
             <li><a href="./">Home</a></li>
-            <li><a href="about">About Us</a></li>
+            <li><a href="<?= $siteBase ?>about-us/">About Us</a></li>
             <li><a href="blogs">Blogs</a></li>
-            <li><a href="contact">Contact Us</a></li>
+            <li><a href="<?= $siteBase ?>contact-us/">Contact Us</a></li>
           </ul>
         </div>
         <div>
           <h3 class="footer-heading">Services</h3>
           <ul class="footer-links">
-            <li><a href="service/best-digital-marketing-consultant">Marketing Consultant</a></li>
-            <li><a href="service/e-commerce-management-services-in-delhi">E-Commerce</a></li>
-            <li><a href="service/freelance-graphic-designer-in-delhi">Graphic Designer</a></li>
-            <li><a href="service/performance-marketing-consultant-in-delhi">Performance Marketing</a></li>
-            <li><a href="service/ppc-expert-in-delhi">PPC</a></li>
-            <li><a href="service/product-shoot-services-in-delhi">Product Shoot</a></li>
-            <li><a href="service/seo-expert-in-delhi">SEO</a></li>
-            <li><a href="service/smo-services-in-delhi">SMO</a></li>
-            <li><a href="service/social-media-marketing-consultant-in-delhi">Social Media Marketing</a></li>
-            <li><a href="service/video-editing-services-in-delhi">Video Editor</a></li>
-            <li><a href="service/website-designer-in-delhi">Website Designer</a></li>
+            <li><a href="<?= $siteBase ?>best-digital-marketing-consultant/">Marketing Consultant</a></li>
+            <li><a href="<?= $siteBase ?>e-commerce-management-services-in-delhi/">E-Commerce</a></li>
+            <li><a href="<?= $siteBase ?>freelance-graphic-designer-in-delhi/">Graphic Designer</a></li>
+            <li><a href="<?= $siteBase ?>performance-marketing-consultant-in-delhi/">Performance Marketing</a></li>
+            <li><a href="<?= $siteBase ?>ppc-expert-in-delhi/">PPC</a></li>
+            <li><a href="<?= $siteBase ?>product-shoot-services-in-delhi/">Product Shoot</a></li>
+            <li><a href="<?= $siteBase ?>seo-expert-in-delhi/">SEO</a></li>
+            <li><a href="<?= $siteBase ?>smo-services-in-delhi/">SMO</a></li>
+            <li><a href="<?= $siteBase ?>social-media-marketing-consultant-in-delhi/">Social Media Marketing</a></li>
+            <li><a href="<?= $siteBase ?>video-editing-services-in-delhi/">Video Editor</a></li>
+            <li><a href="<?= $siteBase ?>website-designer-in-delhi/">Website Designer</a></li>
           </ul>
         </div>
         <div>
           <h3 class="footer-heading">Let's Connect</h3>
           <ul class="footer-links">
             <li><a href="mailto:work@ritwiksachdeva.in">work@ritwiksachdeva.in</a></li>
-            <li><a href="tel:8178501096">8178501096</a></li>
+            <li><a href="tel:+918178501096">+91 8178501096</a></li>
             <li><span class="footer-connect-text">Delhi, India</span></li>
           </ul>
         </div>
@@ -427,34 +429,34 @@ $currentPage = isset($_SERVER['SCRIPT_NAME']) ? basename($_SERVER['SCRIPT_NAME']
           <h3 class="footer-heading">Quick Links</h3>
           <ul class="footer-links">
             <li><a href="https://ritwiksachdeva.in/">Home</a></li>
-            <li><a href="https://ritwiksachdeva.in/about">About Us</a></li>
+            <li><a href="https://ritwiksachdeva.in/about-us/">About Us</a></li>
             <li><a href="https://ritwiksachdeva.in/blogs">Blogs</a></li>
-            <li><a href="https://ritwiksachdeva.in/contact">Contact Us</a></li>
+            <li><a href="https://ritwiksachdeva.in/contact-us/">Contact Us</a></li>
           </ul>
         </div>
         <div>
           <h3 class="footer-heading">Services</h3>
           <ul class="footer-links">
-            <li><a href="https://ritwiksachdeva.in/service/best-digital-marketing-consultant">Marketing Consultant</a></li>
-            <li><a href="https://ritwiksachdeva.in/service/e-commerce-management-services-in-delhi">E-Commerce</a></li>
-            <li><a href="https://ritwiksachdeva.in/service/freelance-graphic-designer-in-delhi">Graphic Designer</a></li>
-            <li><a href="https://ritwiksachdeva.in/service/performance-marketing-consultant-in-delhi">Performance Marketing</a>
+            <li><a href="<?= $siteBase ?>best-digital-marketing-consultant/">Marketing Consultant</a></li>
+            <li><a href="<?= $siteBase ?>e-commerce-management-services-in-delhi/">E-Commerce</a></li>
+            <li><a href="<?= $siteBase ?>freelance-graphic-designer-in-delhi/">Graphic Designer</a></li>
+            <li><a href="<?= $siteBase ?>performance-marketing-consultant-in-delhi/">Performance Marketing</a>
             </li>
-            <li><a href="https://ritwiksachdeva.in/service/ppc-expert-in-delhi">PPC</a></li>
-            <li><a href="https://ritwiksachdeva.in/service/product-shoot-services-in-delhi">Product Shoot</a></li>
-            <li><a href="https://ritwiksachdeva.in/service/seo-expert-in-delhi">SEO</a></li>
-            <li><a href="https://ritwiksachdeva.in/service/smo-services-in-delhi">SMO</a></li>
-            <li><a href="https://ritwiksachdeva.in/service/social-media-marketing-consultant-in-delhi">Social Media
+            <li><a href="<?= $siteBase ?>ppc-expert-in-delhi/">PPC</a></li>
+            <li><a href="<?= $siteBase ?>product-shoot-services-in-delhi/">Product Shoot</a></li>
+            <li><a href="<?= $siteBase ?>seo-expert-in-delhi/">SEO</a></li>
+            <li><a href="<?= $siteBase ?>smo-services-in-delhi/">SMO</a></li>
+            <li><a href="<?= $siteBase ?>social-media-marketing-consultant-in-delhi/">Social Media
                 Marketing</a></li>
-            <li><a href="https://ritwiksachdeva.in/service/video-editing-services-in-delhi">Video Editor</a></li>
-            <li><a href="https://ritwiksachdeva.in/service/website-designer-in-delhi">Website Designer</a></li>
+            <li><a href="<?= $siteBase ?>video-editing-services-in-delhi/">Video Editor</a></li>
+            <li><a href="<?= $siteBase ?>website-designer-in-delhi/">Website Designer</a></li>
           </ul>
         </div>
         <div>
           <h3 class="footer-heading">Let's Connect</h3>
           <ul class="footer-links">
             <li><a href="mailto:work@ritwiksachdeva.in">work@ritwiksachdeva.in</a></li>
-            <li><a href="tel:8178501096">8178501096</a></li>
+            <li><a href="tel:+918178501096">+91 8178501096</a></li>
             <li><span class="footer-connect-text">Delhi, India</span></li>
           </ul>
         </div>
@@ -509,32 +511,32 @@ $currentPage = isset($_SERVER['SCRIPT_NAME']) ? basename($_SERVER['SCRIPT_NAME']
           <h3 class="footer-heading">Quick Links</h3>
           <ul class="footer-links">
             <li><a href="https://ritwiksachdeva.in/">Home</a></li>
-            <li><a href="https://ritwiksachdeva.in/about">About Us</a></li>
+            <li><a href="https://ritwiksachdeva.in/about-us/">About Us</a></li>
             <li><a href="https://ritwiksachdeva.in/blogs">Blogs</a></li>
-            <li><a href="https://ritwiksachdeva.in/contact">Contact Us</a></li>
+            <li><a href="https://ritwiksachdeva.in/contact-us/">Contact Us</a></li>
           </ul>
         </div>
         <div>
           <h3 class="footer-heading">Services</h3>
           <ul class="footer-links">
-            <li><a href="service/best-digital-marketing-consultant">Marketing Consultant</a></li>
-            <li><a href="service/e-commerce-management-services-in-delhi">E-Commerce</a></li>
-            <li><a href="service/freelance-graphic-designer-in-delhi">Graphic Designer</a></li>
-            <li><a href="service/performance-marketing-consultant-in-delhi">Performance Marketing</a></li>
-            <li><a href="service/ppc-expert-in-delhi">PPC</a></li>
-            <li><a href="service/product-shoot-services-in-delhi">Product Shoot</a></li>
+            <li><a href="<?= $siteBase ?>best-digital-marketing-consultant/">Marketing Consultant</a></li>
+            <li><a href="<?= $siteBase ?>e-commerce-management-services-in-delhi/">E-Commerce</a></li>
+            <li><a href="<?= $siteBase ?>freelance-graphic-designer-in-delhi/">Graphic Designer</a></li>
+            <li><a href="<?= $siteBase ?>performance-marketing-consultant-in-delhi/">Performance Marketing</a></li>
+            <li><a href="<?= $siteBase ?>ppc-expert-in-delhi/">PPC</a></li>
+            <li><a href="<?= $siteBase ?>product-shoot-services-in-delhi/">Product Shoot</a></li>
             <li><a>SEO</a></li>
             <li><a>SMO</a></li>
-            <li><a href="service/social-media-marketing-consultant-in-delhi">Social Media Marketing</a></li>
+            <li><a href="<?= $siteBase ?>social-media-marketing-consultant-in-delhi/">Social Media Marketing</a></li>
             <li><a>Video Editor</a></li>
-            <li><a href="service/website-designer-in-delhi">Website Designer</a></li>
+            <li><a href="<?= $siteBase ?>website-designer-in-delhi/">Website Designer</a></li>
           </ul>
         </div>
         <div>
           <h3 class="footer-heading">Let's Connect</h3>
           <ul class="footer-links">
             <li><a href="mailto:work@ritwiksachdeva.in">work@ritwiksachdeva.in</a></li>
-            <li><a href="tel:8178501096">8178501096</a></li>
+            <li><a href="tel:+918178501096">+91 8178501096</a></li>
             <li><span class="footer-connect-text">Delhi, India</span></li>
           </ul>
         </div>

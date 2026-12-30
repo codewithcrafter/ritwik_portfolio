@@ -11,7 +11,7 @@ Discover common product photography mistakes that hurt online sales, from poor l
 
 # Product Photography Mistakes That Hurt Online Sales
 
-[**Product Photography Mistakes**](https://ritwiksachdeva.in/service/product-shoot-services-in-delhi) can have a direct impact on how customers view your products and whether they decide to buy. Poor lighting, inconsistent backgrounds, low-quality images, and missing product angles can make even a high-quality product look less trustworthy. For ecommerce brands, avoiding these common **Product Photography Mistakes** is essential to creating professional listings, building customer confidence, and turning more visitors into buyers.
+[**Product Photography Mistakes**](https://ritwiksachdeva.in/product-shoot-services-in-delhi/) can have a direct impact on how customers view your products and whether they decide to buy. Poor lighting, inconsistent backgrounds, low-quality images, and missing product angles can make even a high-quality product look less trustworthy. For ecommerce brands, avoiding these common **Product Photography Mistakes** is essential to creating professional listings, building customer confidence, and turning more visitors into buyers.
 
 This isn’t about owning expensive gear. Most of the product shoot errors that hurt sales are fixable without buying a single new light — they’re process mistakes, not budget mistakes.
 
@@ -57,7 +57,7 @@ Every angle you don’t show is a question mark you’re leaving in the buyer’
 
 None of these issues exist in isolation. A listing with inconsistent backgrounds and missing angles doesn’t just look less polished — it actively increases return rates, because customers order based on incomplete visual information and get something slightly different from what they pictured. It also drags down organic ranking on marketplaces, since platforms factor in click-through and conversion signals when deciding which listings to surface.
 
-If you’re running product photography and shoot planning as an ongoing part of your catalog management, this is exactly the kind of gap our [Product Shoot Services](https://ritwiksachdeva.in/service/product-shoot-services-in-delhi) are built to close — consistent lighting, consistent backgrounds, and a full angle set planned per SKU, not shot ad-hoc per listing.
+If you’re running product photography and shoot planning as an ongoing part of your catalog management, this is exactly the kind of gap our [Product Shoot Services](https://ritwiksachdeva.in/product-shoot-services-in-delhi/) are built to close — consistent lighting, consistent backgrounds, and a full angle set planned per SKU, not shot ad-hoc per listing.
 
 ###### FAQs
 

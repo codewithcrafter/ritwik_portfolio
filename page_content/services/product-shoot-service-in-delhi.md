@@ -1,7 +1,7 @@
 # Product Shoot Services in Delhi
 
 * Original page: https://ritwiksachdeva.in/product-shoot-services-in-delhi/
-* Page type: Product information
+* Page type: Service
 
 ## Summary
 

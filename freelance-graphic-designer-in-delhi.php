@@ -1,18 +1,20 @@
+<?php require_once __DIR__ . '/includes/service_urls.php'; ?>
 <!DOCTYPE html>
 <html lang="en" data-theme="light">
 
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <?php $basePath = rtrim(str_replace(DIRECTORY_SEPARATOR, '/', dirname($_SERVER['SCRIPT_NAME'])), '/'); ?>
-  <base href="<?= htmlspecialchars(($basePath === '' ? '' : $basePath) . '/', ENT_QUOTES, 'UTF-8') ?>">
+  <?php $siteBase = htmlspecialchars(siteBasePath(), ENT_QUOTES, 'UTF-8'); ?>
+  <base href="<?= $siteBase ?>">
   <title>Freelance Graphic Designer in Delhi</title>
   <meta name="description"
     content="Ritwik Sachdeva works as a freelance graphic designer and branding design consultant in Delhi, building brand identities that hold together across every touchpoint — logo, business card, social media creative, and pitch deck all pulling from the same visual system instead of looking like they were designed by different people at different times.">
-  <link rel="canonical" href="https://ritwiksachdeva.in/service/freelance-graphic-designer-in-delhi">
+  <link rel="canonical" href="<?= htmlspecialchars(serviceUrl('freelance-graphic-designer-in-delhi'), ENT_QUOTES, 'UTF-8') ?>">
   <meta property="og:title" content="Freelance Graphic Designer &amp; Branding Design Consultant in Delhi &mdash; Ritwik Sachdeva">
   <meta property="og:description"
     content="Ritwik Sachdeva works as a freelance graphic designer and branding design consultant in Delhi, building brand identities that hold together across every touchpoint — logo, business card, social media creative, and pitch deck all pulling from the same visual system instead of looking like they were designed by different people at different times.">
+  <meta property="og:url" content="<?= htmlspecialchars(serviceUrl('freelance-graphic-designer-in-delhi'), ENT_QUOTES, 'UTF-8') ?>">
   <meta property="og:type" content="website">
   <meta property="og:image" content="assets/images/about-developer.jpg">
   <link rel="icon" type="image/svg+xml" href="assets/icons/favicon.svg">
@@ -42,6 +44,7 @@
       }
     }
   </style>
+  <?php require_once __DIR__ . '/includes/service_urls.php'; renderSiteSchemaMarkup(basename(__FILE__)); ?>
 </head>
 
 <body class="service-detail-page">
@@ -68,22 +71,29 @@
         </div>
         <div class="cta-banner reveal">
           <div><p>Ritwik Sachdeva works as a freelance graphic designer and branding design consultant in Delhi, building brand identities that hold together across every touchpoint — logo, business card, social media creative, and pitch deck all pulling from the same visual system instead of looking like they were designed by different people at different times.</p></div>
-          <a href="contact" class="btn btn-primary">Book a Consultation <span aria-hidden="true">→</span></a>
+          <a href="contact-us/" class="btn btn-primary">Book a Consultation <span aria-hidden="true">→</span></a>
         </div>
       </div>
     </section>
 
     <section class="section-pad bg-pink">
       <div class="container">
-        <div class="section-heading reveal"><h2>Freelance Graphic Designer and Branding Design Consultant in Delhi</h2></div>
-        <div class="service-row reveal"><div class="service-info">
-          <h3>Graphic Designer vs. Branding Design Consultant: What’s the Difference?</h3>
-          <h4>Graphic Designer</h4>
-          <p>typically executes individual design pieces – a logo, a flyer, a social media post.</p>
-          <h4>Branding Design Consultant</h4>
-          <p>works a level up: defining brand strategy, positioning, and visual identity system first, so every individual design piece that follows has a consistent foundation to draw from.</p>
-          <p>Many freelance designers only offer the first; fewer offer both – which is usually why brands end up with a decent logo but a visual identity that feels disconnected everywhere else.</p>
-        </div></div>
+        <div class="gd-comparison-section reveal">
+          <div class="section-heading gd-comparison-heading">
+            <h3>Graphic Designer vs. Branding Design Consultant: What’s the Difference?</h3>
+          </div>
+          <div class="gd-comparison-grid">
+            <article class="home-service-card gd-comparison-card">
+              <h4>Graphic Designer</h4>
+              <p>typically executes individual design pieces – a logo, a flyer, a social media post.</p>
+            </article>
+            <article class="home-service-card gd-comparison-card">
+              <h4>Branding Design Consultant</h4>
+              <p>works a level up: defining brand strategy, positioning, and visual identity system first, so every individual design piece that follows has a consistent foundation to draw from.</p>
+            </article>
+          </div>
+          <p class="gd-comparison-note">Many freelance designers only offer the first; fewer offer both – which is usually why brands end up with a decent logo but a visual identity that feels disconnected everywhere else.</p>
+        </div>
       </div>
     </section>
 
@@ -266,6 +276,15 @@
             </div>
           </div>
         </div>
+        <div class="cta-banner reveal">
+          <div class="cta-banner-content">
+            <h2>Want to Talk About Your Marketing?</h2>
+            <p class="cta-banner-desc">Start with a short conversation about where things stand today.</p>
+          </div>
+          <div class="cta-banner-actions">
+            <a href="https://ritwiksachdeva.in/contact-us/" class="btn btn-primary">Book a Consultation</a>
+          </div>
+        </div>
       </div>
     </section>
   </main>
@@ -274,7 +293,7 @@
   <?php include __DIR__ . '/includes/footer.php'; ?>
 
   <aside class="floating-dock" aria-label="Quick Contact and Scroll Actions">
-    <a href="tel:8178501096" class="dock-btn dock-call" data-tooltip="Call" aria-label="Call Ritwik Sachdeva">
+    <a href="tel:+918178501096" class="dock-btn dock-call" data-tooltip="Call" aria-label="Call Ritwik Sachdeva">
       <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
         <path
           d="M6.62 10.79a15.05 15.05 0 0 0 6.59 6.59l2.2-2.2a1 1 0 0 1 1.01-.24c1.12.37 2.33.57 3.58.57a1 1 0 0 1 1 1V20a1 1 0 0 1-1 1C10.61 21 3 13.39 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.46.57 3.58a1 1 0 0 1-.25 1.01l-2.2 2.2z" />

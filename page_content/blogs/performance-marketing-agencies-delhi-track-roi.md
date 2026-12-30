@@ -11,13 +11,13 @@ Discover how a Performance Marketing Agencies tracks ROI using conversion tracki
 
 # How Performance Marketing Agencies Track ROI for Delhi Businesses
 
-If you’re spending money on ads and can’t say exactly what it returned last month, you don’t have a marketing problem — you have a tracking problem. A [performance marketing agency in Delhi](https://ritwiksachdeva.in/service/performance-marketing-consultant-in-delhi) earns its fee by tying every rupee spent to a rupee (or more) earned back, using conversion tracking, attribution models, and a running read on CAC versus LTV. Here’s how that actually works, not just in theory but in the tools and decisions that make it real.
+If you’re spending money on ads and can’t say exactly what it returned last month, you don’t have a marketing problem — you have a tracking problem. A [performance marketing agency in Delhi](https://ritwiksachdeva.in/performance-marketing-consultant-in-delhi/) earns its fee by tying every rupee spent to a rupee (or more) earned back, using conversion tracking, attribution models, and a running read on CAC versus LTV. Here’s how that actually works, not just in theory but in the tools and decisions that make it real.
 
 ## Why ROI Tracking Breaks Down for Most Delhi Businesses
 
 Most local businesses run ads on two or three platforms — Meta, Google, maybe an influencer push — and check results in three separate dashboards that never agree with each other. Meta says one number of conversions, Google Ads says another, and the actual sales register or CRM says a third. None of them are lying; they’re just measuring different things, at different points in the funnel, with different attribution windows.
 
-A [performance marketing agency’s](https://ritwiksachdeva.in/service/performance-marketing-consultant-in-delhi) first job isn’t running ads. It’s building a single source of truth that all three can be checked against.
+A [performance marketing agency’s](https://ritwiksachdeva.in/performance-marketing-consultant-in-delhi/) first job isn’t running ads. It’s building a single source of truth that all three can be checked against.
 
 ### Conversion Tracking: The Foundation Everything Else Sits On
 

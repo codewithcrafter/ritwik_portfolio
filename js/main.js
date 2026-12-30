@@ -90,8 +90,11 @@
 
     // Active page highlight fallback (supports clean URLs, .php, and /)
     const normalizePage = (val) => {
-      const seg = String(val || '').split('?')[0].split('#')[0].split('/').pop() || '';
-      return seg.replace(/\.(html|php)$/i, '') || 'index';
+      const seg = String(val || '').split('?')[0].split('#')[0].replace(/\/+$/, '').split('/').pop() || '';
+      const clean = seg.replace(/\.(html|php)$/i, '') || 'index';
+      if (clean === 'about-us') return 'about';
+      if (clean === 'contact-us') return 'contact';
+      return clean;
     };
     const currentFile = normalizePage(window.location.pathname);
     document.querySelectorAll('.nav-link[data-page], .mobile-nav-link[data-page]').forEach((link) => {
@@ -102,28 +105,74 @@
       }
     });
 
-    // Desktop dropdown keyboard/click toggle support
+    // Desktop dropdown keyboard/hover/click support
     document.querySelectorAll('.nav-item.has-dropdown').forEach((item) => {
       const trigger = item.querySelector('.nav-link');
       const dropdown = item.querySelector('.dropdown-menu');
       if (!trigger || !dropdown) return;
 
+      const menuLinks = Array.from(dropdown.querySelectorAll('a'));
+      let closeTimer = null;
+
+      const setOpen = (open) => {
+        if (closeTimer) {
+          window.clearTimeout(closeTimer);
+          closeTimer = null;
+        }
+        item.classList.toggle('is-open', open);
+        trigger.setAttribute('aria-expanded', String(open));
+      };
+
+      trigger.setAttribute('aria-expanded', 'false');
+
+      item.addEventListener('mouseenter', () => {
+        if (window.innerWidth > 960) setOpen(true);
+      });
+
+      item.addEventListener('mouseleave', () => {
+        if (window.innerWidth > 960) {
+          closeTimer = window.setTimeout(() => setOpen(false), 140);
+        }
+      });
+
+      item.addEventListener('focusout', (e) => {
+        if (!item.contains(e.relatedTarget)) {
+          setOpen(false);
+        }
+      });
+
       trigger.addEventListener('keydown', (e) => {
-        if (e.key === 'Enter' || e.key === ' ') {
-          // Allow navigation on normal click, toggle on Space
-          if (e.key === ' ') {
-            e.preventDefault();
-            item.classList.toggle('is-open');
-          }
+        if (e.key === ' ') {
+          e.preventDefault();
+          setOpen(!item.classList.contains('is-open'));
+        } else if (e.key === 'ArrowDown') {
+          e.preventDefault();
+          setOpen(true);
+          if (menuLinks[0]) menuLinks[0].focus();
         } else if (e.key === 'Escape') {
-          item.classList.remove('is-open');
+          setOpen(false);
           trigger.focus();
+        }
+      });
+
+      dropdown.addEventListener('keydown', (e) => {
+        const idx = menuLinks.indexOf(document.activeElement);
+        if (e.key === 'Escape') {
+          e.preventDefault();
+          setOpen(false);
+          trigger.focus();
+        } else if (e.key === 'ArrowDown' && menuLinks.length) {
+          e.preventDefault();
+          menuLinks[(idx + 1) % menuLinks.length].focus();
+        } else if (e.key === 'ArrowUp' && menuLinks.length) {
+          e.preventDefault();
+          menuLinks[(idx - 1 + menuLinks.length) % menuLinks.length].focus();
         }
       });
 
       document.addEventListener('click', (e) => {
         if (!item.contains(e.target)) {
-          item.classList.remove('is-open');
+          setOpen(false);
         }
       });
     });

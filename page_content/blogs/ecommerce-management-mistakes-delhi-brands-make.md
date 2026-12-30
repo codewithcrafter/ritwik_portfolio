@@ -75,7 +75,7 @@ Delhi ecommerce management often lose revenue to stock mismanagement, slow fulfi
 
 *None of these four problems exist in isolation. Poor analytics is often why stock mismanagement happens — if you’re not tracking sell-through by SKU, you can’t set accurate reorder points. Slow fulfillment often creates the customer service backlog, because delayed orders generate the support tickets in the first place. Fixing one in isolation gets you a partial win; fixing the operational system underneath all four is what actually moves the needle on repeat purchase rate and platform ranking together.*
 
-*This is the kind of gap a dedicated* [ecommerce management service](https://ritwiksachdeva.in/service/e-commerce-management-services-in-delhi) *is built to close — not by adding more tools, but by putting a consistent process around inventory, fulfillment, support, and reporting so none of the four quietly slide.*
+*This is the kind of gap a dedicated* [ecommerce management service](https://ritwiksachdeva.in/e-commerce-management-services-in-delhi/) *is built to close — not by adding more tools, but by putting a consistent process around inventory, fulfillment, support, and reporting so none of the four quietly slide.*
 
 FAQs
 

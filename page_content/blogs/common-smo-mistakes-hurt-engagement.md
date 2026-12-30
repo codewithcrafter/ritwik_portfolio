@@ -11,7 +11,7 @@ Learn the common SMO mistakes that hurt engagement and discover practical ways t
 
 # Common SMO Mistakes That Hurt Engagement (And How to Fix Them)
 
-Most brands don’t lose engagement because their content is bad — they lose it because of small, repeatable [social media optimization](https://ritwiksachdeva.in/service/smo-services-in-delhi) errors that quietly cap reach before the algorithm even gets a fair shot at the post. If your likes, shares, and comments have been flatlining despite consistent effort, the problem is usually one of a handful of fixable habits.
+Most brands don’t lose engagement because their content is bad — they lose it because of small, repeatable [social media optimization](https://ritwiksachdeva.in/smo-services-in-delhi/) errors that quietly cap reach before the algorithm even gets a fair shot at the post. If your likes, shares, and comments have been flatlining despite consistent effort, the problem is usually one of a handful of fixable habits.
 
 ## Inconsistent Posting Kills Momentum Before It Starts
 
@@ -21,7 +21,7 @@ A simple content calendar, even a basic one mapped out two weeks at a time, solv
 
 ### Ignoring Analytics Means Repeating the Same Mistakes
 
-A lot of accounts publish, check likes once, and move on. That’s not optimization — that’s guessing. Real [social media optimization](https://ritwiksachdeva.in/service/smo-services-in-delhi) means looking at *when* your audience is actually online, *which* post formats they engage with (carousel vs. reel vs. static image), and *where* people drop off in a video’s watch time.
+A lot of accounts publish, check likes once, and move on. That’s not optimization — that’s guessing. Real [social media optimization](https://ritwiksachdeva.in/smo-services-in-delhi/) means looking at *when* your audience is actually online, *which* post formats they engage with (carousel vs. reel vs. static image), and *where* people drop off in a video’s watch time.
 
 Without that feedback loop, you end up repeating whatever “felt right” instead of what’s actually working. Even 15 minutes a week spent in the platform’s native analytics — Instagram Insights, YouTube Studio, whatever applies — tells you more than another week of posting blind.
 

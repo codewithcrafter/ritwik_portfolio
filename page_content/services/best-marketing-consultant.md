@@ -1,7 +1,7 @@
 # Delhi’s Most Trusted & Best Digital Marketing Consultant
 
 * Original page: https://ritwiksachdeva.in/best-digital-marketing-consultant/
-* Page type: Blog
+* Page type: Service
 
 ## Summary
 

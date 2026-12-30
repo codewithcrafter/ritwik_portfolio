@@ -1,4 +1,6 @@
 <?php
+require_once __DIR__ . '/service_urls.php';
+$siteBase = htmlspecialchars(siteBasePath(), ENT_QUOTES, 'UTF-8');
 $currentPage = isset($_SERVER['SCRIPT_NAME']) ? basename($_SERVER['SCRIPT_NAME']) : '';
 ?>
 <?php if (in_array($currentPage, ['404.php'], true)) { ?>
@@ -6,7 +8,7 @@ $currentPage = isset($_SERVER['SCRIPT_NAME']) ? basename($_SERVER['SCRIPT_NAME']
     <div class="header-topbar">
       <div class="header-topbar-inner">
         <div class="topbar-contacts">
-          <a href="tel:8178501096" class="topbar-link"><span>8178501096</span></a>
+          <a href="tel:+918178501096" class="topbar-link"><span>+91 8178501096</span></a>
           <a href="https://www.instagram.com/ritwik_sachdeva_official/" target="_blank" rel="noopener noreferrer" class="topbar-link"><span>@ritwik_sachdeva_official</span></a>
         </div>
       </div>
@@ -23,15 +25,15 @@ $currentPage = isset($_SERVER['SCRIPT_NAME']) ? basename($_SERVER['SCRIPT_NAME']
       </a>
       <nav class="nav-desktop" aria-label="Primary Navigation">
         <div class="nav-item"><a href="./" class="nav-link">Home</a></div>
-        <div class="nav-item"><a href="about" class="nav-link">About</a></div>
-        <div class="nav-item"><a href="services" class="nav-link">Services</a></div>
+        <div class="nav-item"><a href="<?= $siteBase ?>about-us/" class="nav-link">About</a></div>
+        <div class="nav-item"><a href="<?= $siteBase ?>services/" class="nav-link">Services</a></div>
         <div class="nav-item"><a href="blogs" class="nav-link" data-page="blogs.php">Blogs</a></div>
         <div class="nav-item"><a href="case-studies" class="nav-link" data-page="case-studies.php">Case Studies</a></div>
-        <div class="nav-item"><a href="contact" class="nav-link">Contact</a></div>
+        <div class="nav-item"><a href="<?= $siteBase ?>contact-us/" class="nav-link">Contact</a></div>
       </nav>
       <div class="header-actions">
         <div class="header-cta">
-          <a href="contact" class="btn btn-primary btn-sm">Let's Talk</a>
+          <a href="<?= $siteBase ?>contact-us/" class="btn btn-primary btn-sm">Let's Talk</a>
         </div>
         <button type="button" id="mobile-menu-toggle" class="mobile-toggle" aria-label="Open menu" aria-expanded="false" aria-controls="mobile-nav-drawer">
           <span class="hamburger-lines" aria-hidden="true"><span></span><span></span><span></span></span>
@@ -42,11 +44,11 @@ $currentPage = isset($_SERVER['SCRIPT_NAME']) ? basename($_SERVER['SCRIPT_NAME']
 
   <div id="mobile-nav-drawer" class="mobile-nav-drawer" aria-hidden="true">
     <div class="mobile-nav-item"><a href="./" class="mobile-nav-link">Home</a></div>
-    <div class="mobile-nav-item"><a href="about" class="mobile-nav-link">About</a></div>
-    <div class="mobile-nav-item"><a href="services" class="mobile-nav-link">Services</a></div>
+    <div class="mobile-nav-item"><a href="<?= $siteBase ?>about-us/" class="mobile-nav-link">About</a></div>
+    <div class="mobile-nav-item"><a href="<?= $siteBase ?>services/" class="mobile-nav-link">Services</a></div>
     <div class="mobile-nav-item"><a href="blogs" class="mobile-nav-link" data-page="blogs.php">Blogs</a></div>
     <div class="mobile-nav-item"><a href="case-studies" class="mobile-nav-link" data-page="case-studies.php">Case Studies</a></div>
-    <div class="mobile-nav-item"><a href="contact" class="mobile-nav-link">Contact</a></div>
+    <div class="mobile-nav-item"><a href="<?= $siteBase ?>contact-us/" class="mobile-nav-link">Contact</a></div>
   </div>
 
   
@@ -57,13 +59,13 @@ $currentPage = isset($_SERVER['SCRIPT_NAME']) ? basename($_SERVER['SCRIPT_NAME']
 
       <div class="header-topbar-inner">
         <div class="topbar-contacts">
-          <a href="tel:8178501096" class="topbar-link" aria-label="Call Ritwik Sachdeva at 8178501096">
+          <a href="tel:+918178501096" class="topbar-link" aria-label="Call Ritwik Sachdeva at +91 8178501096">
             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
               stroke-linejoin="round" aria-hidden="true">
               <path
                 d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z" />
             </svg>
-            <span>8178501096</span>
+            <span>+91 8178501096</span>
           </a>
           <a href="https://www.instagram.com/ritwik_sachdeva_official/" target="_blank" rel="noopener noreferrer"
             class="topbar-link" aria-label="Instagram profile ritwik_sachdeva_official">
@@ -97,9 +99,9 @@ $currentPage = isset($_SERVER['SCRIPT_NAME']) ? basename($_SERVER['SCRIPT_NAME']
 
       <nav class="nav-desktop" aria-label="Primary Navigation">
         <div class="nav-item"><a href="./" class="nav-link" data-page="index.php">Home</a></div>
-        <div class="nav-item"><a href="about" class="nav-link active" data-page="about.php">About</a></div>
+        <div class="nav-item"><a href="<?= $siteBase ?>about-us/" class="nav-link active" data-page="about.php">About</a></div>
         <div class="nav-item has-dropdown">
-          <a href="services" class="nav-link" data-page="services.php" aria-haspopup="true">
+          <a href="<?= $siteBase ?>services/" class="nav-link" data-page="services.php" aria-haspopup="true">
             Services
             <svg class="nav-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
               aria-hidden="true">
@@ -107,27 +109,27 @@ $currentPage = isset($_SERVER['SCRIPT_NAME']) ? basename($_SERVER['SCRIPT_NAME']
             </svg>
           </a>
           <div class="dropdown-menu dropdown-menu-wide" role="menu">
-            <a href="service/e-commerce-management-services-in-delhi" class="dropdown-link" role="menuitem">E-Commerce</a>
-            <a href="service/freelance-graphic-designer-in-delhi" class="dropdown-link" role="menuitem">Graphic Designer</a>
-            <a href="service/performance-marketing-consultant-in-delhi" class="dropdown-link" role="menuitem">Performance Marketing Consultant in Delhi</a>
-            <a href="service/ppc-expert-in-delhi" class="dropdown-link" role="menuitem">PPC Expert in Delhi</a>
-            <a href="service/product-shoot-services-in-delhi" class="dropdown-link" role="menuitem">Product Shoot Service in Delhi</a>
-            <a href="service/seo-expert-in-delhi" class="dropdown-link" role="menuitem">SEO Expert in Delhi</a>
-            <a href="service/smo-services-in-delhi" class="dropdown-link" role="menuitem">SMO Service in Delhi</a>
-            <a href="service/social-media-marketing-consultant-in-delhi" class="dropdown-link" role="menuitem">Social Media Marketing Agency in Delhi</a>
-            <a href="service/video-editing-services-in-delhi" class="dropdown-link" role="menuitem">Video Editing Service in Delhi</a>
-            <a href="service/best-digital-marketing-consultant" class="dropdown-link" role="menuitem">Best Marketing Consultant</a>
-            <a href="service/website-designer-in-delhi" class="dropdown-link" role="menuitem">Website Designer in Delhi</a>
+            <a href="<?= $siteBase ?>e-commerce-management-services-in-delhi/" class="dropdown-link" role="menuitem">E-Commerce</a>
+            <a href="<?= $siteBase ?>freelance-graphic-designer-in-delhi/" class="dropdown-link" role="menuitem">Graphic Designer</a>
+            <a href="<?= $siteBase ?>performance-marketing-consultant-in-delhi/" class="dropdown-link" role="menuitem">Performance Marketing Consultant in Delhi</a>
+            <a href="<?= $siteBase ?>ppc-expert-in-delhi/" class="dropdown-link" role="menuitem">PPC Expert in Delhi</a>
+            <a href="<?= $siteBase ?>product-shoot-services-in-delhi/" class="dropdown-link" role="menuitem">Product Shoot Service in Delhi</a>
+            <a href="<?= $siteBase ?>seo-expert-in-delhi/" class="dropdown-link" role="menuitem">SEO Expert in Delhi</a>
+            <a href="<?= $siteBase ?>smo-services-in-delhi/" class="dropdown-link" role="menuitem">SMO Service in Delhi</a>
+            <a href="<?= $siteBase ?>social-media-marketing-consultant-in-delhi/" class="dropdown-link" role="menuitem">Social Media Marketing Agency in Delhi</a>
+            <a href="<?= $siteBase ?>video-editing-services-in-delhi/" class="dropdown-link" role="menuitem">Video Editing Service in Delhi</a>
+            <a href="<?= $siteBase ?>best-digital-marketing-consultant/" class="dropdown-link" role="menuitem">Best Marketing Consultant</a>
+            <a href="<?= $siteBase ?>website-designer-in-delhi/" class="dropdown-link" role="menuitem">Website Designer in Delhi</a>
           </div>
         </div>
         <div class="nav-item"><a href="blogs" class="nav-link" data-page="blogs.php">Blogs</a></div>
         <div class="nav-item"><a href="case-studies" class="nav-link" data-page="case-studies.php">Case Studies</a></div>
-        <div class="nav-item"><a href="contact" class="nav-link" data-page="contact.php">Contact</a></div>
+        <div class="nav-item"><a href="<?= $siteBase ?>contact-us/" class="nav-link" data-page="contact.php">Contact</a></div>
       </nav>
 
       <div class="header-actions">
         <div class="header-cta">
-          <a href="contact" class="btn btn-primary btn-sm">Let's Talk</a>
+          <a href="<?= $siteBase ?>contact-us/" class="btn btn-primary btn-sm">Let's Talk</a>
         </div>
         <button type="button" id="mobile-menu-toggle" class="mobile-toggle" aria-label="Open menu" aria-expanded="false"
           aria-controls="mobile-nav-drawer">
@@ -140,11 +142,11 @@ $currentPage = isset($_SERVER['SCRIPT_NAME']) ? basename($_SERVER['SCRIPT_NAME']
   <!-- Mobile Navigation Drawer -->
   <div id="mobile-nav-drawer" class="mobile-nav-drawer" aria-hidden="true">
     <div class="mobile-nav-item"><a href="./" class="mobile-nav-link" data-page="index.php">Home</a></div>
-    <div class="mobile-nav-item"><a href="about" class="mobile-nav-link active" data-page="about.php">About</a>
+    <div class="mobile-nav-item"><a href="<?= $siteBase ?>about-us/" class="mobile-nav-link active" data-page="about.php">About</a>
     </div>
     <div class="mobile-nav-item">
       <div class="mobile-nav-row">
-        <a href="services" class="mobile-nav-link" data-page="services.php">Services</a>
+        <a href="<?= $siteBase ?>services/" class="mobile-nav-link" data-page="services.php">Services</a>
         <button type="button" class="mobile-dropdown-btn" aria-expanded="false" aria-controls="mobile-services-sub"
           aria-label="Toggle services list">
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
@@ -153,28 +155,28 @@ $currentPage = isset($_SERVER['SCRIPT_NAME']) ? basename($_SERVER['SCRIPT_NAME']
         </button>
       </div>
       <div id="mobile-services-sub" class="mobile-submenu">
-        <a href="service/e-commerce-management-services-in-delhi">E-Commerce</a>
-        <a href="service/freelance-graphic-designer-in-delhi">Graphic Designer</a>
-        <a href="service/performance-marketing-consultant-in-delhi">Performance Marketing Consultant in Delhi</a>
-        <a href="service/ppc-expert-in-delhi">PPC Expert in Delhi</a>
-        <a href="service/product-shoot-services-in-delhi">Product Shoot Service in Delhi</a>
-        <a href="service/seo-expert-in-delhi">SEO Expert in Delhi</a>
-        <a href="service/smo-services-in-delhi">SMO Service in Delhi</a>
-        <a href="service/social-media-marketing-consultant-in-delhi">Social Media Marketing Agency in Delhi</a>
-        <a href="service/video-editing-services-in-delhi">Video Editing Service in Delhi</a>
-        <a href="service/best-digital-marketing-consultant">Best Marketing Consultant</a>
-        <a href="service/website-designer-in-delhi">Website Designer in Delhi</a>
+        <a href="<?= $siteBase ?>e-commerce-management-services-in-delhi/">E-Commerce</a>
+        <a href="<?= $siteBase ?>freelance-graphic-designer-in-delhi/">Graphic Designer</a>
+        <a href="<?= $siteBase ?>performance-marketing-consultant-in-delhi/">Performance Marketing Consultant in Delhi</a>
+        <a href="<?= $siteBase ?>ppc-expert-in-delhi/">PPC Expert in Delhi</a>
+        <a href="<?= $siteBase ?>product-shoot-services-in-delhi/">Product Shoot Service in Delhi</a>
+        <a href="<?= $siteBase ?>seo-expert-in-delhi/">SEO Expert in Delhi</a>
+        <a href="<?= $siteBase ?>smo-services-in-delhi/">SMO Service in Delhi</a>
+        <a href="<?= $siteBase ?>social-media-marketing-consultant-in-delhi/">Social Media Marketing Agency in Delhi</a>
+        <a href="<?= $siteBase ?>video-editing-services-in-delhi/">Video Editing Service in Delhi</a>
+        <a href="<?= $siteBase ?>best-digital-marketing-consultant/">Best Marketing Consultant</a>
+        <a href="<?= $siteBase ?>website-designer-in-delhi/">Website Designer in Delhi</a>
       </div>
     </div>
     <div class="mobile-nav-item"><a href="blogs" class="mobile-nav-link" data-page="blogs.php">Blogs</a></div>
     <div class="mobile-nav-item"><a href="case-studies" class="mobile-nav-link" data-page="case-studies.php">Case Studies</a></div>
-    <div class="mobile-nav-item"><a href="contact" class="mobile-nav-link" data-page="contact.php">Contact</a>
+    <div class="mobile-nav-item"><a href="<?= $siteBase ?>contact-us/" class="mobile-nav-link" data-page="contact.php">Contact</a>
     </div>
     <div class="mobile-contact-box">
-      <a href="tel:8178501096" class="topbar-link">Phone: 8178501096</a>
+      <a href="tel:+918178501096" class="topbar-link">Phone: +91 8178501096</a>
       <a href="https://www.instagram.com/ritwik_sachdeva_official/" target="_blank" rel="noopener noreferrer"
         class="topbar-link">Instagram: @ritwik_sachdeva_official</a>
-      <a href="contact" class="btn btn-primary" style="margin-top:6px;">Book a Consultation</a>
+      <a href="<?= $siteBase ?>contact-us/" class="btn btn-primary" style="margin-top:6px;">Book a Consultation</a>
     </div>
   </div>
 
@@ -185,13 +187,13 @@ $currentPage = isset($_SERVER['SCRIPT_NAME']) ? basename($_SERVER['SCRIPT_NAME']
     <div class="header-topbar">
       <div class="header-topbar-inner">
         <div class="topbar-contacts">
-          <a href="tel:8178501096" class="topbar-link" aria-label="Call Ritwik Sachdeva at 8178501096">
+          <a href="tel:+918178501096" class="topbar-link" aria-label="Call Ritwik Sachdeva at +91 8178501096">
             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
               stroke-linejoin="round" aria-hidden="true">
               <path
                 d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z" />
             </svg>
-            <span>8178501096</span>
+            <span>+91 8178501096</span>
           </a>
           <a href="https://www.instagram.com/ritwik_sachdeva_official/" target="_blank" rel="noopener noreferrer"
             class="topbar-link" aria-label="Instagram profile ritwik_sachdeva_official">
@@ -224,9 +226,9 @@ $currentPage = isset($_SERVER['SCRIPT_NAME']) ? basename($_SERVER['SCRIPT_NAME']
 
       <nav class="nav-desktop" aria-label="Primary Navigation">
         <div class="nav-item"><a href="./" class="nav-link" data-page="index.php">Home</a></div>
-        <div class="nav-item"><a href="about" class="nav-link" data-page="about.php">About</a></div>
+        <div class="nav-item"><a href="<?= $siteBase ?>about-us/" class="nav-link" data-page="about.php">About</a></div>
         <div class="nav-item has-dropdown">
-          <a href="services" class="nav-link" data-page="services.php" aria-haspopup="true">
+          <a href="<?= $siteBase ?>services/" class="nav-link" data-page="services.php" aria-haspopup="true">
             Services
             <svg class="nav-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
               aria-hidden="true">
@@ -234,27 +236,27 @@ $currentPage = isset($_SERVER['SCRIPT_NAME']) ? basename($_SERVER['SCRIPT_NAME']
             </svg>
           </a>
           <div class="dropdown-menu dropdown-menu-wide" role="menu">
-            <a href="service/e-commerce-management-services-in-delhi" class="dropdown-link" role="menuitem">E-Commerce</a>
-            <a href="service/freelance-graphic-designer-in-delhi" class="dropdown-link" role="menuitem">Graphic Designer</a>
-            <a href="service/performance-marketing-consultant-in-delhi" class="dropdown-link" role="menuitem">Performance Marketing Consultant in Delhi</a>
-            <a href="service/ppc-expert-in-delhi" class="dropdown-link" role="menuitem">PPC Expert in Delhi</a>
-            <a href="service/product-shoot-services-in-delhi" class="dropdown-link" role="menuitem">Product Shoot Service in Delhi</a>
-            <a href="service/seo-expert-in-delhi" class="dropdown-link" role="menuitem">SEO Expert in Delhi</a>
-            <a href="service/smo-services-in-delhi" class="dropdown-link" role="menuitem">SMO Service in Delhi</a>
-            <a href="service/social-media-marketing-consultant-in-delhi" class="dropdown-link" role="menuitem">Social Media Marketing Agency in Delhi</a>
-            <a href="service/video-editing-services-in-delhi" class="dropdown-link" role="menuitem">Video Editing Service in Delhi</a>
-            <a href="service/best-digital-marketing-consultant" class="dropdown-link" role="menuitem">Best Marketing Consultant</a>
-            <a href="service/website-designer-in-delhi" class="dropdown-link" role="menuitem">Website Designer in Delhi</a>
+            <a href="<?= $siteBase ?>e-commerce-management-services-in-delhi/" class="dropdown-link" role="menuitem">E-Commerce</a>
+            <a href="<?= $siteBase ?>freelance-graphic-designer-in-delhi/" class="dropdown-link" role="menuitem">Graphic Designer</a>
+            <a href="<?= $siteBase ?>performance-marketing-consultant-in-delhi/" class="dropdown-link" role="menuitem">Performance Marketing Consultant in Delhi</a>
+            <a href="<?= $siteBase ?>ppc-expert-in-delhi/" class="dropdown-link" role="menuitem">PPC Expert in Delhi</a>
+            <a href="<?= $siteBase ?>product-shoot-services-in-delhi/" class="dropdown-link" role="menuitem">Product Shoot Service in Delhi</a>
+            <a href="<?= $siteBase ?>seo-expert-in-delhi/" class="dropdown-link" role="menuitem">SEO Expert in Delhi</a>
+            <a href="<?= $siteBase ?>smo-services-in-delhi/" class="dropdown-link" role="menuitem">SMO Service in Delhi</a>
+            <a href="<?= $siteBase ?>social-media-marketing-consultant-in-delhi/" class="dropdown-link" role="menuitem">Social Media Marketing Agency in Delhi</a>
+            <a href="<?= $siteBase ?>video-editing-services-in-delhi/" class="dropdown-link" role="menuitem">Video Editing Service in Delhi</a>
+            <a href="<?= $siteBase ?>best-digital-marketing-consultant/" class="dropdown-link" role="menuitem">Best Marketing Consultant</a>
+            <a href="<?= $siteBase ?>website-designer-in-delhi/" class="dropdown-link" role="menuitem">Website Designer in Delhi</a>
           </div>
         </div>
         <div class="nav-item"><a href="blogs" class="nav-link active" data-page="blogs.php">Blogs</a></div>
         <div class="nav-item"><a href="case-studies" class="nav-link" data-page="case-studies.php">Case Studies</a></div>
-        <div class="nav-item"><a href="contact" class="nav-link" data-page="contact.php">Contact</a></div>
+        <div class="nav-item"><a href="<?= $siteBase ?>contact-us/" class="nav-link" data-page="contact.php">Contact</a></div>
       </nav>
 
       <div class="header-actions">
         <div class="header-cta">
-          <a href="contact" class="btn btn-primary btn-sm">Let's Talk</a>
+          <a href="<?= $siteBase ?>contact-us/" class="btn btn-primary btn-sm">Let's Talk</a>
         </div>
         <button type="button" id="mobile-menu-toggle" class="mobile-toggle" aria-label="Open menu" aria-expanded="false"
           aria-controls="mobile-nav-drawer">
@@ -267,10 +269,10 @@ $currentPage = isset($_SERVER['SCRIPT_NAME']) ? basename($_SERVER['SCRIPT_NAME']
   <!-- Mobile Drawer -->
   <div id="mobile-nav-drawer" class="mobile-nav-drawer" aria-hidden="true">
     <div class="mobile-nav-item"><a href="./" class="mobile-nav-link" data-page="index.php">Home</a></div>
-    <div class="mobile-nav-item"><a href="about" class="mobile-nav-link" data-page="about.php">About</a></div>
+    <div class="mobile-nav-item"><a href="<?= $siteBase ?>about-us/" class="mobile-nav-link" data-page="about.php">About</a></div>
     <div class="mobile-nav-item">
       <div class="mobile-nav-row">
-        <a href="services" class="mobile-nav-link" data-page="services.php">Services</a>
+        <a href="<?= $siteBase ?>services/" class="mobile-nav-link" data-page="services.php">Services</a>
         <button type="button" class="mobile-dropdown-btn" aria-expanded="false" aria-controls="mobile-services-sub"
           aria-label="Toggle services list">
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
@@ -279,27 +281,27 @@ $currentPage = isset($_SERVER['SCRIPT_NAME']) ? basename($_SERVER['SCRIPT_NAME']
         </button>
       </div>
       <div id="mobile-services-sub" class="mobile-submenu">
-        <a href="service/e-commerce-management-services-in-delhi">E-Commerce</a>
-        <a href="service/freelance-graphic-designer-in-delhi">Graphic Designer</a>
-        <a href="service/performance-marketing-consultant-in-delhi">Performance Marketing Consultant in Delhi</a>
-        <a href="service/ppc-expert-in-delhi">PPC Expert in Delhi</a>
-        <a href="service/product-shoot-services-in-delhi">Product Shoot Service in Delhi</a>
-        <a href="service/seo-expert-in-delhi">SEO Expert in Delhi</a>
-        <a href="service/smo-services-in-delhi">SMO Service in Delhi</a>
-        <a href="service/social-media-marketing-consultant-in-delhi">Social Media Marketing Agency in Delhi</a>
-        <a href="service/video-editing-services-in-delhi">Video Editing Service in Delhi</a>
-        <a href="service/best-digital-marketing-consultant">Best Marketing Consultant</a>
-        <a href="service/website-designer-in-delhi">Website Designer in Delhi</a>
+        <a href="<?= $siteBase ?>e-commerce-management-services-in-delhi/">E-Commerce</a>
+        <a href="<?= $siteBase ?>freelance-graphic-designer-in-delhi/">Graphic Designer</a>
+        <a href="<?= $siteBase ?>performance-marketing-consultant-in-delhi/">Performance Marketing Consultant in Delhi</a>
+        <a href="<?= $siteBase ?>ppc-expert-in-delhi/">PPC Expert in Delhi</a>
+        <a href="<?= $siteBase ?>product-shoot-services-in-delhi/">Product Shoot Service in Delhi</a>
+        <a href="<?= $siteBase ?>seo-expert-in-delhi/">SEO Expert in Delhi</a>
+        <a href="<?= $siteBase ?>smo-services-in-delhi/">SMO Service in Delhi</a>
+        <a href="<?= $siteBase ?>social-media-marketing-consultant-in-delhi/">Social Media Marketing Agency in Delhi</a>
+        <a href="<?= $siteBase ?>video-editing-services-in-delhi/">Video Editing Service in Delhi</a>
+        <a href="<?= $siteBase ?>best-digital-marketing-consultant/">Best Marketing Consultant</a>
+        <a href="<?= $siteBase ?>website-designer-in-delhi/">Website Designer in Delhi</a>
       </div>
     </div>
     <div class="mobile-nav-item"><a href="blogs" class="mobile-nav-link active" data-page="blogs.php">Blogs</a></div>
     <div class="mobile-nav-item"><a href="case-studies" class="mobile-nav-link" data-page="case-studies.php">Case Studies</a></div>
-    <div class="mobile-nav-item"><a href="contact" class="mobile-nav-link" data-page="contact.php">Contact</a></div>
+    <div class="mobile-nav-item"><a href="<?= $siteBase ?>contact-us/" class="mobile-nav-link" data-page="contact.php">Contact</a></div>
     <div class="mobile-contact-box">
-      <a href="tel:8178501096" class="topbar-link">Phone: 8178501096</a>
+      <a href="tel:+918178501096" class="topbar-link">Phone: +91 8178501096</a>
       <a href="https://www.instagram.com/ritwik_sachdeva_official/" target="_blank" rel="noopener noreferrer"
         class="topbar-link">Instagram: @ritwik_sachdeva_official</a>
-      <a href="contact" class="btn btn-primary" style="margin-top:6px;">Book a Consultation</a>
+      <a href="<?= $siteBase ?>contact-us/" class="btn btn-primary" style="margin-top:6px;">Book a Consultation</a>
     </div>
   </div>
 
@@ -311,13 +313,13 @@ $currentPage = isset($_SERVER['SCRIPT_NAME']) ? basename($_SERVER['SCRIPT_NAME']
 
       <div class="header-topbar-inner">
         <div class="topbar-contacts">
-          <a href="tel:8178501096" class="topbar-link" aria-label="Call Ritwik Sachdeva at 8178501096">
+          <a href="tel:+918178501096" class="topbar-link" aria-label="Call Ritwik Sachdeva at +91 8178501096">
             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
               stroke-linejoin="round" aria-hidden="true">
               <path
                 d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z" />
             </svg>
-            <span>8178501096</span>
+            <span>+91 8178501096</span>
           </a>
           <a href="https://www.instagram.com/ritwik_sachdeva_official/" target="_blank" rel="noopener noreferrer"
             class="topbar-link" aria-label="Instagram profile ritwik_sachdeva_official">
@@ -351,9 +353,9 @@ $currentPage = isset($_SERVER['SCRIPT_NAME']) ? basename($_SERVER['SCRIPT_NAME']
 
       <nav class="nav-desktop" aria-label="Primary Navigation">
         <div class="nav-item"><a href="./" class="nav-link" data-page="index.php">Home</a></div>
-        <div class="nav-item"><a href="about" class="nav-link" data-page="about.php">About</a></div>
+        <div class="nav-item"><a href="<?= $siteBase ?>about-us/" class="nav-link" data-page="about.php">About</a></div>
         <div class="nav-item has-dropdown">
-          <a href="services" class="nav-link active" data-page="services.php" aria-haspopup="true">
+          <a href="<?= $siteBase ?>services/" class="nav-link active" data-page="services.php" aria-haspopup="true">
             Services
             <svg class="nav-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
               aria-hidden="true">
@@ -361,27 +363,27 @@ $currentPage = isset($_SERVER['SCRIPT_NAME']) ? basename($_SERVER['SCRIPT_NAME']
             </svg>
           </a>
           <div class="dropdown-menu dropdown-menu-wide" role="menu">
-            <a href="service/e-commerce-management-services-in-delhi" class="dropdown-link" role="menuitem">E-Commerce</a>
-            <a href="service/freelance-graphic-designer-in-delhi" class="dropdown-link" role="menuitem">Graphic Designer</a>
-            <a href="service/performance-marketing-consultant-in-delhi" class="dropdown-link" role="menuitem">Performance Marketing Consultant in Delhi</a>
-            <a href="service/ppc-expert-in-delhi" class="dropdown-link" role="menuitem">PPC Expert in Delhi</a>
-            <a href="service/product-shoot-services-in-delhi" class="dropdown-link" role="menuitem">Product Shoot Service in Delhi</a>
-            <a href="service/seo-expert-in-delhi" class="dropdown-link" role="menuitem">SEO Expert in Delhi</a>
-            <a href="service/smo-services-in-delhi" class="dropdown-link" role="menuitem">SMO Service in Delhi</a>
-            <a href="service/social-media-marketing-consultant-in-delhi" class="dropdown-link" role="menuitem">Social Media Marketing Agency in Delhi</a>
-            <a href="service/video-editing-services-in-delhi" class="dropdown-link" role="menuitem">Video Editing Service in Delhi</a>
-            <a href="service/best-digital-marketing-consultant" class="dropdown-link" role="menuitem">Best Marketing Consultant</a>
-            <a href="service/website-designer-in-delhi" class="dropdown-link" role="menuitem">Website Designer in Delhi</a>
+            <a href="<?= $siteBase ?>e-commerce-management-services-in-delhi/" class="dropdown-link" role="menuitem">E-Commerce</a>
+            <a href="<?= $siteBase ?>freelance-graphic-designer-in-delhi/" class="dropdown-link" role="menuitem">Graphic Designer</a>
+            <a href="<?= $siteBase ?>performance-marketing-consultant-in-delhi/" class="dropdown-link" role="menuitem">Performance Marketing Consultant in Delhi</a>
+            <a href="<?= $siteBase ?>ppc-expert-in-delhi/" class="dropdown-link" role="menuitem">PPC Expert in Delhi</a>
+            <a href="<?= $siteBase ?>product-shoot-services-in-delhi/" class="dropdown-link" role="menuitem">Product Shoot Service in Delhi</a>
+            <a href="<?= $siteBase ?>seo-expert-in-delhi/" class="dropdown-link" role="menuitem">SEO Expert in Delhi</a>
+            <a href="<?= $siteBase ?>smo-services-in-delhi/" class="dropdown-link" role="menuitem">SMO Service in Delhi</a>
+            <a href="<?= $siteBase ?>social-media-marketing-consultant-in-delhi/" class="dropdown-link" role="menuitem">Social Media Marketing Agency in Delhi</a>
+            <a href="<?= $siteBase ?>video-editing-services-in-delhi/" class="dropdown-link" role="menuitem">Video Editing Service in Delhi</a>
+            <a href="<?= $siteBase ?>best-digital-marketing-consultant/" class="dropdown-link" role="menuitem">Best Marketing Consultant</a>
+            <a href="<?= $siteBase ?>website-designer-in-delhi/" class="dropdown-link" role="menuitem">Website Designer in Delhi</a>
           </div>
         </div>
         <div class="nav-item"><a href="blogs" class="nav-link" data-page="blogs.php">Blogs</a></div>
         <div class="nav-item"><a href="case-studies" class="nav-link" data-page="case-studies.php">Case Studies</a></div>
-        <div class="nav-item"><a href="contact" class="nav-link" data-page="contact.php">Contact</a></div>
+        <div class="nav-item"><a href="<?= $siteBase ?>contact-us/" class="nav-link" data-page="contact.php">Contact</a></div>
       </nav>
 
       <div class="header-actions">
         <div class="header-cta">
-          <a href="contact" class="btn btn-primary btn-sm">Let's Talk</a>
+          <a href="<?= $siteBase ?>contact-us/" class="btn btn-primary btn-sm">Let's Talk</a>
         </div>
         <button type="button" id="mobile-menu-toggle" class="mobile-toggle" aria-label="Open menu" aria-expanded="false"
           aria-controls="mobile-nav-drawer">
@@ -394,10 +396,10 @@ $currentPage = isset($_SERVER['SCRIPT_NAME']) ? basename($_SERVER['SCRIPT_NAME']
   <!-- Mobile Drawer -->
   <div id="mobile-nav-drawer" class="mobile-nav-drawer" aria-hidden="true">
     <div class="mobile-nav-item"><a href="./" class="mobile-nav-link" data-page="index.php">Home</a></div>
-    <div class="mobile-nav-item"><a href="about" class="mobile-nav-link" data-page="about.php">About</a></div>
+    <div class="mobile-nav-item"><a href="<?= $siteBase ?>about-us/" class="mobile-nav-link" data-page="about.php">About</a></div>
     <div class="mobile-nav-item">
       <div class="mobile-nav-row">
-        <a href="services" class="mobile-nav-link active" data-page="services.php">Services</a>
+        <a href="<?= $siteBase ?>services/" class="mobile-nav-link active" data-page="services.php">Services</a>
         <button type="button" class="mobile-dropdown-btn" aria-expanded="false" aria-controls="mobile-services-sub"
           aria-label="Toggle services list">
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
@@ -406,28 +408,28 @@ $currentPage = isset($_SERVER['SCRIPT_NAME']) ? basename($_SERVER['SCRIPT_NAME']
         </button>
       </div>
       <div id="mobile-services-sub" class="mobile-submenu">
-        <a href="service/e-commerce-management-services-in-delhi">E-Commerce</a>
-        <a href="service/freelance-graphic-designer-in-delhi">Graphic Designer</a>
-        <a href="service/performance-marketing-consultant-in-delhi">Performance Marketing Consultant in Delhi</a>
-        <a href="service/ppc-expert-in-delhi">PPC Expert in Delhi</a>
-        <a href="service/product-shoot-services-in-delhi">Product Shoot Service in Delhi</a>
-        <a href="service/seo-expert-in-delhi">SEO Expert in Delhi</a>
-        <a href="service/smo-services-in-delhi">SMO Service in Delhi</a>
-        <a href="service/social-media-marketing-consultant-in-delhi">Social Media Marketing Agency in Delhi</a>
-        <a href="service/video-editing-services-in-delhi">Video Editing Service in Delhi</a>
-        <a href="service/best-digital-marketing-consultant">Best Marketing Consultant</a>
-        <a href="service/website-designer-in-delhi">Website Designer in Delhi</a>
+        <a href="<?= $siteBase ?>e-commerce-management-services-in-delhi/">E-Commerce</a>
+        <a href="<?= $siteBase ?>freelance-graphic-designer-in-delhi/">Graphic Designer</a>
+        <a href="<?= $siteBase ?>performance-marketing-consultant-in-delhi/">Performance Marketing Consultant in Delhi</a>
+        <a href="<?= $siteBase ?>ppc-expert-in-delhi/">PPC Expert in Delhi</a>
+        <a href="<?= $siteBase ?>product-shoot-services-in-delhi/">Product Shoot Service in Delhi</a>
+        <a href="<?= $siteBase ?>seo-expert-in-delhi/">SEO Expert in Delhi</a>
+        <a href="<?= $siteBase ?>smo-services-in-delhi/">SMO Service in Delhi</a>
+        <a href="<?= $siteBase ?>social-media-marketing-consultant-in-delhi/">Social Media Marketing Agency in Delhi</a>
+        <a href="<?= $siteBase ?>video-editing-services-in-delhi/">Video Editing Service in Delhi</a>
+        <a href="<?= $siteBase ?>best-digital-marketing-consultant/">Best Marketing Consultant</a>
+        <a href="<?= $siteBase ?>website-designer-in-delhi/">Website Designer in Delhi</a>
       </div>
     </div>
     <div class="mobile-nav-item"><a href="blogs" class="mobile-nav-link" data-page="blogs.php">Blogs</a></div>
     <div class="mobile-nav-item"><a href="case-studies" class="mobile-nav-link" data-page="case-studies.php">Case Studies</a></div>
-    <div class="mobile-nav-item"><a href="contact" class="mobile-nav-link" data-page="contact.php">Contact</a>
+    <div class="mobile-nav-item"><a href="<?= $siteBase ?>contact-us/" class="mobile-nav-link" data-page="contact.php">Contact</a>
     </div>
     <div class="mobile-contact-box">
-      <a href="tel:8178501096" class="topbar-link">Phone: 8178501096</a>
+      <a href="tel:+918178501096" class="topbar-link">Phone: +91 8178501096</a>
       <a href="https://www.instagram.com/ritwik_sachdeva_official/" target="_blank" rel="noopener noreferrer"
         class="topbar-link">Instagram: @ritwik_sachdeva_official</a>
-      <a href="contact" class="btn btn-primary" style="margin-top:6px;">Book a Consultation</a>
+      <a href="<?= $siteBase ?>contact-us/" class="btn btn-primary" style="margin-top:6px;">Book a Consultation</a>
     </div>
   </div>
   
@@ -437,13 +439,13 @@ $currentPage = isset($_SERVER['SCRIPT_NAME']) ? basename($_SERVER['SCRIPT_NAME']
     <div class="header-topbar">
       <div class="header-topbar-inner">
         <div class="topbar-contacts">
-          <a href="tel:8178501096" class="topbar-link" aria-label="Call Ritwik Sachdeva at 8178501096">
+          <a href="tel:+918178501096" class="topbar-link" aria-label="Call Ritwik Sachdeva at +91 8178501096">
             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
               stroke-linejoin="round" aria-hidden="true">
               <path
                 d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z" />
             </svg>
-            <span>8178501096</span>
+            <span>+91 8178501096</span>
           </a>
           <a href="https://www.instagram.com/ritwik_sachdeva_official/" target="_blank" rel="noopener noreferrer"
             class="topbar-link" aria-label="Instagram profile ritwik_sachdeva_official">
@@ -476,9 +478,9 @@ $currentPage = isset($_SERVER['SCRIPT_NAME']) ? basename($_SERVER['SCRIPT_NAME']
 
       <nav class="nav-desktop" aria-label="Primary Navigation">
         <div class="nav-item"><a href="./" class="nav-link" data-page="index.php">Home</a></div>
-        <div class="nav-item"><a href="about" class="nav-link" data-page="about.php">About</a></div>
+        <div class="nav-item"><a href="<?= $siteBase ?>about-us/" class="nav-link" data-page="about.php">About</a></div>
         <div class="nav-item has-dropdown">
-          <a href="services" class="nav-link" data-page="services.php" aria-haspopup="true">
+          <a href="<?= $siteBase ?>services/" class="nav-link" data-page="services.php" aria-haspopup="true">
             Services
             <svg class="nav-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
               aria-hidden="true">
@@ -486,27 +488,27 @@ $currentPage = isset($_SERVER['SCRIPT_NAME']) ? basename($_SERVER['SCRIPT_NAME']
             </svg>
           </a>
           <div class="dropdown-menu dropdown-menu-wide" role="menu">
-            <a href="service/e-commerce-management-services-in-delhi" class="dropdown-link" role="menuitem">E-Commerce</a>
-            <a href="service/freelance-graphic-designer-in-delhi" class="dropdown-link" role="menuitem">Graphic Designer</a>
-            <a href="service/performance-marketing-consultant-in-delhi" class="dropdown-link" role="menuitem">Performance Marketing Consultant in Delhi</a>
-            <a href="service/ppc-expert-in-delhi" class="dropdown-link" role="menuitem">PPC Expert in Delhi</a>
-            <a href="service/product-shoot-services-in-delhi" class="dropdown-link" role="menuitem">Product Shoot Service in Delhi</a>
-            <a href="service/seo-expert-in-delhi" class="dropdown-link" role="menuitem">SEO Expert in Delhi</a>
-            <a href="service/smo-services-in-delhi" class="dropdown-link" role="menuitem">SMO Service in Delhi</a>
-            <a href="service/social-media-marketing-consultant-in-delhi" class="dropdown-link" role="menuitem">Social Media Marketing Agency in Delhi</a>
-            <a href="service/video-editing-services-in-delhi" class="dropdown-link" role="menuitem">Video Editing Service in Delhi</a>
-            <a href="service/best-digital-marketing-consultant" class="dropdown-link" role="menuitem">Best Marketing Consultant</a>
-            <a href="service/website-designer-in-delhi" class="dropdown-link" role="menuitem">Website Designer in Delhi</a>
+            <a href="<?= $siteBase ?>e-commerce-management-services-in-delhi/" class="dropdown-link" role="menuitem">E-Commerce</a>
+            <a href="<?= $siteBase ?>freelance-graphic-designer-in-delhi/" class="dropdown-link" role="menuitem">Graphic Designer</a>
+            <a href="<?= $siteBase ?>performance-marketing-consultant-in-delhi/" class="dropdown-link" role="menuitem">Performance Marketing Consultant in Delhi</a>
+            <a href="<?= $siteBase ?>ppc-expert-in-delhi/" class="dropdown-link" role="menuitem">PPC Expert in Delhi</a>
+            <a href="<?= $siteBase ?>product-shoot-services-in-delhi/" class="dropdown-link" role="menuitem">Product Shoot Service in Delhi</a>
+            <a href="<?= $siteBase ?>seo-expert-in-delhi/" class="dropdown-link" role="menuitem">SEO Expert in Delhi</a>
+            <a href="<?= $siteBase ?>smo-services-in-delhi/" class="dropdown-link" role="menuitem">SMO Service in Delhi</a>
+            <a href="<?= $siteBase ?>social-media-marketing-consultant-in-delhi/" class="dropdown-link" role="menuitem">Social Media Marketing Agency in Delhi</a>
+            <a href="<?= $siteBase ?>video-editing-services-in-delhi/" class="dropdown-link" role="menuitem">Video Editing Service in Delhi</a>
+            <a href="<?= $siteBase ?>best-digital-marketing-consultant/" class="dropdown-link" role="menuitem">Best Marketing Consultant</a>
+            <a href="<?= $siteBase ?>website-designer-in-delhi/" class="dropdown-link" role="menuitem">Website Designer in Delhi</a>
           </div>
         </div>
         <div class="nav-item"><a href="blogs" class="nav-link" data-page="blogs.php">Blogs</a></div>
         <div class="nav-item"><a href="case-studies" class="nav-link active" data-page="case-studies.php">Case Studies</a></div>
-        <div class="nav-item"><a href="contact" class="nav-link" data-page="contact.php">Contact</a></div>
+        <div class="nav-item"><a href="<?= $siteBase ?>contact-us/" class="nav-link" data-page="contact.php">Contact</a></div>
       </nav>
 
       <div class="header-actions">
         <div class="header-cta">
-          <a href="contact" class="btn btn-primary btn-sm">Let's Talk</a>
+          <a href="<?= $siteBase ?>contact-us/" class="btn btn-primary btn-sm">Let's Talk</a>
         </div>
         <button type="button" id="mobile-menu-toggle" class="mobile-toggle" aria-label="Open menu" aria-expanded="false"
           aria-controls="mobile-nav-drawer">
@@ -519,10 +521,10 @@ $currentPage = isset($_SERVER['SCRIPT_NAME']) ? basename($_SERVER['SCRIPT_NAME']
   <!-- Mobile Drawer -->
   <div id="mobile-nav-drawer" class="mobile-nav-drawer" aria-hidden="true">
     <div class="mobile-nav-item"><a href="./" class="mobile-nav-link" data-page="index.php">Home</a></div>
-    <div class="mobile-nav-item"><a href="about" class="mobile-nav-link" data-page="about.php">About</a></div>
+    <div class="mobile-nav-item"><a href="<?= $siteBase ?>about-us/" class="mobile-nav-link" data-page="about.php">About</a></div>
     <div class="mobile-nav-item">
       <div class="mobile-nav-row">
-        <a href="services" class="mobile-nav-link" data-page="services.php">Services</a>
+        <a href="<?= $siteBase ?>services/" class="mobile-nav-link" data-page="services.php">Services</a>
         <button type="button" class="mobile-dropdown-btn" aria-expanded="false" aria-controls="mobile-services-sub"
           aria-label="Toggle services list">
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
@@ -531,27 +533,27 @@ $currentPage = isset($_SERVER['SCRIPT_NAME']) ? basename($_SERVER['SCRIPT_NAME']
         </button>
       </div>
       <div id="mobile-services-sub" class="mobile-submenu">
-        <a href="service/e-commerce-management-services-in-delhi">E-Commerce</a>
-        <a href="service/freelance-graphic-designer-in-delhi">Graphic Designer</a>
-        <a href="service/performance-marketing-consultant-in-delhi">Performance Marketing Consultant in Delhi</a>
-        <a href="service/ppc-expert-in-delhi">PPC Expert in Delhi</a>
-        <a href="service/product-shoot-services-in-delhi">Product Shoot Service in Delhi</a>
-        <a href="service/seo-expert-in-delhi">SEO Expert in Delhi</a>
-        <a href="service/smo-services-in-delhi">SMO Service in Delhi</a>
-        <a href="service/social-media-marketing-consultant-in-delhi">Social Media Marketing Agency in Delhi</a>
-        <a href="service/video-editing-services-in-delhi">Video Editing Service in Delhi</a>
-        <a href="service/best-digital-marketing-consultant">Best Marketing Consultant</a>
-        <a href="service/website-designer-in-delhi">Website Designer in Delhi</a>
+        <a href="<?= $siteBase ?>e-commerce-management-services-in-delhi/">E-Commerce</a>
+        <a href="<?= $siteBase ?>freelance-graphic-designer-in-delhi/">Graphic Designer</a>
+        <a href="<?= $siteBase ?>performance-marketing-consultant-in-delhi/">Performance Marketing Consultant in Delhi</a>
+        <a href="<?= $siteBase ?>ppc-expert-in-delhi/">PPC Expert in Delhi</a>
+        <a href="<?= $siteBase ?>product-shoot-services-in-delhi/">Product Shoot Service in Delhi</a>
+        <a href="<?= $siteBase ?>seo-expert-in-delhi/">SEO Expert in Delhi</a>
+        <a href="<?= $siteBase ?>smo-services-in-delhi/">SMO Service in Delhi</a>
+        <a href="<?= $siteBase ?>social-media-marketing-consultant-in-delhi/">Social Media Marketing Agency in Delhi</a>
+        <a href="<?= $siteBase ?>video-editing-services-in-delhi/">Video Editing Service in Delhi</a>
+        <a href="<?= $siteBase ?>best-digital-marketing-consultant/">Best Marketing Consultant</a>
+        <a href="<?= $siteBase ?>website-designer-in-delhi/">Website Designer in Delhi</a>
       </div>
     </div>
     <div class="mobile-nav-item"><a href="blogs" class="mobile-nav-link" data-page="blogs.php">Blogs</a></div>
     <div class="mobile-nav-item"><a href="case-studies" class="mobile-nav-link active" data-page="case-studies.php">Case Studies</a></div>
-    <div class="mobile-nav-item"><a href="contact" class="mobile-nav-link" data-page="contact.php">Contact</a></div>
+    <div class="mobile-nav-item"><a href="<?= $siteBase ?>contact-us/" class="mobile-nav-link" data-page="contact.php">Contact</a></div>
     <div class="mobile-contact-box">
-      <a href="tel:8178501096" class="topbar-link">Phone: 8178501096</a>
+      <a href="tel:+918178501096" class="topbar-link">Phone: +91 8178501096</a>
       <a href="https://www.instagram.com/ritwik_sachdeva_official/" target="_blank" rel="noopener noreferrer"
         class="topbar-link">Instagram: @ritwik_sachdeva_official</a>
-      <a href="contact" class="btn btn-primary" style="margin-top:6px;">Book a Consultation</a>
+      <a href="<?= $siteBase ?>contact-us/" class="btn btn-primary" style="margin-top:6px;">Book a Consultation</a>
     </div>
   </div>
 
@@ -563,13 +565,13 @@ $currentPage = isset($_SERVER['SCRIPT_NAME']) ? basename($_SERVER['SCRIPT_NAME']
 
       <div class="header-topbar-inner">
         <div class="topbar-contacts">
-          <a href="tel:8178501096" class="topbar-link" aria-label="Call Ritwik Sachdeva at 8178501096">
+          <a href="tel:+918178501096" class="topbar-link" aria-label="Call Ritwik Sachdeva at +91 8178501096">
             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
               stroke-linejoin="round" aria-hidden="true">
               <path
                 d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z" />
             </svg>
-            <span>8178501096</span>
+            <span>+91 8178501096</span>
           </a>
           <a href="https://www.instagram.com/ritwik_sachdeva_official/" target="_blank" rel="noopener noreferrer"
             class="topbar-link" aria-label="Instagram profile ritwik_sachdeva_official">
@@ -603,9 +605,9 @@ $currentPage = isset($_SERVER['SCRIPT_NAME']) ? basename($_SERVER['SCRIPT_NAME']
 
       <nav class="nav-desktop" aria-label="Primary Navigation">
         <div class="nav-item"><a href="./" class="nav-link" data-page="index.php">Home</a></div>
-        <div class="nav-item"><a href="about" class="nav-link" data-page="about.php">About</a></div>
+        <div class="nav-item"><a href="<?= $siteBase ?>about-us/" class="nav-link" data-page="about.php">About</a></div>
         <div class="nav-item has-dropdown">
-          <a href="services" class="nav-link" data-page="services.php" aria-haspopup="true">
+          <a href="<?= $siteBase ?>services/" class="nav-link" data-page="services.php" aria-haspopup="true">
             Services
             <svg class="nav-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
               aria-hidden="true">
@@ -613,27 +615,27 @@ $currentPage = isset($_SERVER['SCRIPT_NAME']) ? basename($_SERVER['SCRIPT_NAME']
             </svg>
           </a>
           <div class="dropdown-menu dropdown-menu-wide" role="menu">
-            <a href="service/e-commerce-management-services-in-delhi" class="dropdown-link" role="menuitem">E-Commerce</a>
-            <a href="service/freelance-graphic-designer-in-delhi" class="dropdown-link" role="menuitem">Graphic Designer</a>
-            <a href="service/performance-marketing-consultant-in-delhi" class="dropdown-link" role="menuitem">Performance Marketing Consultant in Delhi</a>
-            <a href="service/ppc-expert-in-delhi" class="dropdown-link" role="menuitem">PPC Expert in Delhi</a>
-            <a href="service/product-shoot-services-in-delhi" class="dropdown-link" role="menuitem">Product Shoot Service in Delhi</a>
-            <a href="service/seo-expert-in-delhi" class="dropdown-link" role="menuitem">SEO Expert in Delhi</a>
-            <a href="service/smo-services-in-delhi" class="dropdown-link" role="menuitem">SMO Service in Delhi</a>
-            <a href="service/social-media-marketing-consultant-in-delhi" class="dropdown-link" role="menuitem">Social Media Marketing Agency in Delhi</a>
-            <a href="service/video-editing-services-in-delhi" class="dropdown-link" role="menuitem">Video Editing Service in Delhi</a>
-            <a href="service/best-digital-marketing-consultant" class="dropdown-link" role="menuitem">Best Marketing Consultant</a>
-            <a href="service/website-designer-in-delhi" class="dropdown-link" role="menuitem">Website Designer in Delhi</a>
+            <a href="<?= $siteBase ?>e-commerce-management-services-in-delhi/" class="dropdown-link" role="menuitem">E-Commerce</a>
+            <a href="<?= $siteBase ?>freelance-graphic-designer-in-delhi/" class="dropdown-link" role="menuitem">Graphic Designer</a>
+            <a href="<?= $siteBase ?>performance-marketing-consultant-in-delhi/" class="dropdown-link" role="menuitem">Performance Marketing Consultant in Delhi</a>
+            <a href="<?= $siteBase ?>ppc-expert-in-delhi/" class="dropdown-link" role="menuitem">PPC Expert in Delhi</a>
+            <a href="<?= $siteBase ?>product-shoot-services-in-delhi/" class="dropdown-link" role="menuitem">Product Shoot Service in Delhi</a>
+            <a href="<?= $siteBase ?>seo-expert-in-delhi/" class="dropdown-link" role="menuitem">SEO Expert in Delhi</a>
+            <a href="<?= $siteBase ?>smo-services-in-delhi/" class="dropdown-link" role="menuitem">SMO Service in Delhi</a>
+            <a href="<?= $siteBase ?>social-media-marketing-consultant-in-delhi/" class="dropdown-link" role="menuitem">Social Media Marketing Agency in Delhi</a>
+            <a href="<?= $siteBase ?>video-editing-services-in-delhi/" class="dropdown-link" role="menuitem">Video Editing Service in Delhi</a>
+            <a href="<?= $siteBase ?>best-digital-marketing-consultant/" class="dropdown-link" role="menuitem">Best Marketing Consultant</a>
+            <a href="<?= $siteBase ?>website-designer-in-delhi/" class="dropdown-link" role="menuitem">Website Designer in Delhi</a>
           </div>
         </div>
         <div class="nav-item"><a href="blogs" class="nav-link" data-page="blogs.php">Blogs</a></div>
         <div class="nav-item"><a href="case-studies" class="nav-link" data-page="case-studies.php">Case Studies</a></div>
-        <div class="nav-item"><a href="contact" class="nav-link active" data-page="contact.php">Contact</a></div>
+        <div class="nav-item"><a href="<?= $siteBase ?>contact-us/" class="nav-link active" data-page="contact.php">Contact</a></div>
       </nav>
 
       <div class="header-actions">
         <div class="header-cta">
-          <a href="services" class="btn btn-secondary btn-sm">View Services</a>
+          <a href="<?= $siteBase ?>services/" class="btn btn-secondary btn-sm">View Services</a>
         </div>
         <button type="button" id="mobile-menu-toggle" class="mobile-toggle" aria-label="Open menu" aria-expanded="false"
           aria-controls="mobile-nav-drawer">
@@ -646,10 +648,10 @@ $currentPage = isset($_SERVER['SCRIPT_NAME']) ? basename($_SERVER['SCRIPT_NAME']
   <!-- Mobile Drawer -->
   <div id="mobile-nav-drawer" class="mobile-nav-drawer" aria-hidden="true">
     <div class="mobile-nav-item"><a href="./" class="mobile-nav-link" data-page="index.php">Home</a></div>
-    <div class="mobile-nav-item"><a href="about" class="mobile-nav-link" data-page="about.php">About</a></div>
+    <div class="mobile-nav-item"><a href="<?= $siteBase ?>about-us/" class="mobile-nav-link" data-page="about.php">About</a></div>
     <div class="mobile-nav-item">
       <div class="mobile-nav-row">
-        <a href="services" class="mobile-nav-link" data-page="services.php">Services</a>
+        <a href="<?= $siteBase ?>services/" class="mobile-nav-link" data-page="services.php">Services</a>
         <button type="button" class="mobile-dropdown-btn" aria-expanded="false" aria-controls="mobile-services-sub"
           aria-label="Toggle services list">
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
@@ -658,25 +660,25 @@ $currentPage = isset($_SERVER['SCRIPT_NAME']) ? basename($_SERVER['SCRIPT_NAME']
         </button>
       </div>
       <div id="mobile-services-sub" class="mobile-submenu">
-        <a href="service/e-commerce-management-services-in-delhi">E-Commerce</a>
-        <a href="service/freelance-graphic-designer-in-delhi">Graphic Designer</a>
-        <a href="service/performance-marketing-consultant-in-delhi">Performance Marketing Consultant in Delhi</a>
-        <a href="service/ppc-expert-in-delhi">PPC Expert in Delhi</a>
-        <a href="service/product-shoot-services-in-delhi">Product Shoot Service in Delhi</a>
-        <a href="service/seo-expert-in-delhi">SEO Expert in Delhi</a>
-        <a href="service/smo-services-in-delhi">SMO Service in Delhi</a>
-        <a href="service/social-media-marketing-consultant-in-delhi">Social Media Marketing Agency in Delhi</a>
-        <a href="service/video-editing-services-in-delhi">Video Editing Service in Delhi</a>
-        <a href="service/best-digital-marketing-consultant">Best Marketing Consultant</a>
-        <a href="service/website-designer-in-delhi">Website Designer in Delhi</a>
+        <a href="<?= $siteBase ?>e-commerce-management-services-in-delhi/">E-Commerce</a>
+        <a href="<?= $siteBase ?>freelance-graphic-designer-in-delhi/">Graphic Designer</a>
+        <a href="<?= $siteBase ?>performance-marketing-consultant-in-delhi/">Performance Marketing Consultant in Delhi</a>
+        <a href="<?= $siteBase ?>ppc-expert-in-delhi/">PPC Expert in Delhi</a>
+        <a href="<?= $siteBase ?>product-shoot-services-in-delhi/">Product Shoot Service in Delhi</a>
+        <a href="<?= $siteBase ?>seo-expert-in-delhi/">SEO Expert in Delhi</a>
+        <a href="<?= $siteBase ?>smo-services-in-delhi/">SMO Service in Delhi</a>
+        <a href="<?= $siteBase ?>social-media-marketing-consultant-in-delhi/">Social Media Marketing Agency in Delhi</a>
+        <a href="<?= $siteBase ?>video-editing-services-in-delhi/">Video Editing Service in Delhi</a>
+        <a href="<?= $siteBase ?>best-digital-marketing-consultant/">Best Marketing Consultant</a>
+        <a href="<?= $siteBase ?>website-designer-in-delhi/">Website Designer in Delhi</a>
       </div>
     </div>
     <div class="mobile-nav-item"><a href="blogs" class="mobile-nav-link" data-page="blogs.php">Blogs</a></div>
     <div class="mobile-nav-item"><a href="case-studies" class="mobile-nav-link" data-page="case-studies.php">Case Studies</a></div>
-    <div class="mobile-nav-item"><a href="contact" class="mobile-nav-link active"
+    <div class="mobile-nav-item"><a href="<?= $siteBase ?>contact-us/" class="mobile-nav-link active"
         data-page="contact.php">Contact</a></div>
     <div class="mobile-contact-box">
-      <a href="tel:8178501096" class="topbar-link">Phone: 8178501096</a>
+      <a href="tel:+918178501096" class="topbar-link">Phone: +91 8178501096</a>
       <a href="https://www.instagram.com/ritwik_sachdeva_official/" target="_blank" rel="noopener noreferrer"
         class="topbar-link">Instagram: @ritwik_sachdeva_official</a>
     </div>
@@ -690,13 +692,13 @@ $currentPage = isset($_SERVER['SCRIPT_NAME']) ? basename($_SERVER['SCRIPT_NAME']
       <div class="header-topbar-inner">
 
         <div class="topbar-contacts">
-          <a href="tel:8178501096" class="topbar-link" aria-label="Call Ritwik Sachdeva at 8178501096">
+          <a href="tel:+918178501096" class="topbar-link" aria-label="Call Ritwik Sachdeva at +91 8178501096">
             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
               stroke-linejoin="round" aria-hidden="true">
               <path
                 d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z" />
             </svg>
-            <span>8178501096</span>
+            <span>+91 8178501096</span>
           </a>
           <a href="https://www.instagram.com/ritwik_sachdeva_official/" target="_blank" rel="noopener noreferrer"
             class="topbar-link" aria-label="Instagram profile ritwik_sachdeva_official">
@@ -733,10 +735,10 @@ $currentPage = isset($_SERVER['SCRIPT_NAME']) ? basename($_SERVER['SCRIPT_NAME']
           <a href="./" class="nav-link active" data-page="index.php">Home</a>
         </div>
         <div class="nav-item">
-          <a href="about" class="nav-link" data-page="about.php">About</a>
+          <a href="<?= $siteBase ?>about-us/" class="nav-link" data-page="about.php">About</a>
         </div>
         <div class="nav-item has-dropdown">
-          <a href="services" class="nav-link" data-page="services.php" aria-haspopup="true">
+          <a href="<?= $siteBase ?>services/" class="nav-link" data-page="services.php" aria-haspopup="true">
             Services
             <svg class="nav-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
               aria-hidden="true">
@@ -744,29 +746,29 @@ $currentPage = isset($_SERVER['SCRIPT_NAME']) ? basename($_SERVER['SCRIPT_NAME']
             </svg>
           </a>
           <div class="dropdown-menu dropdown-menu-wide" role="menu">
-            <a href="service/e-commerce-management-services-in-delhi" class="dropdown-link" role="menuitem">E-Commerce</a>
-            <a href="service/freelance-graphic-designer-in-delhi" class="dropdown-link" role="menuitem">Graphic Designer</a>
-            <a href="service/performance-marketing-consultant-in-delhi" class="dropdown-link" role="menuitem">Performance Marketing Consultant in Delhi</a>
-            <a href="service/ppc-expert-in-delhi" class="dropdown-link" role="menuitem">PPC Expert in Delhi</a>
-            <a href="service/product-shoot-services-in-delhi" class="dropdown-link" role="menuitem">Product Shoot Service in Delhi</a>
-            <a href="service/seo-expert-in-delhi" class="dropdown-link" role="menuitem">SEO Expert in Delhi</a>
-            <a href="service/smo-services-in-delhi" class="dropdown-link" role="menuitem">SMO Service in Delhi</a>
-            <a href="service/social-media-marketing-consultant-in-delhi" class="dropdown-link" role="menuitem">Social Media Marketing Agency in Delhi</a>
-            <a href="service/video-editing-services-in-delhi" class="dropdown-link" role="menuitem">Video Editing Service in Delhi</a>
-            <a href="service/best-digital-marketing-consultant" class="dropdown-link" role="menuitem">Best Marketing Consultant</a>
-            <a href="service/website-designer-in-delhi" class="dropdown-link" role="menuitem">Website Designer in Delhi</a>
+            <a href="<?= $siteBase ?>e-commerce-management-services-in-delhi/" class="dropdown-link" role="menuitem">E-Commerce</a>
+            <a href="<?= $siteBase ?>freelance-graphic-designer-in-delhi/" class="dropdown-link" role="menuitem">Graphic Designer</a>
+            <a href="<?= $siteBase ?>performance-marketing-consultant-in-delhi/" class="dropdown-link" role="menuitem">Performance Marketing Consultant in Delhi</a>
+            <a href="<?= $siteBase ?>ppc-expert-in-delhi/" class="dropdown-link" role="menuitem">PPC Expert in Delhi</a>
+            <a href="<?= $siteBase ?>product-shoot-services-in-delhi/" class="dropdown-link" role="menuitem">Product Shoot Service in Delhi</a>
+            <a href="<?= $siteBase ?>seo-expert-in-delhi/" class="dropdown-link" role="menuitem">SEO Expert in Delhi</a>
+            <a href="<?= $siteBase ?>smo-services-in-delhi/" class="dropdown-link" role="menuitem">SMO Service in Delhi</a>
+            <a href="<?= $siteBase ?>social-media-marketing-consultant-in-delhi/" class="dropdown-link" role="menuitem">Social Media Marketing Agency in Delhi</a>
+            <a href="<?= $siteBase ?>video-editing-services-in-delhi/" class="dropdown-link" role="menuitem">Video Editing Service in Delhi</a>
+            <a href="<?= $siteBase ?>best-digital-marketing-consultant/" class="dropdown-link" role="menuitem">Best Marketing Consultant</a>
+            <a href="<?= $siteBase ?>website-designer-in-delhi/" class="dropdown-link" role="menuitem">Website Designer in Delhi</a>
           </div>
         </div>
         <div class="nav-item"><a href="blogs" class="nav-link" data-page="blogs.php">Blogs</a></div>
         <div class="nav-item"><a href="case-studies" class="nav-link" data-page="case-studies.php">Case Studies</a></div>
         <div class="nav-item">
-          <a href="contact" class="nav-link" data-page="contact.php">Contact</a>
+          <a href="<?= $siteBase ?>contact-us/" class="nav-link" data-page="contact.php">Contact</a>
         </div>
       </nav>
 
       <div class="header-actions">
         <div class="header-cta">
-          <a href="contact" class="btn btn-primary btn-sm">Let's Talk</a>
+          <a href="<?= $siteBase ?>contact-us/" class="btn btn-primary btn-sm">Let's Talk</a>
         </div>
         <button type="button" id="mobile-menu-toggle" class="mobile-toggle" aria-label="Open menu" aria-expanded="false"
           aria-controls="mobile-nav-drawer">
@@ -782,11 +784,11 @@ $currentPage = isset($_SERVER['SCRIPT_NAME']) ? basename($_SERVER['SCRIPT_NAME']
       <a href="./" class="mobile-nav-link active" data-page="index.php">Home</a>
     </div>
     <div class="mobile-nav-item">
-      <a href="about" class="mobile-nav-link" data-page="about.php">About</a>
+      <a href="<?= $siteBase ?>about-us/" class="mobile-nav-link" data-page="about.php">About</a>
     </div>
     <div class="mobile-nav-item">
       <div class="mobile-nav-row">
-        <a href="services" class="mobile-nav-link" data-page="services.php">Services</a>
+        <a href="<?= $siteBase ?>services/" class="mobile-nav-link" data-page="services.php">Services</a>
         <button type="button" class="mobile-dropdown-btn" aria-expanded="false" aria-controls="mobile-services-sub"
           aria-label="Toggle services list">
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
@@ -795,29 +797,29 @@ $currentPage = isset($_SERVER['SCRIPT_NAME']) ? basename($_SERVER['SCRIPT_NAME']
         </button>
       </div>
       <div id="mobile-services-sub" class="mobile-submenu">
-        <a href="service/e-commerce-management-services-in-delhi">E-Commerce</a>
-        <a href="service/freelance-graphic-designer-in-delhi">Graphic Designer</a>
-        <a href="service/performance-marketing-consultant-in-delhi">Performance Marketing Consultant in Delhi</a>
-        <a href="service/ppc-expert-in-delhi">PPC Expert in Delhi</a>
-        <a href="service/product-shoot-services-in-delhi">Product Shoot Service in Delhi</a>
-        <a href="service/seo-expert-in-delhi">SEO Expert in Delhi</a>
-        <a href="service/smo-services-in-delhi">SMO Service in Delhi</a>
-        <a href="service/social-media-marketing-consultant-in-delhi">Social Media Marketing Agency in Delhi</a>
-        <a href="service/video-editing-services-in-delhi">Video Editing Service in Delhi</a>
-        <a href="service/best-digital-marketing-consultant">Best Marketing Consultant</a>
-        <a href="service/website-designer-in-delhi">Website Designer in Delhi</a>
+        <a href="<?= $siteBase ?>e-commerce-management-services-in-delhi/">E-Commerce</a>
+        <a href="<?= $siteBase ?>freelance-graphic-designer-in-delhi/">Graphic Designer</a>
+        <a href="<?= $siteBase ?>performance-marketing-consultant-in-delhi/">Performance Marketing Consultant in Delhi</a>
+        <a href="<?= $siteBase ?>ppc-expert-in-delhi/">PPC Expert in Delhi</a>
+        <a href="<?= $siteBase ?>product-shoot-services-in-delhi/">Product Shoot Service in Delhi</a>
+        <a href="<?= $siteBase ?>seo-expert-in-delhi/">SEO Expert in Delhi</a>
+        <a href="<?= $siteBase ?>smo-services-in-delhi/">SMO Service in Delhi</a>
+        <a href="<?= $siteBase ?>social-media-marketing-consultant-in-delhi/">Social Media Marketing Agency in Delhi</a>
+        <a href="<?= $siteBase ?>video-editing-services-in-delhi/">Video Editing Service in Delhi</a>
+        <a href="<?= $siteBase ?>best-digital-marketing-consultant/">Best Marketing Consultant</a>
+        <a href="<?= $siteBase ?>website-designer-in-delhi/">Website Designer in Delhi</a>
       </div>
     </div>
     <div class="mobile-nav-item"><a href="blogs" class="mobile-nav-link" data-page="blogs.php">Blogs</a></div>
     <div class="mobile-nav-item"><a href="case-studies" class="mobile-nav-link" data-page="case-studies.php">Case Studies</a></div>
     <div class="mobile-nav-item">
-      <a href="contact" class="mobile-nav-link" data-page="contact.php">Contact</a>
+      <a href="<?= $siteBase ?>contact-us/" class="mobile-nav-link" data-page="contact.php">Contact</a>
     </div>
     <div class="mobile-contact-box">
-      <a href="tel:8178501096" class="topbar-link">Phone: 8178501096</a>
+      <a href="tel:+918178501096" class="topbar-link">Phone: +91 8178501096</a>
       <a href="https://www.instagram.com/ritwik_sachdeva_official/" target="_blank" rel="noopener noreferrer"
         class="topbar-link">Instagram: @ritwik_sachdeva_official</a>
-      <a href="contact" class="btn btn-primary" style="margin-top:6px;">Book a Consultation</a>
+      <a href="<?= $siteBase ?>contact-us/" class="btn btn-primary" style="margin-top:6px;">Book a Consultation</a>
     </div>
   </div>
 
@@ -829,13 +831,13 @@ $currentPage = isset($_SERVER['SCRIPT_NAME']) ? basename($_SERVER['SCRIPT_NAME']
 
       <div class="header-topbar-inner">
         <div class="topbar-contacts">
-          <a href="tel:8178501096" class="topbar-link" aria-label="Call Ritwik Sachdeva at 8178501096">
+          <a href="tel:+918178501096" class="topbar-link" aria-label="Call Ritwik Sachdeva at +91 8178501096">
             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
               stroke-linejoin="round" aria-hidden="true">
               <path
                 d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z" />
             </svg>
-            <span>8178501096</span>
+            <span>+91 8178501096</span>
           </a>
           <a href="https://www.instagram.com/ritwik_sachdeva_official/" target="_blank" rel="noopener noreferrer"
             class="topbar-link" aria-label="Instagram profile ritwik_sachdeva_official">
@@ -869,7 +871,7 @@ $currentPage = isset($_SERVER['SCRIPT_NAME']) ? basename($_SERVER['SCRIPT_NAME']
 
       <nav class="nav-desktop" aria-label="Primary Navigation">
         <div class="nav-item"><a href="./" class="nav-link" data-page="index.php">Home</a></div>
-        <div class="nav-item"><a href="about" class="nav-link" data-page="about.php">About</a></div>
+        <div class="nav-item"><a href="<?= $siteBase ?>about-us/" class="nav-link" data-page="about.php">About</a></div>
         <div class="nav-item has-dropdown">
           <a href="projects" class="nav-link active" data-page="projects.php" aria-haspopup="true">
             Projects
@@ -891,7 +893,7 @@ $currentPage = isset($_SERVER['SCRIPT_NAME']) ? basename($_SERVER['SCRIPT_NAME']
           </div>
         </div>
         <div class="nav-item has-dropdown">
-          <a href="services" class="nav-link" data-page="services.php" aria-haspopup="true">
+          <a href="<?= $siteBase ?>services/" class="nav-link" data-page="services.php" aria-haspopup="true">
             Services
             <svg class="nav-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
               aria-hidden="true">
@@ -899,27 +901,27 @@ $currentPage = isset($_SERVER['SCRIPT_NAME']) ? basename($_SERVER['SCRIPT_NAME']
             </svg>
           </a>
           <div class="dropdown-menu dropdown-menu-wide" role="menu">
-            <a href="service/e-commerce-management-services-in-delhi" class="dropdown-link" role="menuitem">E-Commerce</a>
-            <a href="service/freelance-graphic-designer-in-delhi" class="dropdown-link" role="menuitem">Graphic Designer</a>
-            <a href="service/performance-marketing-consultant-in-delhi" class="dropdown-link" role="menuitem">Performance Marketing Consultant in Delhi</a>
-            <a href="service/ppc-expert-in-delhi" class="dropdown-link" role="menuitem">PPC Expert in Delhi</a>
-            <a href="service/product-shoot-services-in-delhi" class="dropdown-link" role="menuitem">Product Shoot Service in Delhi</a>
-            <a href="service/seo-expert-in-delhi" class="dropdown-link" role="menuitem">SEO Expert in Delhi</a>
-            <a href="service/smo-services-in-delhi" class="dropdown-link" role="menuitem">SMO Service in Delhi</a>
-            <a href="service/social-media-marketing-consultant-in-delhi" class="dropdown-link" role="menuitem">Social Media Marketing Agency in Delhi</a>
-            <a href="service/video-editing-services-in-delhi" class="dropdown-link" role="menuitem">Video Editing Service in Delhi</a>
-            <a href="service/best-digital-marketing-consultant" class="dropdown-link" role="menuitem">Best Marketing Consultant</a>
-            <a href="service/website-designer-in-delhi" class="dropdown-link" role="menuitem">Website Designer in Delhi</a>
+            <a href="<?= $siteBase ?>e-commerce-management-services-in-delhi/" class="dropdown-link" role="menuitem">E-Commerce</a>
+            <a href="<?= $siteBase ?>freelance-graphic-designer-in-delhi/" class="dropdown-link" role="menuitem">Graphic Designer</a>
+            <a href="<?= $siteBase ?>performance-marketing-consultant-in-delhi/" class="dropdown-link" role="menuitem">Performance Marketing Consultant in Delhi</a>
+            <a href="<?= $siteBase ?>ppc-expert-in-delhi/" class="dropdown-link" role="menuitem">PPC Expert in Delhi</a>
+            <a href="<?= $siteBase ?>product-shoot-services-in-delhi/" class="dropdown-link" role="menuitem">Product Shoot Service in Delhi</a>
+            <a href="<?= $siteBase ?>seo-expert-in-delhi/" class="dropdown-link" role="menuitem">SEO Expert in Delhi</a>
+            <a href="<?= $siteBase ?>smo-services-in-delhi/" class="dropdown-link" role="menuitem">SMO Service in Delhi</a>
+            <a href="<?= $siteBase ?>social-media-marketing-consultant-in-delhi/" class="dropdown-link" role="menuitem">Social Media Marketing Agency in Delhi</a>
+            <a href="<?= $siteBase ?>video-editing-services-in-delhi/" class="dropdown-link" role="menuitem">Video Editing Service in Delhi</a>
+            <a href="<?= $siteBase ?>best-digital-marketing-consultant/" class="dropdown-link" role="menuitem">Best Marketing Consultant</a>
+            <a href="<?= $siteBase ?>website-designer-in-delhi/" class="dropdown-link" role="menuitem">Website Designer in Delhi</a>
           </div>
         </div>
         <div class="nav-item"><a href="blogs" class="nav-link" data-page="blogs.php">Blogs</a></div>
         <div class="nav-item"><a href="case-studies" class="nav-link" data-page="case-studies.php">Case Studies</a></div>
-        <div class="nav-item"><a href="contact" class="nav-link" data-page="contact.php">Contact</a></div>
+        <div class="nav-item"><a href="<?= $siteBase ?>contact-us/" class="nav-link" data-page="contact.php">Contact</a></div>
       </nav>
 
       <div class="header-actions">
         <div class="header-cta">
-          <a href="contact" class="btn btn-primary btn-sm">Let's Talk</a>
+          <a href="<?= $siteBase ?>contact-us/" class="btn btn-primary btn-sm">Let's Talk</a>
         </div>
         <button type="button" id="mobile-menu-toggle" class="mobile-toggle" aria-label="Open menu" aria-expanded="false"
           aria-controls="mobile-nav-drawer">
@@ -932,7 +934,7 @@ $currentPage = isset($_SERVER['SCRIPT_NAME']) ? basename($_SERVER['SCRIPT_NAME']
   <!-- Mobile Drawer -->
   <div id="mobile-nav-drawer" class="mobile-nav-drawer" aria-hidden="true">
     <div class="mobile-nav-item"><a href="./" class="mobile-nav-link" data-page="index.php">Home</a></div>
-    <div class="mobile-nav-item"><a href="about" class="mobile-nav-link" data-page="about.php">About</a></div>
+    <div class="mobile-nav-item"><a href="<?= $siteBase ?>about-us/" class="mobile-nav-link" data-page="about.php">About</a></div>
     <div class="mobile-nav-item">
       <div class="mobile-nav-row">
         <a href="projects" class="mobile-nav-link active" data-page="projects.php">Projects</a>
@@ -953,7 +955,7 @@ $currentPage = isset($_SERVER['SCRIPT_NAME']) ? basename($_SERVER['SCRIPT_NAME']
     </div>
     <div class="mobile-nav-item">
       <div class="mobile-nav-row">
-        <a href="services" class="mobile-nav-link" data-page="services.php">Services</a>
+        <a href="<?= $siteBase ?>services/" class="mobile-nav-link" data-page="services.php">Services</a>
         <button type="button" class="mobile-dropdown-btn" aria-expanded="false" aria-controls="mobile-services-sub"
           aria-label="Toggle services list">
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
@@ -962,28 +964,28 @@ $currentPage = isset($_SERVER['SCRIPT_NAME']) ? basename($_SERVER['SCRIPT_NAME']
         </button>
       </div>
       <div id="mobile-services-sub" class="mobile-submenu">
-        <a href="service/e-commerce-management-services-in-delhi">E-Commerce</a>
-        <a href="service/freelance-graphic-designer-in-delhi">Graphic Designer</a>
-        <a href="service/performance-marketing-consultant-in-delhi">Performance Marketing Consultant in Delhi</a>
-        <a href="service/ppc-expert-in-delhi">PPC Expert in Delhi</a>
-        <a href="service/product-shoot-services-in-delhi">Product Shoot Service in Delhi</a>
-        <a href="service/seo-expert-in-delhi">SEO Expert in Delhi</a>
-        <a href="service/smo-services-in-delhi">SMO Service in Delhi</a>
-        <a href="service/social-media-marketing-consultant-in-delhi">Social Media Marketing Agency in Delhi</a>
-        <a href="service/video-editing-services-in-delhi">Video Editing Service in Delhi</a>
-        <a href="service/best-digital-marketing-consultant">Best Marketing Consultant</a>
-        <a href="service/website-designer-in-delhi">Website Designer in Delhi</a>
+        <a href="<?= $siteBase ?>e-commerce-management-services-in-delhi/">E-Commerce</a>
+        <a href="<?= $siteBase ?>freelance-graphic-designer-in-delhi/">Graphic Designer</a>
+        <a href="<?= $siteBase ?>performance-marketing-consultant-in-delhi/">Performance Marketing Consultant in Delhi</a>
+        <a href="<?= $siteBase ?>ppc-expert-in-delhi/">PPC Expert in Delhi</a>
+        <a href="<?= $siteBase ?>product-shoot-services-in-delhi/">Product Shoot Service in Delhi</a>
+        <a href="<?= $siteBase ?>seo-expert-in-delhi/">SEO Expert in Delhi</a>
+        <a href="<?= $siteBase ?>smo-services-in-delhi/">SMO Service in Delhi</a>
+        <a href="<?= $siteBase ?>social-media-marketing-consultant-in-delhi/">Social Media Marketing Agency in Delhi</a>
+        <a href="<?= $siteBase ?>video-editing-services-in-delhi/">Video Editing Service in Delhi</a>
+        <a href="<?= $siteBase ?>best-digital-marketing-consultant/">Best Marketing Consultant</a>
+        <a href="<?= $siteBase ?>website-designer-in-delhi/">Website Designer in Delhi</a>
       </div>
     </div>
     <div class="mobile-nav-item"><a href="blogs" class="mobile-nav-link" data-page="blogs.php">Blogs</a></div>
     <div class="mobile-nav-item"><a href="case-studies" class="mobile-nav-link" data-page="case-studies.php">Case Studies</a></div>
-    <div class="mobile-nav-item"><a href="contact" class="mobile-nav-link" data-page="contact.php">Contact</a>
+    <div class="mobile-nav-item"><a href="<?= $siteBase ?>contact-us/" class="mobile-nav-link" data-page="contact.php">Contact</a>
     </div>
     <div class="mobile-contact-box">
-      <a href="tel:8178501096" class="topbar-link">Phone: 8178501096</a>
+      <a href="tel:+918178501096" class="topbar-link">Phone: +91 8178501096</a>
       <a href="https://www.instagram.com/ritwik_sachdeva_official/" target="_blank" rel="noopener noreferrer"
         class="topbar-link">Instagram: @ritwik_sachdeva_official</a>
-      <a href="contact" class="btn btn-primary" style="margin-top:6px;">Book a Consultation</a>
+      <a href="<?= $siteBase ?>contact-us/" class="btn btn-primary" style="margin-top:6px;">Book a Consultation</a>
     </div>
   </div>
 
@@ -994,12 +996,12 @@ $currentPage = isset($_SERVER['SCRIPT_NAME']) ? basename($_SERVER['SCRIPT_NAME']
     <div class="header-topbar">
       <div class="header-topbar-inner">
         <div class="topbar-contacts">
-          <a href="tel:8178501096" class="topbar-link" aria-label="Call Ritwik Sachdeva at 8178501096">
+          <a href="tel:+918178501096" class="topbar-link" aria-label="Call Ritwik Sachdeva at +91 8178501096">
             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
               stroke-linejoin="round" aria-hidden="true">
               <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z" />
             </svg>
-            <span>8178501096</span>
+            <span>+91 8178501096</span>
           </a>
           <a href="https://www.instagram.com/ritwik_sachdeva_official/" target="_blank" rel="noopener noreferrer"
             class="topbar-link" aria-label="Instagram profile ritwik_sachdeva_official">
@@ -1032,9 +1034,9 @@ $currentPage = isset($_SERVER['SCRIPT_NAME']) ? basename($_SERVER['SCRIPT_NAME']
 
       <nav class="nav-desktop" aria-label="Primary Navigation">
         <div class="nav-item"><a href="./" class="nav-link" data-page="index.php">Home</a></div>
-        <div class="nav-item"><a href="about" class="nav-link" data-page="about.php">About</a></div>
+        <div class="nav-item"><a href="<?= $siteBase ?>about-us/" class="nav-link" data-page="about.php">About</a></div>
         <div class="nav-item has-dropdown">
-          <a href="services" class="nav-link active" data-page="services.php" aria-haspopup="true">
+          <a href="<?= $siteBase ?>services/" class="nav-link active" data-page="services.php" aria-haspopup="true">
             Services
             <svg class="nav-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
               aria-hidden="true">
@@ -1042,27 +1044,27 @@ $currentPage = isset($_SERVER['SCRIPT_NAME']) ? basename($_SERVER['SCRIPT_NAME']
             </svg>
           </a>
           <div class="dropdown-menu dropdown-menu-wide" role="menu">
-            <a href="service/e-commerce-management-services-in-delhi" class="dropdown-link" role="menuitem">E-Commerce</a>
-            <a href="service/freelance-graphic-designer-in-delhi" class="dropdown-link" role="menuitem">Graphic Designer</a>
-            <a href="service/performance-marketing-consultant-in-delhi" class="dropdown-link" role="menuitem">Performance Marketing Consultant in Delhi</a>
-            <a href="service/ppc-expert-in-delhi" class="dropdown-link" role="menuitem">PPC Expert in Delhi</a>
-            <a href="service/product-shoot-services-in-delhi" class="dropdown-link" role="menuitem">Product Shoot Service in Delhi</a>
-            <a href="service/seo-expert-in-delhi" class="dropdown-link" role="menuitem">SEO Expert in Delhi</a>
-            <a href="service/smo-services-in-delhi" class="dropdown-link" role="menuitem">SMO Service in Delhi</a>
-            <a href="service/social-media-marketing-consultant-in-delhi" class="dropdown-link" role="menuitem">Social Media Marketing Agency in Delhi</a>
-            <a href="service/video-editing-services-in-delhi" class="dropdown-link" role="menuitem">Video Editing Service in Delhi</a>
-            <a href="service/best-digital-marketing-consultant" class="dropdown-link" role="menuitem">Best Marketing Consultant</a>
-            <a href="service/website-designer-in-delhi" class="dropdown-link" role="menuitem">Website Designer in Delhi</a>
+            <a href="<?= $siteBase ?>e-commerce-management-services-in-delhi/" class="dropdown-link" role="menuitem">E-Commerce</a>
+            <a href="<?= $siteBase ?>freelance-graphic-designer-in-delhi/" class="dropdown-link" role="menuitem">Graphic Designer</a>
+            <a href="<?= $siteBase ?>performance-marketing-consultant-in-delhi/" class="dropdown-link" role="menuitem">Performance Marketing Consultant in Delhi</a>
+            <a href="<?= $siteBase ?>ppc-expert-in-delhi/" class="dropdown-link" role="menuitem">PPC Expert in Delhi</a>
+            <a href="<?= $siteBase ?>product-shoot-services-in-delhi/" class="dropdown-link" role="menuitem">Product Shoot Service in Delhi</a>
+            <a href="<?= $siteBase ?>seo-expert-in-delhi/" class="dropdown-link" role="menuitem">SEO Expert in Delhi</a>
+            <a href="<?= $siteBase ?>smo-services-in-delhi/" class="dropdown-link" role="menuitem">SMO Service in Delhi</a>
+            <a href="<?= $siteBase ?>social-media-marketing-consultant-in-delhi/" class="dropdown-link" role="menuitem">Social Media Marketing Agency in Delhi</a>
+            <a href="<?= $siteBase ?>video-editing-services-in-delhi/" class="dropdown-link" role="menuitem">Video Editing Service in Delhi</a>
+            <a href="<?= $siteBase ?>best-digital-marketing-consultant/" class="dropdown-link" role="menuitem">Best Marketing Consultant</a>
+            <a href="<?= $siteBase ?>website-designer-in-delhi/" class="dropdown-link" role="menuitem">Website Designer in Delhi</a>
           </div>
         </div>
         <div class="nav-item"><a href="blogs" class="nav-link" data-page="blogs.php">Blogs</a></div>
         <div class="nav-item"><a href="case-studies" class="nav-link" data-page="case-studies.php">Case Studies</a></div>
-        <div class="nav-item"><a href="contact" class="nav-link" data-page="contact.php">Contact</a></div>
+        <div class="nav-item"><a href="<?= $siteBase ?>contact-us/" class="nav-link" data-page="contact.php">Contact</a></div>
       </nav>
 
       <div class="header-actions">
         <div class="header-cta">
-          <a href="contact" class="btn btn-primary btn-sm">Let's Talk</a>
+          <a href="<?= $siteBase ?>contact-us/" class="btn btn-primary btn-sm">Let's Talk</a>
         </div>
         <button type="button" id="mobile-menu-toggle" class="mobile-toggle" aria-label="Open menu" aria-expanded="false"
           aria-controls="mobile-nav-drawer">
@@ -1074,10 +1076,10 @@ $currentPage = isset($_SERVER['SCRIPT_NAME']) ? basename($_SERVER['SCRIPT_NAME']
 
   <div id="mobile-nav-drawer" class="mobile-nav-drawer" aria-hidden="true">
     <div class="mobile-nav-item"><a href="./" class="mobile-nav-link" data-page="index.php">Home</a></div>
-    <div class="mobile-nav-item"><a href="about" class="mobile-nav-link" data-page="about.php">About</a></div>
+    <div class="mobile-nav-item"><a href="<?= $siteBase ?>about-us/" class="mobile-nav-link" data-page="about.php">About</a></div>
     <div class="mobile-nav-item">
       <div class="mobile-nav-row">
-        <a href="services" class="mobile-nav-link active" data-page="services.php">Services</a>
+        <a href="<?= $siteBase ?>services/" class="mobile-nav-link active" data-page="services.php">Services</a>
         <button type="button" class="mobile-dropdown-btn" aria-expanded="false" aria-controls="mobile-services-sub"
           aria-label="Toggle services list">
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
@@ -1086,27 +1088,27 @@ $currentPage = isset($_SERVER['SCRIPT_NAME']) ? basename($_SERVER['SCRIPT_NAME']
         </button>
       </div>
       <div id="mobile-services-sub" class="mobile-submenu">
-        <a href="service/e-commerce-management-services-in-delhi">E-Commerce</a>
-        <a href="service/freelance-graphic-designer-in-delhi">Graphic Designer</a>
-        <a href="service/performance-marketing-consultant-in-delhi">Performance Marketing Consultant in Delhi</a>
-        <a href="service/ppc-expert-in-delhi">PPC Expert in Delhi</a>
-        <a href="service/product-shoot-services-in-delhi">Product Shoot Service in Delhi</a>
-        <a href="service/seo-expert-in-delhi">SEO Expert in Delhi</a>
-        <a href="service/smo-services-in-delhi">SMO Service in Delhi</a>
-        <a href="service/social-media-marketing-consultant-in-delhi">Social Media Marketing Agency in Delhi</a>
-        <a href="service/video-editing-services-in-delhi">Video Editing Service in Delhi</a>
-        <a href="service/best-digital-marketing-consultant">Best Marketing Consultant</a>
-        <a href="service/website-designer-in-delhi">Website Designer in Delhi</a>
+        <a href="<?= $siteBase ?>e-commerce-management-services-in-delhi/">E-Commerce</a>
+        <a href="<?= $siteBase ?>freelance-graphic-designer-in-delhi/">Graphic Designer</a>
+        <a href="<?= $siteBase ?>performance-marketing-consultant-in-delhi/">Performance Marketing Consultant in Delhi</a>
+        <a href="<?= $siteBase ?>ppc-expert-in-delhi/">PPC Expert in Delhi</a>
+        <a href="<?= $siteBase ?>product-shoot-services-in-delhi/">Product Shoot Service in Delhi</a>
+        <a href="<?= $siteBase ?>seo-expert-in-delhi/">SEO Expert in Delhi</a>
+        <a href="<?= $siteBase ?>smo-services-in-delhi/">SMO Service in Delhi</a>
+        <a href="<?= $siteBase ?>social-media-marketing-consultant-in-delhi/">Social Media Marketing Agency in Delhi</a>
+        <a href="<?= $siteBase ?>video-editing-services-in-delhi/">Video Editing Service in Delhi</a>
+        <a href="<?= $siteBase ?>best-digital-marketing-consultant/">Best Marketing Consultant</a>
+        <a href="<?= $siteBase ?>website-designer-in-delhi/">Website Designer in Delhi</a>
       </div>
     </div>
     <div class="mobile-nav-item"><a href="blogs" class="mobile-nav-link" data-page="blogs.php">Blogs</a></div>
     <div class="mobile-nav-item"><a href="case-studies" class="mobile-nav-link" data-page="case-studies.php">Case Studies</a></div>
-    <div class="mobile-nav-item"><a href="contact" class="mobile-nav-link" data-page="contact.php">Contact</a></div>
+    <div class="mobile-nav-item"><a href="<?= $siteBase ?>contact-us/" class="mobile-nav-link" data-page="contact.php">Contact</a></div>
     <div class="mobile-contact-box">
-      <a href="tel:8178501096" class="topbar-link">Phone: 8178501096</a>
+      <a href="tel:+918178501096" class="topbar-link">Phone: +91 8178501096</a>
       <a href="https://www.instagram.com/ritwik_sachdeva_official/" target="_blank" rel="noopener noreferrer"
         class="topbar-link">Instagram: @ritwik_sachdeva_official</a>
-      <a href="contact" class="btn btn-primary" style="margin-top:6px;">Book a Consultation</a>
+      <a href="<?= $siteBase ?>contact-us/" class="btn btn-primary" style="margin-top:6px;">Book a Consultation</a>
     </div>
   </div>
 

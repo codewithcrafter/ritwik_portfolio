@@ -11,7 +11,7 @@ Discover common performance marketing mistakes like poor targeting, weak creativ
 
 # Common Performance Marketing Mistakes That Waste Ad Budget
 
-[**Common Performance Marketing Mistakes**](https://ritwiksachdeva.in/service/performance-marketing-consultant-in-delhi) are one of the biggest reasons ad spend gets wasted. Most wasted ad spend doesn’t come from a bad platform or a stingy algorithm — it comes from performance marketing mistakes that show up early in a campaign and just never get caught. A brand pours money into Meta or Google Ads, sees some clicks, some sales, maybe even a decent ROAS number for a week or two, and assumes things are working. Then the numbers quietly slide, and nobody can say exactly why. That “why” is almost always one of a handful of recurring errors, not some mysterious market shift.
+[**Common Performance Marketing Mistakes**](https://ritwiksachdeva.in/performance-marketing-consultant-in-delhi/) are one of the biggest reasons ad spend gets wasted. Most wasted ad spend doesn’t come from a bad platform or a stingy algorithm — it comes from performance marketing mistakes that show up early in a campaign and just never get caught. A brand pours money into Meta or Google Ads, sees some clicks, some sales, maybe even a decent ROAS number for a week or two, and assumes things are working. Then the numbers quietly slide, and nobody can say exactly why. That “why” is almost always one of a handful of recurring errors, not some mysterious market shift.
 
 *If you’re running ads for an ecommerce brand — or paying someone else to run them — these are the mistakes that eat budget the fastest, and what actually fixes each one.*
 

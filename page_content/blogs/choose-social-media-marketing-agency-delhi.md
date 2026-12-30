@@ -11,7 +11,7 @@ Choose the right social media marketing agency in Delhi with 5 practical tips co
 
 # How to Choose the Right Social Media Marketing Agency in Delhi
 
-If you’re comparing a [social media marketing agency in Delhi](https://ritwiksachdeva.in/service/smo-services-in-delhi), the decision usually comes down to four things: what they’ve actually built before, whether they know the platforms you need (not just Instagram), how honestly they report numbers, and whether they can explain a content strategy beyond “we’ll post consistently.” Get those four right and most other concerns sort themselves out.
+If you’re comparing a [social media marketing agency in Delhi](https://ritwiksachdeva.in/smo-services-in-delhi/), the decision usually comes down to four things: what they’ve actually built before, whether they know the platforms you need (not just Instagram), how honestly they report numbers, and whether they can explain a content strategy beyond “we’ll post consistently.” Get those four right and most other concerns sort themselves out.
 
 Delhi has no shortage of agencies pitching social media packages — from five-person startups working out of a co-working space in Nehru Place to larger setups with dozens of “content creators” on the payroll. The pitch decks all look similar. What separates a good hire from a wasted retainer is what happens after the contract is signed, and that’s exactly what most business owners forget to check for before signing.
 
@@ -75,7 +75,7 @@ A few patterns tend to predict a bad working relationship down the line:
 
 Once you’ve shortlisted two or three agencies, the decision usually gets easier if you run a short paid trial — even four to six weeks — before committing to a long-term retainer. Pay attention to how they communicate during that trial, not just the output. Do they flag problems early? Do they ask questions about your business, or just execute a generic playbook?
 
-If you’re weighing this decision as part of a bigger conversation about hiring a [social media marketing agency](https://ritwiksachdeva.in/service/smo-services-in-delhi), the same checks above — portfolio, platform fit, reporting honesty, and strategy depth — apply whether you’re a small D2C brand in Delhi or scaling across multiple cities.
+If you’re weighing this decision as part of a bigger conversation about hiring a [social media marketing agency](https://ritwiksachdeva.in/smo-services-in-delhi/), the same checks above — portfolio, platform fit, reporting honesty, and strategy depth — apply whether you’re a small D2C brand in Delhi or scaling across multiple cities.
 
 ###### FAQs
 

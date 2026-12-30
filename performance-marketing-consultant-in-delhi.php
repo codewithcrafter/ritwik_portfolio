@@ -1,16 +1,18 @@
+<?php require_once __DIR__ . '/includes/service_urls.php'; ?>
 <!DOCTYPE html>
 <html lang="en" data-theme="light">
 
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <?php $basePath = rtrim(str_replace(DIRECTORY_SEPARATOR, '/', dirname($_SERVER['SCRIPT_NAME'])), '/'); ?>
-  <base href="<?= htmlspecialchars(($basePath === '' ? '' : $basePath) . '/', ENT_QUOTES, 'UTF-8') ?>">
+  <?php $siteBase = htmlspecialchars(siteBasePath(), ENT_QUOTES, 'UTF-8'); ?>
+  <base href="<?= $siteBase ?>">
   <title>Performance Marketing Consultant in Delhi</title>
   <meta name="description" content="Hire a performance marketing consultant in Delhi for ROI-focused Google Ads &amp; Meta Ads campaigns. Ritwik Sachdeva. Book a free consultation today!">
-  <link rel="canonical" href="https://ritwiksachdeva.in/service/performance-marketing-consultant-in-delhi">
+  <link rel="canonical" href="<?= htmlspecialchars(serviceUrl('performance-marketing-consultant-in-delhi'), ENT_QUOTES, 'UTF-8') ?>">
   <meta property="og:title" content="Performance Marketing Consultant &amp; Agency in Delhi — Ritwik Sachdeva">
   <meta property="og:description" content="Ritwik Sachdeva works as a performance marketing consultant in Delhi for D2C brands, B2B companies, and service businesses that want paid media judged by CAC, ROAS, and actual revenue — not impressions or reach. This covers strategy, media buying, and the tracking infrastructure behind it, across Meta, Google, LinkedIn, and beyond.">
+  <meta property="og:url" content="<?= htmlspecialchars(serviceUrl('performance-marketing-consultant-in-delhi'), ENT_QUOTES, 'UTF-8') ?>">
   <meta property="og:type" content="website">
   <meta property="og:image" content="assets/images/about-developer.jpg">
   <link rel="icon" type="image/svg+xml" href="assets/icons/favicon.svg">
@@ -20,6 +22,7 @@
     href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,600;1,9..40,400&family=Plus+Jakarta+Sans:wght@500;600;700&display=swap"
     rel="stylesheet">
   <link rel="stylesheet" href="css/style.css?v=20261228">
+  <?php require_once __DIR__ . '/includes/service_urls.php'; renderSiteSchemaMarkup(basename(__FILE__)); ?>
 </head>
 
 <body class="service-detail-page">
@@ -46,7 +49,7 @@
             </div>
             <div class="cta-banner reveal">
               <p>Ritwik Sachdeva works as a performance marketing consultant in Delhi for D2C brands, B2B companies, and service businesses that want paid media judged by CAC, ROAS, and actual revenue — not impressions or reach. This covers strategy, media buying, and the tracking infrastructure behind it, across Meta, Google, LinkedIn, and beyond.</p>
-              <a href="contact" class="btn btn-primary">Book a Consultation</a>
+              <a href="contact-us/" class="btn btn-primary">Book a Consultation</a>
             </div>
     
             <div class="service-info reveal">
@@ -130,7 +133,7 @@
                 <p>If your campaigns are burning budget without a clear read on CAC or ROAS, that's usually the right starting point for a conversation. Get in touch with Ritwik Sachdeva to talk through your performance marketing strategy.</p>
               </div>
               <div class="cta-banner-actions">
-                <a href="contact" class="btn btn-primary">Book a Consultation</a>
+                <a href="contact-us/" class="btn btn-primary">Book a Consultation</a>
               </div>
             </div>
           </div>
@@ -141,7 +144,7 @@
   <?php include __DIR__ . '/includes/footer.php'; ?>
 
   <aside class="floating-dock" aria-label="Quick Contact and Scroll Actions">
-    <a href="tel:8178501096" class="dock-btn dock-call" data-tooltip="Call" aria-label="Call Ritwik Sachdeva">
+    <a href="tel:+918178501096" class="dock-btn dock-call" data-tooltip="Call" aria-label="Call Ritwik Sachdeva">
       <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
         <path
           d="M6.62 10.79a15.05 15.05 0 0 0 6.59 6.59l2.2-2.2a1 1 0 0 1 1.01-.24c1.12.37 2.33.57 3.58.57a1 1 0 0 1 1 1V20a1 1 0 0 1-1 1C10.61 21 3 13.39 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.46.57 3.58a1 1 0 0 1-.25 1.01l-2.2 2.2z" />

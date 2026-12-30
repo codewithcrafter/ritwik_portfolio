@@ -11,7 +11,7 @@ Video Editing Mistakes That Reduce Engagement can hurt watch time. Learn common 
 
 # Common Video Editing Mistakes That Reduce Engagement
 
-[**Video Editing Mistakes**](https://ritwiksachdeva.in/service/video-editing-services-in-delhi) can make viewers leave even when the idea itself is strong. Most videos don’t lose viewers because the idea was weak — they lose viewers because of how the footage was cut. Bad pacing, a slow start, muffled audio, or missing captions can quietly kill a video’s watch time even when the content itself is genuinely good. If your views are decent but your engagement (watch time, comments, shares, conversions) isn’t matching, the editing is usually where to look first.
+[**Video Editing Mistakes**](https://ritwiksachdeva.in/video-editing-services-in-delhi/) can make viewers leave even when the idea itself is strong. Most videos don’t lose viewers because the idea was weak — they lose viewers because of how the footage was cut. Bad pacing, a slow start, muffled audio, or missing captions can quietly kill a video’s watch time even when the content itself is genuinely good. If your views are decent but your engagement (watch time, comments, shares, conversions) isn’t matching, the editing is usually where to look first.
 
 Here’s a breakdown of the video editing mistakes that hurt engagement the most, and what to do instead.
 

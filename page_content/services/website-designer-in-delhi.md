@@ -1,7 +1,7 @@
 # Website Designer in Delhi
 
 * Original page: https://ritwiksachdeva.in/website-designer-in-delhi
-* Page type: Blog
+* Page type: Service
 
 ## Summary
 

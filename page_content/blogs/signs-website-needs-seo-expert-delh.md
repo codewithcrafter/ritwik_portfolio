@@ -11,7 +11,7 @@ Discover the signs your website needs an SEO expert, from technical SEO issues t
 
 # Signs Your Website Needs an SEO Expert, Not a DIY Approach
 
-You installed an SEO plugin, filled in a few meta descriptions, added some keywords to your headings, and waited. Three months later, your traffic graph looks exactly the same as it did before you started. That’s usually the moment business owners in Delhi start asking whether they actually need an [SEO expert in Delhi](https://ritwiksachdeva.in/service/seo-expert-in-delhi) — or whether they just haven’t tried hard enough on their own.
+You installed an SEO plugin, filled in a few meta descriptions, added some keywords to your headings, and waited. Three months later, your traffic graph looks exactly the same as it did before you started. That’s usually the moment business owners in Delhi start asking whether they actually need an [SEO expert in Delhi](https://ritwiksachdeva.in/seo-expert-in-delhi/) — or whether they just haven’t tried hard enough on their own.
 
 Here’s the direct answer: if your website has been live for more than a few months with consistent DIY effort and rankings still haven’t moved for keywords that matter to your business, that’s not a DIY problem you can out-work. It’s usually a sign the underlying technical and strategic layers need a professional hand.
 
@@ -25,7 +25,7 @@ This is where a lot of small business owners get stuck. They’re not lazy, and 
 
 Plugins can flag a missing meta tag. They can’t tell you that your JavaScript-heavy product pages are rendering blank to Googlebot, that your site has three different URL versions competing against each other (with and without “www,” with and without trailing slashes), or that your page speed on mobile is quietly costing you rankings every single day.
 
-[When to hire an SEO consultant](https://ritwiksachdeva.in/service/seo-expert-in-delhi) becomes obvious the moment you realize you’re guessing at problems instead of diagnosing them. A DIY approach can catch surface-level issues. It struggles with anything that requires reading server logs, auditing crawl budget, or understanding how Google’s rendering engine actually processes your specific tech stack.
+[When to hire an SEO consultant](https://ritwiksachdeva.in/seo-expert-in-delhi/) becomes obvious the moment you realize you’re guessing at problems instead of diagnosing them. A DIY approach can catch surface-level issues. It struggles with anything that requires reading server logs, auditing crawl budget, or understanding how Google’s rendering engine actually processes your specific tech stack.
 
 ## **Sign 2: You’re Spending Time You Don’t Have**
 

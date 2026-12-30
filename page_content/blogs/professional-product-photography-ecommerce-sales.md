@@ -11,7 +11,7 @@ Learn how professional product photography boosts ecommerce sales, builds custom
 
 # Why Professional Product Photography Boosts Ecommerce Sales
 
-*A shopper can’t touch, smell, or try on anything before they buy online. The photo is the entire pitch — and most sellers still treat it as an afterthought. That gap is exactly why* [professional product photography](https://ritwiksachdeva.in/service/e-commerce-management-services-in-delhi) *moves conversion rates more than almost any other single change on a product page.*
+*A shopper can’t touch, smell, or try on anything before they buy online. The photo is the entire pitch — and most sellers still treat it as an afterthought. That gap is exactly why* [professional product photography](https://ritwiksachdeva.in/e-commerce-management-services-in-delhi/) *moves conversion rates more than almost any other single change on a product page.*
 
 ## The real cost of amateur product images
 
@@ -107,7 +107,7 @@ Do product videos matter as much as photos for ecommerce listings?
 
 ###### Get your products shot the right way
 
-*If your listings are losing sales to weak images, that’s a fixable problem — not a pricing problem or a traffic problem. Ritwik Sachdeva runs professional product shoot services in Delhi built specifically for ecommerce sellers who need marketplace-ready, conversion-focused images across their full catalogue, tied into a complete* [*Product Shoot Services*](https://ritwiksachdeva.in/service/e-commerce-management-services-in-delhi) *offering.*
+*If your listings are losing sales to weak images, that’s a fixable problem — not a pricing problem or a traffic problem. Ritwik Sachdeva runs professional product shoot services in Delhi built specifically for ecommerce sellers who need marketplace-ready, conversion-focused images across their full catalogue, tied into a complete* [*Product Shoot Services*](https://ritwiksachdeva.in/e-commerce-management-services-in-delhi/) *offering.*
 
 *Reach out at* ***8178501096*** *or visit* [***ritwiksachdeva.in***](https://ritwiksachdeva.in/) *to get your next shoot planned around what your listings actually need.*
 

@@ -4,10 +4,13 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <?php require_once __DIR__ . '/includes/service_urls.php'; $siteBase = htmlspecialchars(siteBasePath(), ENT_QUOTES, 'UTF-8'); ?>
+  <base href="<?= $siteBase ?>">
   <title>About Ritwik Sachdeva | Digital Marketing Consultant</title>
   <meta name="description"
     content="About Ritwik Sachdeva — Digital Marketing Consultant, Delhi. The Person Behind the Strategy.">
-  <link rel="canonical" href="https://ritwiksachdeva.in/about">
+  <link rel="canonical" href="https://ritwiksachdeva.in/about-us/">
+  <meta property="og:url" content="https://ritwiksachdeva.in/about-us/">
   <meta property="og:title" content="About Ritwik Sachdeva | Digital Marketing Consultant">
   <meta property="og:description"
     content="The Person Behind the Strategy — Ritwik Sachdeva, Digital Marketing Consultant, Delhi.">
@@ -20,6 +23,7 @@
     href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,600;1,9..40,400&family=Plus+Jakarta+Sans:wght@500;600;700&display=swap"
     rel="stylesheet">
   <link rel="stylesheet" href="css/style.css?v=20261228">
+  <?php require_once __DIR__ . '/includes/service_urls.php'; renderSiteSchemaMarkup(basename(__FILE__)); ?>
 </head>
 
 <body>
@@ -161,63 +165,29 @@
       </div>
     </section>
 
-    <!-- In His Own Words & From Clients -->
-    <section class="section-pad about-voices-section">
-      <div class="container">
-        <div class="about-section-heading reveal">
-          <h2>In His Own Words &amp; From Clients</h2>
-        </div>
-
-        <div class="about-voices-grid">
-          <div class="about-voice-panel reveal">
-            <h3>Ritwik on how he approaches a new client engagement</h3>
-            <div class="about-video-slot about-video-slot-lg" role="region" aria-label="Ritwik video placeholder">
-              <span class="about-play-badge" aria-hidden="true">
-                <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor">
-                  <polygon points="8 5 19 12 8 19 8 5" />
-                </svg>
-              </span>
-            </div>
-          </div>
-
-          <div class="about-voice-panel reveal">
-            <h3>Client feedback</h3>
-            <div class="about-feedback-stack">
-              <div class="about-feedback-slot" role="region" aria-label="Client feedback placeholder 1">
-                <svg class="about-quote-icon" width="24" height="24" viewBox="0 0 24 24" fill="currentColor"
-                  aria-hidden="true">
-                  <path
-                    d="M10 11H6a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h3a1 1 0 0 1 1 1v4zm10 0h-4a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h3a1 1 0 0 1 1 1v4zm-10 2v1a4 4 0 0 1-4 4H5v-2h1a2 2 0 0 0 2-2v-1h2zm10 0v1a4 4 0 0 1-4 4h-1v-2h1a2 2 0 0 0 2-2v-1h2z" />
-                </svg>
-                <div class="about-skeleton-lines" aria-hidden="true">
-                  <span class="about-skeleton-bar"></span>
-                  <span class="about-skeleton-bar is-medium"></span>
-                  <span class="about-skeleton-bar is-short"></span>
-                </div>
-              </div>
-              <div class="about-feedback-slot" role="region" aria-label="Client feedback placeholder 2">
-                <svg class="about-quote-icon" width="24" height="24" viewBox="0 0 24 24" fill="currentColor"
-                  aria-hidden="true">
-                  <path
-                    d="M10 11H6a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h3a1 1 0 0 1 1 1v4zm10 0h-4a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h3a1 1 0 0 1 1 1v4zm-10 2v1a4 4 0 0 1-4 4H5v-2h1a2 2 0 0 0 2-2v-1h2zm10 0v1a4 4 0 0 1-4 4h-1v-2h1a2 2 0 0 0 2-2v-1h2z" />
-                </svg>
-                <div class="about-skeleton-lines" aria-hidden="true">
-                  <span class="about-skeleton-bar"></span>
-                  <span class="about-skeleton-bar is-medium"></span>
-                  <span class="about-skeleton-bar is-short"></span>
-                </div>
-              </div>
-            </div>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- Brands He's Worked With -->
+    <!-- Brands He Worked With -->
     <section class="section-pad">
       <div class="container">
         <div class="about-section-heading reveal">
-          <h2>Brands He’s Worked With</h2>
+          <h2>Brands He Worked With</h2>
+        </div>
+
+        <div class="about-brands-grid reveal" aria-label="Brands Ritwik Sachdeva has worked with">
+          <div class="about-brand-item">
+            <img src="assets/images/brands/trektripper.webp" alt="Trektripper OPC Private Limited" loading="lazy">
+          </div>
+          <div class="about-brand-item">
+            <img src="assets/images/brands/raise-india-foundation.webp" alt="Raise India Foundation" loading="lazy">
+          </div>
+          <div class="about-brand-item">
+            <img src="assets/images/brands/delhi-6.webp" alt="Delhi-6 Indian Kitchen" loading="lazy">
+          </div>
+          <div class="about-brand-item">
+            <img src="assets/images/brands/printex.webp" alt="Printex" loading="lazy">
+          </div>
+          <div class="about-brand-item">
+            <img src="assets/images/brands/university-of-delhi.webp" alt="University of Delhi" loading="lazy">
+          </div>
         </div>
       </div>
     </section>
@@ -249,7 +219,7 @@
   <?php include __DIR__ . '/includes/footer.php'; ?>
 
   <aside class="floating-dock" aria-label="Quick Contact and Scroll Actions">
-    <a href="tel:8178501096" class="dock-btn dock-call" data-tooltip="Call" aria-label="Call Ritwik Sachdeva">
+    <a href="tel:+918178501096" class="dock-btn dock-call" data-tooltip="Call" aria-label="Call Ritwik Sachdeva">
       <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
         <path
           d="M6.62 10.79a15.05 15.05 0 0 0 6.59 6.59l2.2-2.2a1 1 0 0 1 1.01-.24c1.12.37 2.33.57 3.58.57a1 1 0 0 1 1 1V20a1 1 0 0 1-1 1C10.61 21 3 13.39 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.46.57 3.58a1 1 0 0 1-.25 1.01l-2.2 2.2z" />

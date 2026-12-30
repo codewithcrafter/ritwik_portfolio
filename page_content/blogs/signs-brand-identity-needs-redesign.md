@@ -13,7 +13,7 @@ Discover signs your brand identity redesign is overdue. Learn when a brand refre
 
 Your logo hasn’t changed in eight years, but your business has changed completely. That gap — between what your brand looks like and what it actually does now — is usually the first real clue that a brand identity redesign is overdue, not a “someday” project.
 
-A [brand identity redesign](https://ritwiksachdeva.in/service/freelance-graphic-designer-in-delhi) means rebuilding the visual and verbal system a business uses to present itself: logo, colour palette, typography, tone of voice, and how all of it holds together across a website, packaging, social media, and print. It’s different from a full rebrand, which usually involves a name change, a new market position, or a shift in what the company actually sells. A redesign keeps the core identity intact and fixes how it’s expressed. Most businesses need the former far more often than the latter.
+A [brand identity redesign](https://ritwiksachdeva.in/freelance-graphic-designer-in-delhi/) means rebuilding the visual and verbal system a business uses to present itself: logo, colour palette, typography, tone of voice, and how all of it holds together across a website, packaging, social media, and print. It’s different from a full rebrand, which usually involves a name change, a new market position, or a shift in what the company actually sells. A redesign keeps the core identity intact and fixes how it’s expressed. Most businesses need the former far more often than the latter.
 
 ## The Outdated Branding Signs Most Owners Miss
 

@@ -11,7 +11,7 @@ Looking for a branding consultant in Delhi? Discover how a branding design consu
 
 # How to Choose the Right Branding Consultant in Delhi
 
-If you’re searching for a [branding consultant in Delhi](https://ritwiksachdeva.in/service/freelance-graphic-designer-in-delhi), you’ve probably already sat through a few calls where every agency says the same thing — “we do branding, logo design, strategy, everything.” The real question isn’t who *says* they can do it. It’s who can actually take your business from “we have a logo” to “people recognize us the moment they see our packaging, our Instagram grid, or our shop signage.” That difference comes down to three things: how they review past work, how structured their design process is, and whether they separate brand strategy from execution — or just jump straight to Photoshop.
+If you’re searching for a [branding consultant in Delhi](https://ritwiksachdeva.in/freelance-graphic-designer-in-delhi/), you’ve probably already sat through a few calls where every agency says the same thing — “we do branding, logo design, strategy, everything.” The real question isn’t who *says* they can do it. It’s who can actually take your business from “we have a logo” to “people recognize us the moment they see our packaging, our Instagram grid, or our shop signage.” That difference comes down to three things: how they review past work, how structured their design process is, and whether they separate brand strategy from execution — or just jump straight to Photoshop.
 
 ## Why Delhi Businesses Struggle to Pick the Right Consultant
 

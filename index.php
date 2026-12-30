@@ -19,6 +19,7 @@
     href="https://fonts.googleapis.com/css2?family=Caveat:wght@500;600;700&family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,600;1,9..40,400&family=Plus+Jakarta+Sans:wght@500;600;700&display=swap"
     rel="stylesheet">
   <link rel="stylesheet" href="css/style.css?v=20261228">
+  <?php require_once __DIR__ . '/includes/service_urls.php'; renderSiteSchemaMarkup(basename(__FILE__)); ?>
 </head>
 
 <body>
@@ -76,7 +77,7 @@
             </p>
 
             <div class="hero-actions">
-              <a href="contact" class="btn btn-primary">
+              <a href="contact-us/" class="btn btn-primary">
                 Book a Consultation
                 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
                   stroke-linejoin="round" aria-hidden="true">
@@ -497,7 +498,7 @@
             <p class="cta-banner-desc">If your current digital marketing feels like a lot of activity without a clear number attached to it, that's usually the first thing worth fixing. Get in touch with Ritwik Sachdeva to talk through where your digital marketing stands today.</p>
           </div>
           <div class="cta-banner-actions">
-            <a href="https://ritwiksachdeva.in/contact" target="_blank" rel="noopener noreferrer" class="btn btn-primary">
+            <a href="https://ritwiksachdeva.in/contact-us/" target="_blank" rel="noopener noreferrer" class="btn btn-primary">
               Book a Consultation
               <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
                 stroke-linejoin="round" aria-hidden="true">
@@ -516,7 +517,7 @@
 
   <!-- FLOATING VERTICAL BUTTONS (LEFT BOTTOM CORNER) -->
   <aside class="floating-dock" aria-label="Quick Contact and Scroll Actions">
-    <a href="tel:8178501096" class="dock-btn dock-call" data-tooltip="Call" aria-label="Call Ritwik Sachdeva">
+    <a href="tel:+918178501096" class="dock-btn dock-call" data-tooltip="Call" aria-label="Call Ritwik Sachdeva">
       <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
         <path
           d="M6.62 10.79a15.05 15.05 0 0 0 6.59 6.59l2.2-2.2a1 1 0 0 1 1.01-.24c1.12.37 2.33.57 3.58.57a1 1 0 0 1 1 1V20a1 1 0 0 1-1 1C10.61 21 3 13.39 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.46.57 3.58a1 1 0 0 1-.25 1.01l-2.2 2.2z" />
@@ -575,7 +576,7 @@
           style="font-size:0.84rem;background:var(--color-peach);padding:10px 14px;border-radius:10px;margin-bottom:18px;display:none;">
         </p>
         <div style="display:flex;flex-wrap:wrap;gap:12px;">
-          <a id="modal-live-demo" href="contact" class="btn btn-primary btn-sm">Request Similar Strategy</a>
+          <a id="modal-live-demo" href="contact-us/" class="btn btn-primary btn-sm">Request Similar Strategy</a>
           <a id="modal-github-link" href="#" class="btn btn-outline btn-sm" style="display:none;">View Deck</a>
         </div>
       </div>

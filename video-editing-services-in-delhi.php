@@ -1,16 +1,18 @@
+<?php require_once __DIR__ . '/includes/service_urls.php'; ?>
 <!DOCTYPE html>
 <html lang="en" data-theme="light">
 
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <?php $basePath = rtrim(str_replace(DIRECTORY_SEPARATOR, '/', dirname($_SERVER['SCRIPT_NAME'])), '/'); ?>
-  <base href="<?= htmlspecialchars(($basePath === '' ? '' : $basePath) . '/', ENT_QUOTES, 'UTF-8') ?>">
+  <?php $siteBase = htmlspecialchars(siteBasePath(), ENT_QUOTES, 'UTF-8'); ?>
+  <base href="<?= $siteBase ?>">
   <title>Video Editing Services in Delhi</title>
   <meta name="description" content="Need a freelance Video Editing Services in Delhi? Ritwik Sachdeva creates scroll-stopping Reels, YouTube videos &amp; ad creatives. Get a free consultation today!">
-  <link rel="canonical" href="https://ritwiksachdeva.in/service/video-editing-services-in-delhi">
+  <link rel="canonical" href="<?= htmlspecialchars(serviceUrl('video-editing-services-in-delhi'), ENT_QUOTES, 'UTF-8') ?>">
   <meta property="og:title" content="Video Editing Services in Delhi | Freelance Video Editor &amp; Reels Editor — Ritwik Sachdeva">
   <meta property="og:description" content="Ritwik Sachdeva provides freelance video editing services in Delhi for businesses and content creators who need video that's edited with a purpose — Instagram Reels and YouTube Shorts built for retention, corporate and promotional videos built for clarity, and ad creatives built to convert, not just look polished.">
+  <meta property="og:url" content="<?= htmlspecialchars(serviceUrl('video-editing-services-in-delhi'), ENT_QUOTES, 'UTF-8') ?>">
   <meta property="og:type" content="website">
   <meta property="og:image" content="assets/images/about-developer.jpg">
   <link rel="icon" type="image/svg+xml" href="assets/icons/favicon.svg">
@@ -40,6 +42,7 @@
       }
     }
   </style>
+  <?php require_once __DIR__ . '/includes/service_urls.php'; renderSiteSchemaMarkup(basename(__FILE__)); ?>
 </head>
 
 <body class="service-detail-page">
@@ -66,7 +69,7 @@
         </div>
         <div class="cta-banner reveal">
           <p>Ritwik Sachdeva provides freelance video editing services in Delhi for businesses and content creators who need video that's edited with a purpose — Instagram Reels and YouTube Shorts built for retention, corporate and promotional videos built for clarity, and ad creatives built to convert, not just look polished.</p>
-          <a href="contact" class="btn btn-primary">Book a Consultation <span aria-hidden="true">→</span></a>
+          <a href="contact-us/" class="btn btn-primary">Book a Consultation <span aria-hidden="true">→</span></a>
         </div>
         <div class="service-info reveal">
           <h3>Video Editing Services in Delhi</h3>
@@ -267,7 +270,7 @@
             <p>If your Reels aren't holding attention or your ad creatives aren't driving results, that's usually the right starting point for a conversation. Get in touch with Ritwik Sachdeva to talk through your video editing needs.</p>
           </div>
           <div class="cta-banner-actions">
-            <a href="contact" class="btn btn-primary">Book a Consultation</a>
+            <a href="contact-us/" class="btn btn-primary">Book a Consultation</a>
           </div>
         </div>
       </div>
@@ -278,7 +281,7 @@
   <?php include __DIR__ . '/includes/footer.php'; ?>
 
   <aside class="floating-dock" aria-label="Quick Contact and Scroll Actions">
-    <a href="tel:8178501096" class="dock-btn dock-call" data-tooltip="Call" aria-label="Call Ritwik Sachdeva">
+    <a href="tel:+918178501096" class="dock-btn dock-call" data-tooltip="Call" aria-label="Call Ritwik Sachdeva">
       <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
         <path
           d="M6.62 10.79a15.05 15.05 0 0 0 6.59 6.59l2.2-2.2a1 1 0 0 1 1.01-.24c1.12.37 2.33.57 3.58.57a1 1 0 0 1 1 1V20a1 1 0 0 1-1 1C10.61 21 3 13.39 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.46.57 3.58a1 1 0 0 1-.25 1.01l-2.2 2.2z" />

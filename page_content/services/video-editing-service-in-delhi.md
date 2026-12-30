@@ -1,7 +1,7 @@
 # Video Editing Services in Delhi
 
 * Original page: https://ritwiksachdeva.in/video-editing-services-in-delhi/
-* Page type: Blog
+* Page type: Service
 
 ## Summary
 

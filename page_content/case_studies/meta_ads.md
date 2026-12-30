@@ -1,7 +1,7 @@
 # Meta Ads Case Study: 338 Conversations at ₹12.26 Each
 
 * Original page: https://ritwiksachdeva.in/case-studies/meta-ads-case-study-education-338-conversations/
-* Page type: Blog
+* Page type: Case study
 
 ## Summary
 

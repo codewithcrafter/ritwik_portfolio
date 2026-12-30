@@ -1,52 +1,79 @@
 DirectoryIndex index.php index.html
 Options -Indexes
 
-ErrorDocument 404 /ritwik_portfolio/404.php
+ErrorDocument 404 /404.php
 
 <IfModule mod_rewrite.c>
     RewriteEngine On
 
+    # Detect the current directory URL base dynamically (e.g. "/ritwik_portfolio/" locally, "/" at domain root)
+    RewriteCond %{REQUEST_URI}::$1 ^(.*?/)(.*)::\2$
+    RewriteRule ^(.*)$ - [E=BASE:%1]
+
     # Never rewrite or redirect Admin Panel, form/health endpoints, 404, or existing assets/directories
-    RewriteCond %{REQUEST_URI} ^/ritwik_portfolio/admin(/|$) [NC,OR]
-    RewriteCond %{REQUEST_URI} ^/ritwik_portfolio/(submit-enquiry|db-check|404)\.php$ [NC]
-    RewriteRule ^ - [L]
+    RewriteRule ^admin(/|$) - [L,NC]
+    RewriteRule ^(submit-enquiry|db-check|404)\.php$ - [L,NC]
 
     # Skip rewrite rules for non-GET/HEAD requests (preserve POST form/API payloads)
     RewriteCond %{REQUEST_METHOD} !^(GET|HEAD)$ [NC]
     RewriteRule ^ - [L]
 
-    # 0. Permanently redirect legacy renamed service slugs to their new /service/ clean URLs (single-hop 301)
-    RewriteCond %{THE_REQUEST} \s/+ritwik_portfolio/(?:service/)?product-photography-and-product-shoot-services-in-delhi(?:\.php|/)?(?:\s|\?) [NC]
-    RewriteRule ^ /ritwik_portfolio/service/product-shoot-services-in-delhi [R=301,L,NE,QSA]
+    # Retired /service/ URLs: always the normal 404 page, never a redirect.
+    RewriteRule ^service/ - [R=404,L,NC]
 
-    RewriteCond %{THE_REQUEST} \s/+ritwik_portfolio/(?:service/)?social-media-strategy(?:\.php|/)?(?:\s|\?) [NC]
-    RewriteRule ^ /ritwik_portfolio/service/social-media-marketing-consultant-in-delhi [R=301,L,NE,QSA]
+    # Markdown URL support: route *.md requests to the Markdown router.
+    # Existing .md files on disk (e.g. audit reports) are still served directly.
+    RewriteCond %{REQUEST_FILENAME} !-f
+    RewriteCond %{REQUEST_FILENAME} !-d
+    RewriteRule ^(.+\.md)$ md-router.php?mdpath=$1 [L,QSA]
 
-    RewriteCond %{THE_REQUEST} \s/+ritwik_portfolio/(?:service/)?brand-strategy(?:\.php|/)?(?:\s|\?) [NC]
-    RewriteRule ^ /ritwik_portfolio/service/best-digital-marketing-consultant [R=301,L,NE,QSA]
+    # Exact service allowlist: redirects are driven by the original request only.
+    RewriteCond %{THE_REQUEST} \s([^\s?]+)(?:\s|\?)
+    RewriteCond %{ENV:BASE}$0::%1 ^(.*)::\1$ [NC]
+    RewriteRule ^(best-digital-marketing-consultant|e-commerce-management-services-in-delhi|freelance-graphic-designer-in-delhi|performance-marketing-consultant-in-delhi|ppc-expert-in-delhi|product-shoot-services-in-delhi|seo-expert-in-delhi|smo-services-in-delhi|social-media-marketing-consultant-in-delhi|video-editing-services-in-delhi|website-designer-in-delhi)(?:\.php)?$ %{ENV:BASE}$1/ [R=301,L,NE]
+    RewriteRule ^(best-digital-marketing-consultant|e-commerce-management-services-in-delhi|freelance-graphic-designer-in-delhi|performance-marketing-consultant-in-delhi|ppc-expert-in-delhi|product-shoot-services-in-delhi|seo-expert-in-delhi|smo-services-in-delhi|social-media-marketing-consultant-in-delhi|video-editing-services-in-delhi|website-designer-in-delhi)/$ $1.php [L,QSA]
 
-    # 0b. Permanently redirect old root service URLs (/{slug}, /{slug}.php, /{slug}/) -> /service/{slug} (single-hop 301)
-    RewriteCond %{THE_REQUEST} \s/+ritwik_portfolio/(best-digital-marketing-consultant|e-commerce-management-services-in-delhi|freelance-graphic-designer-in-delhi|performance-marketing-consultant-in-delhi|ppc-expert-in-delhi|product-shoot-services-in-delhi|seo-expert-in-delhi|smo-services-in-delhi|social-media-marketing-consultant-in-delhi|video-editing-services-in-delhi|website-designer-in-delhi)(?:\.php|/)?(?:\s|\?) [NC]
-    RewriteRule ^ /ritwik_portfolio/service/%1 [R=301,L,NE,QSA]
+    # Preserve earlier renamed aliases, redirecting directly to the final URL.
+    RewriteRule ^product-photography-and-product-shoot-services-in-delhi(?:\.php|/)?$ %{ENV:BASE}product-shoot-services-in-delhi/ [R=301,L,NE]
+    RewriteRule ^social-media-strategy(?:\.php|/)?$ %{ENV:BASE}social-media-marketing-consultant-in-delhi/ [R=301,L,NE]
+    RewriteRule ^brand-strategy(?:\.php|/)?$ %{ENV:BASE}best-digital-marketing-consultant/ [R=301,L,NE]
 
-    # 0c. Strip .php or trailing slash on /service/{slug}
-    RewriteCond %{THE_REQUEST} \s/+ritwik_portfolio/service/([A-Za-z0-9_-]+)(?:\.php|/)(?:\s|\?) [NC]
-    RewriteRule ^ /ritwik_portfolio/service/%1 [R=301,L,NE,QSA]
+    # The listing retains its slash and dynamic asset base.
+    RewriteRule ^services/$ services.php [L,QSA]
+    RewriteCond %{THE_REQUEST} \s([^\s?]+)(?:\s|\?)
+    RewriteCond %{ENV:BASE}$0::%1 ^(.*)::\1$ [NC]
+    RewriteRule ^services(?:\.php)?$ %{ENV:BASE}services/ [R=301,L,NE]
 
-    # 1. Permanently redirect /ritwik_portfolio/index.php -> /ritwik_portfolio/
-    RewriteCond %{THE_REQUEST} \s/+ritwik_portfolio/index\.php(?:\s|\?) [NC]
-    RewriteRule ^index\.php$ /ritwik_portfolio/ [R=301,L,NE,QSA]
+    # About Us canonical clean URL (/about-us/) with permanent redirects from legacy /about URLs
+    RewriteRule ^about-us/$ about.php [L,QSA]
+    RewriteCond %{THE_REQUEST} \s([^\s?]+)(?:\s|\?)
+    RewriteCond %{ENV:BASE}$0::%1 ^(.*)::\1$ [NC]
+    RewriteRule ^(?:about|about-us)(?:\.php|/)?$ %{ENV:BASE}about-us/ [R=301,L,NE]
+
+    # Contact Us canonical clean URL (/contact-us/) with permanent redirects from legacy /contact URLs
+    RewriteRule ^contact-us/$ contact.php [L,QSA]
+    RewriteCond %{THE_REQUEST} \s([^\s?]+)(?:\s|\?)
+    RewriteCond %{ENV:BASE}$0::%1 ^(.*)::\1$ [NC]
+    RewriteRule ^(?:contact|contact-us)(?:\.php|/)?$ %{ENV:BASE}contact-us/ [R=301,L,NE]
+
+    # Environment-aware XML sitemap, leaving its source available to CMS sync.
+    RewriteRule ^sitemap\.xml$ sitemap.php [L]
+
+    # 1. Permanently redirect /index.php -> /
+    RewriteCond %{THE_REQUEST} \s([^\s?]+)(?:\s|\?)
+    RewriteCond %{ENV:BASE}$0::%1 ^(.*)::\1$ [NC]
+    RewriteRule ^index\.php$ %{ENV:BASE} [R=301,L,NE,QSA]
 
     # 2. Permanently redirect public *.php URLs -> clean extensionless URLs
     #    Keep dynamic query routers blog.php?slug=... and case-study.php?slug=... intact
-    RewriteCond %{THE_REQUEST} \s/+ritwik_portfolio/([A-Za-z0-9_-]+)\.php(?:\s|\?) [NC]
-    RewriteCond %{REQUEST_URI} !^/ritwik_portfolio/(blog|case-study)\.php$ [NC]
-    RewriteRule ^([A-Za-z0-9_-]+)\.php$ /ritwik_portfolio/$1 [R=301,L,NE,QSA]
+    RewriteCond %{THE_REQUEST} \s([^\s?]+)(?:\s|\?)
+    RewriteCond %{ENV:BASE}$0::%1 ^(.*)::\1$ [NC]
+    RewriteCond %{REQUEST_URI} !(?:^|/)(blog|case-study)\.php$ [NC]
+    RewriteRule ^([A-Za-z0-9_-]+)\.php$ %{ENV:BASE}$1 [R=301,L,NE,QSA]
 
     # 3. Strip trailing slash on non-directory extensionless paths so relative CSS/JS paths stay intact
     RewriteCond %{REQUEST_FILENAME} !-d
-    RewriteCond %{REQUEST_URI} ^/ritwik_portfolio/([A-Za-z0-9_-]+)/$ [NC]
-    RewriteRule ^([A-Za-z0-9_-]+)/$ /ritwik_portfolio/$1 [R=301,L,NE,QSA]
+    RewriteRule ^([A-Za-z0-9_-]+)/$ %{ENV:BASE}$1 [R=301,L,NE,QSA]
 
     # 4. Clean optional dynamic detail routes: /blog/<slug> and /case-study/<slug>
     RewriteCond %{REQUEST_FILENAME} !-f
@@ -56,11 +83,6 @@ ErrorDocument 404 /ritwik_portfolio/404.php
     RewriteCond %{REQUEST_FILENAME} !-f
     RewriteCond %{REQUEST_FILENAME} !-d
     RewriteRule ^case-study/([a-z0-9-]+)/?$ case-study.php?slug=$1 [L,QSA]
-
-    # 4b. Hierarchical service detail routes: /service/{slug} -> {slug}.php
-    RewriteCond %{REQUEST_FILENAME} !-f
-    RewriteCond %{REQUEST_FILENAME} !-d
-    RewriteRule ^service/(best-digital-marketing-consultant|e-commerce-management-services-in-delhi|freelance-graphic-designer-in-delhi|performance-marketing-consultant-in-delhi|ppc-expert-in-delhi|product-shoot-services-in-delhi|seo-expert-in-delhi|smo-services-in-delhi|social-media-marketing-consultant-in-delhi|video-editing-services-in-delhi|website-designer-in-delhi)$ $1.php [L,QSA]
 
     # 5. Internally map extensionless URLs (e.g. /about -> about.php) when the PHP file exists
     RewriteCond %{REQUEST_FILENAME} !-d
@@ -78,3 +100,8 @@ ErrorDocument 404 /ritwik_portfolio/404.php
 <FilesMatch "\.(sql|bak)$">
     Require all denied
 </FilesMatch>
+
+<Files "llms.txt">
+    AddDefaultCharset UTF-8
+    ForceType "text/plain; charset=UTF-8"
+</Files>
