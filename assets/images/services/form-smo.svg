@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 450" fill="none">
+  <rect width="600" height="450" rx="22" fill="#F7F5F0"/>
+  <!-- Organic network constellation -->
+  <path d="M126 286C198 182 288 128 394 148C446 158 476 206 492 260" stroke="#315B55" stroke-width="2" stroke-dasharray="5 6"/>
+  <path d="M126 286C228 334 366 346 492 260" stroke="#B89B5E" stroke-width="2"/>
+  <path d="M254 226L394 148M254 226L334 316M394 148L334 316M254 226L126 286" stroke="#315B55" stroke-width="1.6" stroke-opacity="0.45"/>
+  <circle cx="126" cy="286" r="22" fill="#FFFFFF" stroke="#315B55" stroke-width="2.4"/>
+  <circle cx="126" cy="286" r="7" fill="#B89B5E"/>
+  <circle cx="254" cy="226" r="34" fill="#315B55"/>
+  <circle cx="254" cy="218" r="10" fill="#F7F5F0"/>
+  <path d="M236 244C242 232 266 232 272 244" stroke="#F7F5F0" stroke-width="2.4" stroke-linecap="round"/>
+  <circle cx="394" cy="148" r="26" fill="#FFFFFF" stroke="#B89B5E" stroke-width="2.5"/>
+  <circle cx="394" cy="148" r="8" fill="#315B55"/>
+  <circle cx="334" cy="316" r="20" fill="#B89B5E" fill-opacity="0.85"/>
+  <circle cx="492" cy="260" r="22" fill="#FFFFFF" stroke="#315B55" stroke-width="2.4"/>
+  <circle cx="492" cy="260" r="7" fill="#315B5E"/>
+</svg>

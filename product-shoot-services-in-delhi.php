@@ -1,4 +1,4 @@
-﻿<?php require_once __DIR__ . '/includes/service_urls.php'; ?>
+<?php require_once __DIR__ . '/includes/service_urls.php'; ?>
 <!DOCTYPE html>
 <html lang="en" data-theme="light">
 
@@ -44,10 +44,12 @@
       }
     }
   </style>
+  <link rel="stylesheet" href="css/service-visuals.css?v=20261231t">
+  <link rel="stylesheet" href="css/service-master-ref.css?v=20261231t">
   <?php require_once __DIR__ . '/includes/service_urls.php'; renderSiteSchemaMarkup(basename(__FILE__)); ?>
 </head>
 
-<body class="service-detail-page sr-page sr-v3">
+<body class="service-detail-page sr-page sr-v3 sv-page sv-theme-photo">
   <div id="site-preloader" class="preloader" aria-hidden="true">
     <div class="preloader-mark">
       <svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="#FFF9F3" stroke-width="2"
@@ -65,23 +67,32 @@
   <main>
     <section class="sr-hero">
       <div class="sr-container">
-        <div class="sr-hero-grid">
-          <div class="sr-hero-copy reveal">
-            <span class="sr-eyebrow">Product Shoot & Photography</span>
-            <h2>Product Photography &amp; Product Shoot Services in Delhi — Ritwik Sachdeva</h2>
-            <p>Product images are often the single biggest factor in whether a listing converts — before a customer reads a description or a review, the photo has already shaped their first impression.</p>
+        <div class="sv-content-box sv-content-box--hero">
+          <div class="sv-hero-split">
+            <div class="sv-hero-split-copy">
+              <div class="sv-hero-heading">
+          <h2>Product Photography &amp; Product Shoot Services in Delhi — Ritwik Sachdeva</h2>
+        </div>
+              <p>Product images are often the single biggest factor in whether a listing converts — before a customer reads a description or a review, the photo has already shaped their first impression.</p>
         <p>Ritwik Sachdeva provides product photography and product shoot services in Delhi for D2C brands, garment manufacturers, wholesalers, and e-commerce sellers who need images built to perform on marketplaces, Shopify stores, and catalogs — not just look good in isolation.</p>
         <a href="contact-us/" class="sr-btn-primary">Book a Consultation</a>
+            </div>
+            <div class="sv-hero-split-form">
+            <?php $heroServiceName = 'Product Shoot & Photography'; include __DIR__ . '/includes/service_hero_form.php'; ?>
           </div>
-          <?php $heroServiceName = 'Product Shoot & Photography'; include __DIR__ . '/includes/service_hero_form.php'; ?>
-        </div>
+          </div>
+          
+      </div>
       </div>
     </section>
-    <section class="sr-section">
+    <section class="sr-section sv-doodle-band">
       <div class="sr-container">
+        <div class="sv-content-box">
       <div class="service-info reveal">
+          
+
         <h3>Types of Product Shoots</h3>
-        <div class="sr-grid">
+        <div class="sr-grid" data-sv-slider data-sv-label="Types of Product Shoots">
           <article class="sr-card reveal"><h4>Pure White Background E-Commerce Shots</h4><p>Clean, marketplace-compliant white background images built for Amazon, Flipkart, and similar listing requirements.</p></article>
           <article class="sr-card reveal"><h4>Ghost Mannequin / Invisible Neck-Joint Photography</h4><p>Apparel shot to show natural garment shape and fit without a visible mannequin or model — standard for most fashion e-commerce listings.</p></article>
           <article class="sr-card reveal"><h4>Flat Lay &amp; Tabletop Styled Shoots</h4><p>Overhead or angled compositions for products that benefit from styled arrangement rather than a straight product-only shot.</p></article>
@@ -89,7 +100,7 @@
           <article class="sr-card reveal"><h4>360-Degree Product Spin Imagery</h4><p>Interactive, rotating product views for Shopify or catalog pages where shoppers benefit from seeing a product from every angle.</p></article>
           <article class="sr-card reveal"><h4>Macro &amp; Detail Shots</h4><p>Close-up imagery for texture, finish, and fine detail — particularly relevant for jewelry, fabric, and premium products where quality perception depends on visible craftsmanship.</p></article>
         </div>
-        <h3>Equipment &amp; Technical Setup</h3>
+                  <h3>Equipment &amp; Technical Setup</h3>
         <div class="sr-grid">
           <article class="sr-card reveal"><h4>Cameras</h4><p>Full-frame mirrorless bodies suited to high-resolution commercial work</p></article>
           <article class="sr-card reveal"><h4>Lighting</h4><p>Strobes, monolights, and continuous LED panels with softboxes, octaboxes, and diffusers for controlled, consistent light</p></article>
@@ -268,7 +279,8 @@
           </div>
         </div>
       </div>
-    </div>
+            </div>
+      </div>
   </section>
 </main>
 
@@ -319,6 +331,7 @@
   <script src="js/popup.js?v=20261224"></script>
   <script src="js/chatbot.js"></script>
   <script src="js/service-detail-v3.js?v=20261230"></script>
+  <script src="js/service-visuals.js?v=20261231f" defer></script>
 </body>
 
 </html>

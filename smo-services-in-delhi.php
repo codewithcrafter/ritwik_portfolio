@@ -1,4 +1,4 @@
-﻿<?php require_once __DIR__ . '/includes/service_urls.php'; ?>
+<?php require_once __DIR__ . '/includes/service_urls.php'; ?>
 <!DOCTYPE html>
 <html lang="en" data-theme="light">
 
@@ -44,10 +44,38 @@
       }
     }
   </style>
+  <link rel="stylesheet" href="css/service-visuals.css?v=20261231t">
+  <link rel="stylesheet" href="css/service-master-ref.css?v=20261231t">
   <?php require_once __DIR__ . '/includes/service_urls.php'; renderSiteSchemaMarkup(basename(__FILE__)); ?>
+  <style>
+    /* Page-specific override — /smo-services-in-delhi/ platform app logos */
+    body.sv-theme-smo main .smo-app-logo {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      margin: 0 0 14px;
+      min-height: 40px;
+    }
+
+    body.sv-theme-smo main .smo-app-logo svg {
+      width: 38px;
+      height: 38px;
+      display: block;
+      flex-shrink: 0;
+    }
+
+    body.sv-theme-smo main .smo-app-logo--duo {
+      gap: 12px;
+    }
+
+    body.sv-theme-smo main .smo-app-logo--duo svg {
+      width: 36px;
+      height: 36px;
+    }
+  </style>
 </head>
 
-<body class="service-detail-page sr-page sr-v3">
+<body class="service-detail-page sr-page sr-v3 sv-page sv-theme-smo">
   <div id="site-preloader" class="preloader" aria-hidden="true">
     <div class="preloader-mark">
       <svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="#FFF9F3" stroke-width="2"
@@ -65,59 +93,75 @@
   <main>
     <section class="sr-hero">
       <div class="sr-container">
-        <div class="sr-hero-grid">
-          <div class="sr-hero-copy reveal">
-            <span class="sr-eyebrow">SMO Services</span>
-            <h2>SMO Services in Delhi — Social Media Optimization Consultant | Ritwik Sachdeva</h2>
-            <p>Ritwik Sachdeva provides social media optimization (SMO) services in Delhi for businesses that want their social profiles to actually contribute to visibility, trust, and organic reach — not just look active.</p>
+        <div class="sv-content-box sv-content-box--hero">
+          <div class="sv-hero-split">
+            <div class="sv-hero-split-copy">
+              <div class="sv-hero-heading">
+          <h2>SMO Services in Delhi — Social Media Optimization Consultant | Ritwik Sachdeva</h2>
+        </div>
+              <p>Ritwik Sachdeva provides social media optimization (SMO) services in Delhi for businesses that want their social profiles to actually contribute to visibility, trust, and organic reach — not just look active.</p>
           <p>This is different from running paid social ads: SMO is the ongoing work of optimizing profiles, content, and engagement so a brand's social presence builds real, organic momentum over time.</p>
           <a href="contact-us/" class="sr-btn-primary">Book a Consultation</a>
+            </div>
+            <div class="sv-hero-split-form">
+            <?php $heroServiceName = 'SMO Services'; include __DIR__ . '/includes/service_hero_form.php'; ?>
           </div>
-          <?php $heroServiceName = 'SMO Services'; include __DIR__ . '/includes/service_hero_form.php'; ?>
-        </div>
+          </div>
+          
+      </div>
       </div>
     </section>
-    <section class="sr-section">
+    <section class="sr-section sv-doodle-band">
       <div class="sr-container">
+        <div class="sv-content-box">
         <div class="service-info reveal">
+          
+
           <h3>What SMO Actually Means (And How It’s Different From SMM)</h3>
-          <div class="sr-grid">
-            <article class="sr-card reveal">
+          <div class="sv-comparison-grid">
+            <article class="sr-card sv-comparison-card reveal">
               <h4>SMO — Social Media Optimization</h4>
               <p>SMO is the foundational, largely organic work – optimizing profiles, bios, visual consistency, hashtag strategy, and posting patterns so a brand’s social presence is discoverable and credible on its own.</p>
             </article>
-            <article class="sr-card reveal">
+            <article class="sr-card sv-comparison-card reveal">
               <h4>SMM — Social Media Marketing</h4>
               <p>SMM more often refers to the broader marketing activity built on top of that foundation, including paid promotion and campaign-driven content.</p>
             </article>
           </div>
-          <p>In practice, SMO is what SMM performs better on. A well-optimized profile with strong organic engagement makes every paid campaign more effective, because the audience landing on the profile sees a consistent, trustworthy brand rather than an inconsistent feed.</p>
-          <h3>How Social Media Optimization Helps SEO Ranking</h3>
+          <p class="sv-comparison-note">In practice, SMO is what SMM performs better on. A well-optimized profile with strong organic engagement makes every paid campaign more effective, because the audience landing on the profile sees a consistent, trustworthy brand rather than an inconsistent feed.</p>
+                    <div class="sv-inline-pair">
+            <div class="sv-inline-pair-copy">
+              <h3>How Social Media Optimization Helps SEO Ranking</h3>
           <p>Social signals aren’t a direct Google ranking factor the way backlinks or technical SEO are, but SMO supports SEO in a few concrete ways: optimized social profiles rank in search results for brand name searches, consistent cross-platform branding reinforces brand trust and authority building (which ties into E-E-A-T signals), and social media traffic to a website is a real, trackable channel that reduces dependence on organic search alone. A brand with strong organic social presence also tends to get referenced and linked more, which indirectly supports SEO over time.</p>
+            </div>
+            <figure class="sv-inline-visual">
+            <img src="assets/images/services/illus-smo.svg" alt="Social media profile optimization illustration featuring a curated feed grid connected to organic reach nodes" width="800" height="500" loading="lazy" decoding="async">
+          </figure>
+          </div>
           <h3>SMO Services in Delhi – Platform by Platform</h3>
-          <div class="sr-grid">
+          <div class="sr-grid" data-sv-slider data-sv-label="SMO Services Platform by Platform">
             <article class="sr-card reveal">
-              <h4>Instagram</h4>
+              <div class="smo-app-logo" role="img" aria-label="Instagram"><svg viewBox="0 0 48 48" aria-hidden="true"><defs><linearGradient id="igGrad" x1="0" y1="1" x2="1" y2="0"><stop offset="0" stop-color="#FEDA75"/><stop offset="0.3" stop-color="#FA7E1E"/><stop offset="0.6" stop-color="#D62976"/><stop offset="1" stop-color="#4F5BD5"/></linearGradient></defs><rect width="48" height="48" rx="12" fill="url(#igGrad)"/><rect x="10" y="10" width="28" height="28" rx="8" fill="none" stroke="#FFFFFF" stroke-width="3"/><circle cx="24" cy="24" r="7" fill="none" stroke="#FFFFFF" stroke-width="3"/><circle cx="33.5" cy="14.5" r="2.2" fill="#FFFFFF"/></svg></div>
               <p>Profile branding, grid layout and visual aesthetics, bio optimization with high-converting CTAs, strategic hashtag research</p>
             </article>
             <article class="sr-card reveal">
-              <h4>Facebook</h4>
+              <div class="smo-app-logo" role="img" aria-label="Facebook"><svg viewBox="0 0 48 48" aria-hidden="true"><circle cx="24" cy="24" r="22" fill="#1877F2"/><path d="M29.4 25.6l.9-5.8h-5.6v-3.8c0-1.6.8-3.1 3.3-3.1h2.5V8s-2.3-.4-4.5-.4c-4.6 0-7.6 2.8-7.6 7.8v4.4h-5.1v5.8h5.1V40h6.3V25.6h4.7z" fill="#FFFFFF"/></svg></div>
               <p>Business page setup and optimization, page categorization, CTA buttons, and content structure for organic reach</p>
             </article>
             <article class="sr-card reveal">
-              <h4>LinkedIn</h4>
+              <div class="smo-app-logo" role="img" aria-label="LinkedIn"><svg viewBox="0 0 48 48" aria-hidden="true"><rect width="48" height="48" rx="10" fill="#0A66C2"/><path d="M16.5 19.5h-5v16h5v-16zm-2.5-8c-1.7 0-3 1.3-3 2.9s1.3 2.9 3 2.9 3-1.3 3-2.9-1.3-2.9-3-2.9zm23 24h-5v-8.3c0-2-.8-3.4-2.7-3.4-1.5 0-2.3 1-2.7 1.9-.1.3-.2.8-.2 1.3v8.5h-5s.1-13.8 0-16h5v2.3c.7-1 1.9-2.6 4.7-2.6 3.4 0 5.9 2.2 5.9 7v9.3z" fill="#FFFFFF"/></svg></div>
               <p>Company page optimization and personal branding – especially relevant for B2B social media consulting and founder-led brand building</p>
             </article>
             <article class="sr-card reveal">
-              <h4>YouTube</h4>
+              <div class="smo-app-logo" role="img" aria-label="YouTube"><svg viewBox="0 0 48 48" aria-hidden="true"><rect x="2" y="9" width="44" height="30" rx="9" fill="#FF0000"/><polygon points="20,17 33,24 20,31" fill="#FFFFFF"/></svg></div>
               <p>Channel SEO and video metadata – titles, descriptions, and tags structured for discoverability, not just upload consistency</p>
             </article>
             <article class="sr-card reveal">
-              <h4>Twitter/X</h4>
+              <div class="smo-app-logo" role="img" aria-label="Twitter/X"><svg viewBox="0 0 48 48" aria-hidden="true"><rect width="48" height="48" rx="10" fill="#111111"/><path d="M32.2 12h4.2l-9.2 10.5L38 36h-8.5l-6.6-8.7L15.3 36H11l9.8-11.2L10.4 12h8.7l6 7.9L32.2 12zm-1.5 21.5h2.3L18.1 14.3h-2.5l15.1 19.2z" fill="#FFFFFF"/></svg></div>
               <p>Profile and bio optimization, positioning for the platform’s faster-moving, conversation-driven format</p>
             </article>
             <article class="sr-card reveal">
-              <h4>Pinterest &amp; Google Business Profile</h4>
+              <div class="smo-app-logo smo-app-logo--duo" role="img" aria-label="Pinterest and Google Business Profile"><svg viewBox="0 0 48 48" aria-hidden="true"><circle cx="24" cy="24" r="22" fill="#E60023"/><path d="M24.6 10C17.3 10 13 14.9 13 20.4c0 2.5 1.4 5.7 3.6 6.7.3.1.5.1.6-.2l.7-2.6c.1-.3 0-.4-.2-.7-.7-.9-1.3-2.5-1.3-4.1 0-4 3-7.8 8.1-7.8 4.4 0 7.5 3 7.5 7.2 0 4.8-2.4 8.2-5.6 8.2-1.8 0-3.1-1.5-2.7-3.3.5-2.1 1.5-4.4 1.5-5.9 0-1.4-.7-2.5-2.2-2.5-1.8 0-3.2 1.8-3.2 4.3 0 1.6.5 2.6.5 2.6l-2.1 8.9c-.4 1.8-.2 4.3 0 5.9 0 .2.2.3.4.1.2-.2 2.4-3.1 3.1-5.6l1.1-4.3c.6 1.1 2.2 2 4 2 5.3 0 9.1-4.9 9.1-11C36.6 14.4 31.8 10 24.6 10z" fill="#FFFFFF"/></svg><svg viewBox="0 0 48 48" aria-hidden="true"><rect width="48" height="48" rx="10" fill="#4285F4"/><path d="M10 18l3-7h22l3 7v3a4 4 0 0 1-7 2.6 4 4 0 0 1-7 0 4 4 0 0 1-7 0A4 4 0 0 1 10 21v-3z" fill="#FFFFFF"/><path d="M13 26h22v11H13z" fill="#FFFFFF" fill-opacity="0.92"/><rect x="21" y="30" width="6" height="7" fill="#4285F4"/></svg></div>
               <p>Social signal optimization that also supports local business promotion in Delhi and Google Maps visibility</p>
             </article>
           </div>
@@ -242,6 +286,7 @@
             <a href="contact-us/" class="sr-btn-primary">Book a Consultation</a>
           </div>
         </div>
+              </div>
       </div>
     </section>
   </main>
@@ -293,6 +338,7 @@
   <script src="js/popup.js?v=20261224"></script>
   <script src="js/chatbot.js"></script>
   <script src="js/service-detail-v3.js?v=20261230"></script>
+  <script src="js/service-visuals.js?v=20261231f" defer></script>
 </body>
 
 </html>

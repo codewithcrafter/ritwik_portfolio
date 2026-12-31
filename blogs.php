@@ -22,6 +22,7 @@ $metaDesc = ($firstBlog && trim((string) ($firstBlog['short_description'] ?? '')
   <title>Blogs | Ritwik Sachdeva</title>
   <meta name="description"
     content="<?= cmsEsc($metaDesc) ?>">
+  <link rel="canonical" href="https://ritwiksachdeva.in/blogs/">
   <meta property="og:title" content="Blogs | Ritwik Sachdeva">
   <meta property="og:description"
     content="<?= cmsEsc($metaDesc) ?>">

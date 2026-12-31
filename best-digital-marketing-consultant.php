@@ -1,4 +1,4 @@
-﻿<?php require_once __DIR__ . '/includes/service_urls.php'; ?>
+<?php require_once __DIR__ . '/includes/service_urls.php'; ?>
 <!DOCTYPE html>
 <html lang="en" data-theme="light">
 
@@ -40,10 +40,270 @@
       top: 16px;
     }
   </style>
+  <link rel="stylesheet" href="css/service-visuals.css?v=20261231t">
+  <link rel="stylesheet" href="css/service-master-ref.css?v=20261231t">
   <?php require_once __DIR__ . '/includes/service_urls.php'; renderSiteSchemaMarkup(basename(__FILE__)); ?>
+  <style>
+    /* Page-specific overrides — /best-digital-marketing-consultant/ */
+
+    /* A. Larger, bolder hero H1 & clean balanced hero spacing */
+    body.sv-theme-consult main .sv-hero-split-copy .sv-hero-heading h1 {
+      font-size: clamp(2.45rem, 4.4vw, 3.6rem) !important;
+      font-weight: 800 !important;
+      line-height: 1.07 !important;
+      letter-spacing: -0.032em !important;
+      color: #162522 !important;
+      margin: 0 0 16px !important;
+      max-width: 14ch !important;
+    }
+
+    body.sv-theme-consult main #brand-strategy {
+      padding-top: 48px !important;
+    }
+
+    body.sv-theme-consult main .sv-hero-split {
+      align-items: flex-start !important;
+      gap: clamp(40px, 5vw, 72px) !important;
+    }
+
+    body.sv-theme-consult main .sv-hero-split-copy .sv-hero-heading {
+      margin-top: 0 !important;
+      padding-top: 0 !important;
+    }
+
+    /* C. Seamless infinite horizontal brand logo marquee */
+    body.sv-theme-consult main .bd-marquee {
+      position: relative;
+      overflow: hidden;
+      width: 100%;
+      padding: 18px 0;
+      -webkit-mask-image: linear-gradient(90deg, transparent 0%, #000 8%, #000 92%, transparent 100%);
+      mask-image: linear-gradient(90deg, transparent 0%, #000 8%, #000 92%, transparent 100%);
+    }
+
+    body.sv-theme-consult main .bd-marquee-track {
+      display: flex;
+      align-items: center;
+      width: max-content;
+      gap: 28px;
+      animation: bd-marquee-scroll 26s linear infinite;
+    }
+
+    body.sv-theme-consult main .bd-marquee:hover .bd-marquee-track {
+      animation-play-state: paused;
+    }
+
+    body.sv-theme-consult main .bd-marquee-item {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      width: 188px;
+      height: 88px;
+      padding: 14px 20px;
+      border-radius: 16px;
+      background: #FFFFFF;
+      border: 1px solid rgba(49, 91, 85, 0.14);
+      box-shadow: 0 10px 24px -18px rgba(29, 46, 43, 0.2);
+      flex-shrink: 0;
+      box-sizing: border-box;
+    }
+
+    body.sv-theme-consult main .bd-marquee-item img {
+      max-width: 100%;
+      max-height: 58px;
+      width: auto;
+      height: auto;
+      object-fit: contain;
+      display: block;
+    }
+
+    @keyframes bd-marquee-scroll {
+      0% { transform: translateX(0); }
+      100% { transform: translateX(calc(-50% - 14px)); }
+    }
+
+    /* D. Clean aligned 4-column Statistics row */
+    body.sv-theme-consult main .bd-stats-grid {
+      display: grid;
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+      gap: 22px;
+      width: 100%;
+      max-width: 100%;
+      margin: 28px 0 8px;
+      align-items: stretch;
+    }
+
+    body.sv-theme-consult main .bd-stat-card {
+      display: flex;
+      flex-direction: column-reverse;
+      justify-content: center;
+      align-items: center;
+      text-align: center;
+      gap: 10px;
+      padding: 32px 22px;
+      border-radius: 18px;
+      background: #FFFFFF;
+      border: 1px solid rgba(49, 91, 85, 0.14);
+      border-top: 4px solid #315B55;
+      box-shadow: 0 14px 32px -24px rgba(29, 46, 43, 0.22);
+      box-sizing: border-box;
+      transition: transform 240ms cubic-bezier(0.22, 1, 0.36, 1), box-shadow 240ms ease;
+    }
+
+    body.sv-theme-consult main .bd-stat-card:nth-child(even) {
+      background: #FAF8F4;
+      border-color: rgba(184, 155, 94, 0.3);
+      border-top-color: #B89B5E;
+    }
+
+    body.sv-theme-consult main .bd-stat-card:hover {
+      transform: translateY(-4px);
+      box-shadow: 0 22px 42px -24px rgba(29, 46, 43, 0.28);
+    }
+
+    body.sv-theme-consult main .bd-stat-card p {
+      font-size: clamp(2.15rem, 3.2vw, 2.95rem) !important;
+      font-weight: 800 !important;
+      line-height: 1.05 !important;
+      letter-spacing: -0.025em !important;
+      color: #1D2E2B !important;
+      margin: 0 !important;
+      white-space: nowrap !important;
+      text-align: center !important;
+    }
+
+    body.sv-theme-consult main .bd-stat-card h3 {
+      font-size: 0.98rem !important;
+      font-weight: 600 !important;
+      line-height: 1.38 !important;
+      color: #46514F !important;
+      margin: 0 !important;
+      text-align: center !important;
+    }
+
+    @media (max-width: 960px) {
+      body.sv-theme-consult main .bd-stats-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+      }
+    }
+
+    @media (max-width: 640px) {
+      body.sv-theme-consult main .bd-stats-grid {
+        grid-template-columns: 1fr;
+        gap: 16px;
+      }
+
+      body.sv-theme-consult main .bd-marquee-item {
+        width: 152px;
+        height: 76px;
+        padding: 12px 16px;
+      }
+
+      body.sv-theme-consult main .bd-marquee-item img {
+        max-height: 48px;
+      }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      body.sv-theme-consult main .bd-marquee-track {
+        animation: none;
+        flex-wrap: wrap;
+        width: 100%;
+        justify-content: center;
+      }
+      body.sv-theme-consult main .bd-marquee-item--dup {
+        display: none;
+      }
+      body.sv-theme-consult main .bd-stat-card {
+        transition: none;
+      }
+    }
+  
+    /* Our Results — 7-image seamless horizontal marquee (page-scoped) */
+    body.sv-theme-consult main .bd-results-marquee {
+      position: relative;
+      overflow: hidden;
+      width: 100%;
+      padding: 18px 0;
+      -webkit-mask-image: linear-gradient(90deg, transparent 0%, #000 5%, #000 95%, transparent 100%);
+      mask-image: linear-gradient(90deg, transparent 0%, #000 5%, #000 95%, transparent 100%);
+    }
+
+    body.sv-theme-consult main .bd-results-track {
+      display: flex;
+      align-items: center;
+      width: max-content;
+      gap: 24px;
+      animation: bd-results-scroll 34s linear infinite;
+    }
+
+    body.sv-theme-consult main .bd-results-marquee:hover .bd-results-track {
+      animation-play-state: paused;
+    }
+
+    body.sv-theme-consult main .bd-results-item {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      width: 340px;
+      height: 260px;
+      padding: 10px;
+      border-radius: 16px;
+      background: #FFFFFF;
+      border: 1px solid rgba(49, 91, 85, 0.14);
+      box-shadow: 0 12px 26px -18px rgba(29, 46, 43, 0.22);
+      flex-shrink: 0;
+      box-sizing: border-box;
+      overflow: hidden;
+    }
+
+    body.sv-theme-consult main .bd-results-item img {
+      max-width: 100%;
+      max-height: 100%;
+      width: auto;
+      height: auto;
+      object-fit: contain;
+      display: block;
+      border-radius: 10px;
+    }
+
+    @keyframes bd-results-scroll {
+      0% { transform: translateX(0); }
+      100% { transform: translateX(calc(-50% - 12px)); }
+    }
+
+    @media (max-width: 640px) {
+      body.sv-theme-consult main .bd-results-item {
+        width: 260px;
+        height: 200px;
+        padding: 8px;
+      }
+
+      body.sv-theme-consult main .bd-results-track {
+        gap: 16px;
+      }
+
+      @keyframes bd-results-scroll {
+        0% { transform: translateX(0); }
+        100% { transform: translateX(calc(-50% - 8px)); }
+      }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      body.sv-theme-consult main .bd-results-track {
+        animation: none;
+        flex-wrap: wrap;
+        width: 100%;
+        justify-content: center;
+      }
+      body.sv-theme-consult main .bd-results-item--dup {
+        display: none;
+      }
+    }
+  </style>
 </head>
 
-<body class="service-detail-page sr-page sr-v3">
+<body class="service-detail-page sr-page sr-v3 sv-page sv-theme-consult">
   <a class="skip-link" href="<?= $siteBase ?>best-digital-marketing-consultant/#main-content">Skip to content</a>
   <div id="site-preloader" class="preloader" aria-hidden="true">
     <div class="preloader-mark">
@@ -60,30 +320,33 @@
   <?php include __DIR__ . '/includes/header.php'; ?>
 
   <main id="main-content">
-    <section id="brand-strategy" class="service-showcase-band">
+    <section id="brand-strategy" class="service-showcase-band sv-doodle-band">
       <div class="sr-container">
-        <div class="service-row reveal">
-          <div class="service-visual">
-            <div class="service-visual-inner">
-              <img src="assets/images/service-strategy.svg"
-                alt="Brand positioning matrix and core brand strategy pillars" width="800" height="600">
-            </div>
-          </div>
-          <div class="service-info">
-            <span class="eyebrow">WHO WE ARE</span>
-            <h1>THE BEST<br>MARKETING<br>CONSULTANT IN<br>DELHI</h1>
+        <div class="sv-content-box sv-content-box--hero">
+          <div class="sv-hero-split">
+            <div class="sv-hero-split-copy">
+              <div class="sv-hero-heading">
+          <h1>THE BEST<br>MARKETING<br>CONSULTANT IN<br>DELHI</h1>
+        </div>
+              <span class="eyebrow">WHO WE ARE</span>
+            
             <p>Ritwik Sachdeva is a performance-focused best digital marketing consultant based in Delhi, helping brands grow through strategic SEO, social media marketing, and paid advertising.</p>
             <p>With a deep understanding of audience behavior and data-driven marketing, Ritwik creates campaigns that increase visibility, generate quality leads, and deliver measurable results not just impressions. Every strategy is customized, transparent, and aligned with business goals, making him a trusted choice for startups, entrepreneurs, and growing brands looking for real digital growth.</p>
             <p>Ritwik Sachdeva Digital Marketing Consultant</p>
-            <h2>Ritwik Sachdeva</h2>
-            <p>Digital Marketing Consultant</p>
+            </div>
+            <div id="strategy-call-form" class="sv-hero-split-form">
+              <?php $heroServiceName = 'Digital Marketing Consulting'; include __DIR__ . '/includes/service_hero_form.php'; ?>
+            </div>
           </div>
-        </div>
+      </div>
       </div>
     </section>
 
     <section class="section-pad home-band-alt">
       <div class="sr-container">
+        <div class="sv-content-box">
+          
+
         <div class="section-header reveal">
           <h2>Proven Digital Impact</h2>
           <p>Real numbers that showcase performance, consistency, and measurable growth.</p>
@@ -102,15 +365,17 @@
             <p>Marketing Campaigns Executed</p>
           </article>
         </div>
+              </div>
       </div>
     </section>
 
-    <section class="sr-section">
+    <section class="sr-section sv-doodle-band">
       <div class="sr-container">
+        <div class="sv-content-box">
         <div class="section-header reveal">
           <h2>Our Digital Marketing Services</h2>
         </div>
-        <div class="home-services-grid">
+        <div class="home-services-grid" data-sv-slider data-sv-label="Our Digital Marketing Services">
           <article class="sr-card reveal">
             <h3>Web Design &amp; Development</h3>
             <p>We create fast, responsive and high-converting websites tailored for your business growth.</p>
@@ -136,69 +401,92 @@
             <p>Improve your Google rankings and drive organic traffic with proven SEO strategies.</p>
           </article>
         </div>
+              </div>
       </div>
     </section>
 
     <section class="section-pad home-band-alt">
       <div class="sr-container">
+        <div class="sv-content-box">
         <div class="section-header reveal">
           <h2>Trusted by Leading Brands</h2>
         </div>
-        <div class="home-results-grid">
-          <article class="home-result-card reveal"><h3>Tracktripper Logo</h3></article>
-          <article class="home-result-card reveal"><h3>Raise India Foundation Logo</h3></article>
-          <article class="home-result-card reveal"><h3>Delhi-6 Restaurant Logo</h3></article>
-          <article class="home-result-card reveal"><h3>Printex Logo</h3></article>
-          <article class="home-result-card reveal"><h3>Harichand Steel Logo</h3></article>
+        <div class="bd-marquee" aria-label="Trusted by Leading Brands">
+          <div class="bd-marquee-track">
+            <div class="bd-marquee-item"><img src="assets/images/brands/trektripper.webp" alt="Trektripper OPC Private Limited" loading="lazy" decoding="async"></div>
+            <div class="bd-marquee-item"><img src="assets/images/brands/raise-india-foundation.webp" alt="Raise India Foundation" loading="lazy" decoding="async"></div>
+            <div class="bd-marquee-item"><img src="assets/images/brands/delhi-6.webp" alt="Delhi-6 Restaurant" loading="lazy" decoding="async"></div>
+            <div class="bd-marquee-item"><img src="assets/images/brands/printex.webp" alt="Printex" loading="lazy" decoding="async"></div>
+            <div class="bd-marquee-item"><img src="assets/images/brands/harichand-steel.jpeg" alt="Harichand Steel" loading="lazy" decoding="async"></div>
+            <div class="bd-marquee-item bd-marquee-item--dup" aria-hidden="true"><img src="assets/images/brands/trektripper.webp" alt="" loading="lazy" decoding="async"></div>
+            <div class="bd-marquee-item bd-marquee-item--dup" aria-hidden="true"><img src="assets/images/brands/raise-india-foundation.webp" alt="" loading="lazy" decoding="async"></div>
+            <div class="bd-marquee-item bd-marquee-item--dup" aria-hidden="true"><img src="assets/images/brands/delhi-6.webp" alt="" loading="lazy" decoding="async"></div>
+            <div class="bd-marquee-item bd-marquee-item--dup" aria-hidden="true"><img src="assets/images/brands/printex.webp" alt="" loading="lazy" decoding="async"></div>
+            <div class="bd-marquee-item bd-marquee-item--dup" aria-hidden="true"><img src="assets/images/brands/harichand-steel.jpeg" alt="" loading="lazy" decoding="async"></div>
+          </div>
         </div>
+              </div>
       </div>
     </section>
 
-    <section class="sr-section">
+    <section class="sr-section sv-doodle-band">
       <div class="sr-container">
+        <div class="sv-content-box">
         <div class="section-header reveal">
           <h2>🚀 Our Results</h2>
         </div>
-        <div class="home-results-grid">
-          <article class="home-result-card reveal"><h3>Client result 1</h3></article>
-          <article class="home-result-card reveal"><h3>Client result 2</h3></article>
-          <article class="home-result-card reveal"><h3>Client result 3</h3></article>
-          <article class="home-result-card reveal"><h3>Client result 4</h3></article>
-          <article class="home-result-card reveal"><h3>Client result 5</h3></article>
-          <article class="home-result-card reveal"><h3>Client result 6</h3></article>
-          <article class="home-result-card reveal"><h3>Client result 7</h3></article>
+        <div class="bd-results-marquee" aria-label="Our Results">
+          <div class="bd-results-track">
+            <div class="bd-results-item"><img src="assets/images/results/client-result-1.webp" alt="Instagram views, reach, interactions, and follows analytics dashboard result" loading="lazy" decoding="async"></div>
+            <div class="bd-results-item"><img src="assets/images/results/client-result-2.webp" alt="Meta ads performance overview showing profile visits and cost per result" loading="lazy" decoding="async"></div>
+            <div class="bd-results-item"><img src="assets/images/results/client-result-3.webp" alt="Social media views analytics graph showing 584.4K views" loading="lazy" decoding="async"></div>
+            <div class="bd-results-item"><img src="assets/images/results/client-result-4.webp" alt="Views growth analytics chart showing 4.0M views" loading="lazy" decoding="async"></div>
+            <div class="bd-results-item"><img src="assets/images/results/client-result-5.webp" alt="Reach growth analytics chart showing 2.4M reach" loading="lazy" decoding="async"></div>
+            <div class="bd-results-item"><img src="assets/images/results/client-result-6.webp" alt="Campaign metrics table showing CTR, average CPC, cost, and conversion rate" loading="lazy" decoding="async"></div>
+            <div class="bd-results-item"><img src="assets/images/results/client-result-7.webp" alt="Social media views, reach, interactions, and follows results summary" loading="lazy" decoding="async"></div>
+            <div class="bd-results-item bd-results-item--dup" aria-hidden="true"><img src="assets/images/results/client-result-1.webp" alt="" loading="lazy" decoding="async"></div>
+            <div class="bd-results-item bd-results-item--dup" aria-hidden="true"><img src="assets/images/results/client-result-2.webp" alt="" loading="lazy" decoding="async"></div>
+            <div class="bd-results-item bd-results-item--dup" aria-hidden="true"><img src="assets/images/results/client-result-3.webp" alt="" loading="lazy" decoding="async"></div>
+            <div class="bd-results-item bd-results-item--dup" aria-hidden="true"><img src="assets/images/results/client-result-4.webp" alt="" loading="lazy" decoding="async"></div>
+            <div class="bd-results-item bd-results-item--dup" aria-hidden="true"><img src="assets/images/results/client-result-5.webp" alt="" loading="lazy" decoding="async"></div>
+            <div class="bd-results-item bd-results-item--dup" aria-hidden="true"><img src="assets/images/results/client-result-6.webp" alt="" loading="lazy" decoding="async"></div>
+            <div class="bd-results-item bd-results-item--dup" aria-hidden="true"><img src="assets/images/results/client-result-7.webp" alt="" loading="lazy" decoding="async"></div>
+          </div>
         </div>
+              </div>
       </div>
     </section>
 
     <section class="section-pad home-band-alt">
       <div class="sr-container">
+        <div class="sv-content-box">
         <div class="reveal">
           <h2>Digital Marketing Results That Speak for Themselves</h2>
           <p class="home-results-intro">I help brands grow through data-driven digital marketing strategies focused on visibility, leads, and revenue. Every campaign is optimized for performance, scalability, and long-term success—because numbers matter more than promises.</p>
         </div>
-        <div class="home-results-grid">
-          <article class="home-result-card reveal">
+        <div class="bd-stats-grid">
+          <article class="bd-stat-card reveal">
             <h3>Years of experience</h3>
             <p>6</p>
           </article>
-          <article class="home-result-card reveal">
+          <article class="bd-stat-card reveal">
             <h3>Qualified Leads Generated</h3>
-            <p>100<br>K</p>
+            <p>100K</p>
           </article>
-          <article class="home-result-card reveal">
+          <article class="bd-stat-card reveal">
             <h3>Brands Scaled</h3>
-            <p>120<br>+</p>
+            <p>120+</p>
           </article>
-          <article class="home-result-card reveal">
+          <article class="bd-stat-card reveal">
             <h3>Client Satisfaction Rate</h3>
-            <p>98<br>%</p>
+            <p>98%</p>
           </article>
         </div>
+              </div>
       </div>
     </section>
 
-    <section class="sr-section">
+    <section class="sr-section sv-doodle-band">
       <div class="sr-container">
         <div class="sr-cta-banner reveal">
           <div class="cta-banner-content">
@@ -214,6 +502,7 @@
 
     <section class="section-pad home-band-alt">
       <div class="sr-container">
+        <div class="sv-content-box">
         <div class="section-header reveal">
           <h2>The Person Behind The Work</h2>
           <h3>About Ritwik Sachdeva</h3>
@@ -240,43 +529,12 @@
             <p>Clients value his transparent communication and realistic growth approach over unrealistic marketing promises.</p>
           </article>
         </div>
+              </div>
       </div>
     </section>
 
-    <section id="strategy-call-form" class="section-pad contact-form-band">
+    <section class="section-pad contact-form-band">
       <div class="sr-container">
-        <div class="compact-form-card contact-form-wrapper reveal">
-          <div class="contact-form-header">
-            <h2><a href="contact-us/">Schedule Your Free Strategy Call Today</a></h2>
-            <p class="contact-form-intro">Book a 1-on-1 strategy call with Ritwik Sachdeva to identify growth opportunities, fix leaks in your marketing funnel, and create a clear action plan focused on ROI.</p>
-          </div>
-          <form id="consultant-contact-form" data-portfolio-form="main" novalidate>
-            <div class="form-grid-2">
-              <div class="form-group">
-                <label class="form-label" for="consultant-name">Name *</label>
-                <input class="form-control" id="consultant-name" name="name" type="text" required>
-                <div class="field-error"></div>
-              </div>
-              <div class="form-group">
-                <label class="form-label" for="consultant-email">Email *</label>
-                <input class="form-control" id="consultant-email" name="email" type="email" required>
-                <div class="field-error"></div>
-              </div>
-            </div>
-            <div class="form-group">
-              <label class="form-label" for="consultant-email-message">Email Message</label>
-              <input class="form-control" id="consultant-email-message" name="email_message" type="text">
-              <div class="field-error"></div>
-            </div>
-            <div class="form-group">
-              <label class="form-label" for="consultant-message">Message</label>
-              <textarea class="form-control" id="consultant-message" name="message" rows="5"></textarea>
-              <div class="field-error"></div>
-            </div>
-            <button type="submit" class="btn btn-primary contact-submit-btn">Submit</button>
-            <div class="form-feedback" aria-live="polite"></div>
-          </form>
-        </div>
         <div class="sr-cta-banner reveal" style="margin-top:40px;">
           <div class="cta-banner-content">
             <h2>Want to Talk About Your Marketing?</h2>
@@ -337,6 +595,7 @@
   <script src="js/popup.js?v=20261224"></script>
   <script src="js/chatbot.js"></script>
   <script src="js/service-detail-v3.js?v=20261230"></script>
+  <script src="js/service-visuals.js?v=20261231f" defer></script>
 </body>
 
 </html>

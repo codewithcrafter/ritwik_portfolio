@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" fill="none">
+  <rect width="800" height="500" rx="24" fill="#F7F5F0"/>
+  <circle cx="400" cy="240" r="185" fill="#EAE6DF" fill-opacity="0.55"/>
+  <!-- Softbox light beam -->
+  <polygon points="160,120 230,90 430,275 300,340" fill="#B89B5E" fill-opacity="0.1"/>
+  <!-- Softbox stand -->
+  <path d="M126 140L198 76L238 118L164 182Z" fill="#1D2E2B" fill-opacity="0.9"/>
+  <path d="M198 76L238 118L218 148L164 182" stroke="#B89B5E" stroke-width="2"/>
+  <line x1="170" y1="170" x2="170" y2="415" stroke="#315B55" stroke-width="3" stroke-linecap="round"/>
+  <path d="M170 365L120 422M170 365L220 422" stroke="#315B55" stroke-width="2.5" stroke-linecap="round"/>
+  <!-- Travertine plinth & ceramic bottles -->
+  <rect x="330" y="348" width="160" height="70" rx="4" fill="#EAE6DF" stroke="#315B55" stroke-width="2"/>
+  <rect x="305" y="400" width="210" height="20" rx="3" fill="#D9D3C7"/>
+  <!-- Tall bottle -->
+  <rect x="366" y="218" width="46" height="130" rx="14" fill="#315B55"/>
+  <rect x="380" y="196" width="18" height="22" rx="3" fill="#B89B5E"/>
+  <line x1="378" y1="240" x2="378" y2="322" stroke="#FFFFFF" stroke-opacity="0.35" stroke-width="3" stroke-linecap="round"/>
+  <!-- Short jar -->
+  <rect x="424" y="278" width="44" height="70" rx="10" fill="#FFFFFF" stroke="#315B55" stroke-width="2"/>
+  <rect x="432" y="264" width="28" height="14" rx="3" fill="#B89B5E"/>
+  <!-- Camera on tripod -->
+  <rect x="576" y="206" width="112" height="74" rx="12" fill="#1D2E2B"/>
+  <rect x="596" y="190" width="38" height="16" rx="4" fill="#315B55"/>
+  <rect x="546" y="220" width="30" height="46" rx="4" fill="#315B55"/>
+  <circle cx="546" cy="243" r="10" fill="#B89B5E"/>
+  <line x1="632" y1="280" x2="632" y2="420" stroke="#315B55" stroke-width="3" stroke-linecap="round"/>
+  <path d="M632 340L578 422M632 340L686 422" stroke="#315B55" stroke-width="2.5" stroke-linecap="round"/>
+  <!-- Viewfinder crop guides -->
+  <path d="M312 178V154H336M484 154H508V178" stroke="#B89B5E" stroke-width="2" stroke-linecap="round"/>
+</svg>

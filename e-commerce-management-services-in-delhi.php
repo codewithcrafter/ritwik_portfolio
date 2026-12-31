@@ -1,4 +1,4 @@
-﻿<?php require_once __DIR__ . '/includes/service_urls.php'; ?>
+<?php require_once __DIR__ . '/includes/service_urls.php'; ?>
 <!DOCTYPE html>
 <html lang="en" data-theme="light">
 
@@ -46,6 +46,7 @@
       }
     }
   </style>
+  <link rel="stylesheet" href="css/service-visuals.css?v=20261231t">
   <?php require_once __DIR__ . '/includes/service_urls.php'; renderSiteSchemaMarkup(basename(__FILE__)); ?>
   <style>
     .ecom-v2 .sr-grid-4x2 { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 20px; margin-top: 24px; }
@@ -53,10 +54,328 @@
     .ecom-v2 .sr-cta-banner .sr-btn-primary:hover { background: #F7F5F0; }
     @media (max-width: 1024px) { .ecom-v2 .sr-grid-4x2 { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
     @media (max-width: 640px) { .ecom-v2 .sr-grid-4x2 { grid-template-columns: 1fr; } }
+
+    /* ======================================================================
+       Page-Specific Overrides — /e-commerce-management-services-in-delhi/
+       Scoped exclusively to body.ecom-v2 (zero effect on any other page)
+       ====================================================================== */
+
+    /* 1. Full-width "E-Commerce Management Services in Delhi" heading + 2-col cards below */
+    body.ecom-v2 main .ec-b-editorial {
+      display: flex !important;
+      flex-direction: column !important;
+      gap: 32px !important;
+      width: 100% !important;
+      max-width: 100% !important;
+    }
+    body.ecom-v2 main .ec-b-editorial-left,
+    body.ecom-v2 main .ec-b-editorial-left .ec-b-head {
+      width: 100% !important;
+      max-width: 100% !important;
+      margin: 0 !important;
+    }
+    body.ecom-v2 main .ec-b-editorial-left h2 {
+      width: 100% !important;
+      max-width: none !important;
+      font-size: clamp(1.9rem, 3vw, 2.55rem) !important;
+      line-height: 1.18 !important;
+      letter-spacing: -0.025em !important;
+      text-align: left !important;
+      margin: 0 !important;
+    }
+    body.ecom-v2 main .ec-b-editorial .ec-b-panels {
+      display: grid !important;
+      grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+      gap: 28px !important;
+      width: 100% !important;
+      max-width: 100% !important;
+      align-items: stretch !important;
+    }
+    body.ecom-v2 main .ec-b-editorial .ec-b-panel {
+      display: flex !important;
+      flex-direction: column !important;
+      height: 100% !important;
+      padding: 32px 30px !important;
+      border-radius: 18px !important;
+      border: 1px solid rgba(49, 91, 85, 0.14) !important;
+      box-shadow: 0 14px 32px -24px rgba(29, 46, 43, 0.22) !important;
+      transition: transform 240ms cubic-bezier(0.22, 1, 0.36, 1), box-shadow 240ms ease !important;
+    }
+    body.ecom-v2 main .ec-b-editorial .ec-b-panel:first-child {
+      background: #FFFFFF !important;
+      border-top: 4px solid #315B55 !important;
+    }
+    body.ecom-v2 main .ec-b-editorial .ec-b-panel:nth-child(2) {
+      background: #FAF8F4 !important;
+      border-top: 4px solid #B89B5E !important;
+    }
+    body.ecom-v2 main .ec-b-editorial .ec-b-panel:hover {
+      transform: translateY(-4px) !important;
+      box-shadow: 0 22px 42px -24px rgba(29, 46, 43, 0.28) !important;
+    }
+    body.ecom-v2 main .ec-b-editorial .ec-b-panel-head {
+      display: flex !important;
+      flex-direction: row !important;
+      align-items: center !important;
+      gap: 14px !important;
+      margin-bottom: 16px !important;
+    }
+    body.ecom-v2 main .ec-b-editorial .ec-b-panel h3 {
+      margin: 0 !important;
+      font-size: 1.2rem !important;
+      line-height: 1.32 !important;
+      text-align: left !important;
+    }
+    body.ecom-v2 main .ec-b-editorial .ec-b-panel p {
+      margin: 0 !important;
+      line-height: 1.78 !important;
+      text-align: left !important;
+    }
+
+    /* 2. Visually varied section designs (S6 In-House, S7 Compliance, S8 RTO, S9 Pricing) */
+    body.ecom-v2 main .ec-b-inhouse-layout {
+      display: grid !important;
+      grid-template-columns: minmax(0, 0.42fr) minmax(0, 0.58fr) !important;
+      align-items: start !important;
+      gap: clamp(24px, 4vw, 56px) !important;
+      width: 100% !important;
+      padding: 8px 0 !important;
+    }
+    body.ecom-v2 main .ec-b-inhouse-layout .ec-b-head { margin: 0 !important; }
+    body.ecom-v2 main .ec-b-inhouse-layout h2 {
+      font-size: clamp(1.7rem, 2.5vw, 2.2rem) !important;
+      line-height: 1.2 !important;
+      margin: 0 !important;
+    }
+    body.ecom-v2 main .ec-b-inhouse-layout > p {
+      margin: 0 !important;
+      padding-left: 28px !important;
+      border-left: 3px solid #B89B5E !important;
+      font-size: 1.05rem !important;
+      line-height: 1.82 !important;
+      color: #3C4745 !important;
+      max-width: none !important;
+    }
+
+    body.ecom-v2 main .ec-b-compliance {
+      display: grid !important;
+      grid-template-columns: auto minmax(0, 1fr) !important;
+      align-items: start !important;
+      gap: 24px !important;
+      padding: 36px 38px !important;
+      background: #FFFFFF !important;
+      border: 1px solid rgba(49, 91, 85, 0.14) !important;
+      border-left: 5px solid #B89B5E !important;
+      border-radius: 18px !important;
+      box-shadow: 0 18px 38px -28px rgba(29, 46, 43, 0.24) !important;
+      max-width: 100% !important;
+    }
+    body.ecom-v2 main .ec-b-compliance .ec-b-icon {
+      width: 48px !important;
+      height: 48px !important;
+      border-radius: 14px !important;
+      background: rgba(184, 155, 94, 0.14) !important;
+      color: #8F743D !important;
+    }
+    body.ecom-v2 main .ec-b-compliance h2 { margin: 0 0 12px !important; }
+    body.ecom-v2 main .ec-b-compliance p { margin: 0 !important; max-width: 78ch !important; line-height: 1.8 !important; }
+
+    body.ecom-v2 main .ec-b-rto-layout {
+      display: grid !important;
+      grid-template-columns: minmax(0, 0.56fr) minmax(0, 0.44fr) !important;
+      align-items: center !important;
+      gap: clamp(24px, 4vw, 56px) !important;
+      padding-top: 28px !important;
+      border-top: 2px solid rgba(49, 91, 85, 0.16) !important;
+    }
+    body.ecom-v2 main .ec-b-rto-layout .ec-b-head { order: 2 !important; margin: 0 !important; }
+    body.ecom-v2 main .ec-b-rto-layout > p { order: 1 !important; margin: 0 !important; font-size: 1.04rem !important; line-height: 1.82 !important; max-width: none !important; }
+
+    body.ecom-v2 main .ec-b-pricing-layout {
+      padding: 40px 42px !important;
+      background: linear-gradient(135deg, #FAF8F4 0%, #F1EDE4 100%) !important;
+      border: 1px solid rgba(49, 91, 85, 0.14) !important;
+      border-top: 4px solid #315B55 !important;
+      border-radius: 20px !important;
+    }
+    body.ecom-v2 main .ec-b-pricing-layout .ec-b-head { margin: 0 0 16px !important; }
+    body.ecom-v2 main .ec-b-pricing-layout > p { margin: 0 !important; font-size: 1.04rem !important; line-height: 1.82 !important; max-width: 82ch !important; }
+
+    @media (max-width: 900px) {
+      body.ecom-v2 main .ec-b-editorial .ec-b-panels,
+      body.ecom-v2 main .ec-b-inhouse-layout,
+      body.ecom-v2 main .ec-b-rto-layout {
+        grid-template-columns: 1fr !important;
+        gap: 20px !important;
+      }
+      body.ecom-v2 main .ec-b-inhouse-layout > p { padding-left: 18px !important; }
+      body.ecom-v2 main .ec-b-rto-layout .ec-b-head { order: 1 !important; }
+      body.ecom-v2 main .ec-b-rto-layout > p { order: 2 !important; }
+    }
+    @media (max-width: 640px) {
+      body.ecom-v2 main .ec-b-editorial .ec-b-panel,
+      body.ecom-v2 main .ec-b-compliance,
+      body.ecom-v2 main .ec-b-pricing-layout {
+        padding: 22px 20px !important;
+      }
+      body.ecom-v2 main .ec-b-compliance {
+        grid-template-columns: 1fr !important;
+        gap: 14px !important;
+      }
+    }
+  
+    /* ======================================================================
+       2-Card-Per-Row Redesign: S6, S8+S9, S10 (S7 Protected & Untouched)
+       ====================================================================== */
+    body.ecom-v2 main .ec-b-pair-grid {
+      display: grid !important;
+      grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+      gap: 28px !important;
+      width: 100% !important;
+      max-width: 100% !important;
+      align-items: stretch !important;
+    }
+
+    body.ecom-v2 main .ec-b-pair-card {
+      display: flex !important;
+      flex-direction: column !important;
+      justify-content: flex-start !important;
+      height: 100% !important;
+      min-width: 0 !important;
+      padding: 34px 32px !important;
+      border-radius: 18px !important;
+      box-sizing: border-box !important;
+      text-align: left !important;
+      transition: transform 240ms cubic-bezier(0.22, 1, 0.36, 1), box-shadow 240ms ease, border-color 220ms ease !important;
+    }
+
+    body.ecom-v2 main .ec-b-pair-card:hover {
+      transform: translateY(-4px) !important;
+    }
+
+    body.ecom-v2 main .ec-b-pair-card h2 {
+      font-size: clamp(1.45rem, 2.2vw, 1.85rem) !important;
+      line-height: 1.24 !important;
+      letter-spacing: -0.02em !important;
+      margin: 0 0 16px !important;
+      max-width: none !important;
+      text-align: left !important;
+    }
+
+    body.ecom-v2 main .ec-b-pair-card p {
+      font-size: 1.01rem !important;
+      line-height: 1.8 !important;
+      margin: 0 !important;
+      max-width: none !important;
+      text-align: left !important;
+    }
+
+    /* Row 1 (S6: In-House vs Outsourcing) — crisp white + warm ivory pair */
+    body.ecom-v2 main .ec-b-pair-grid--inhouse .ec-b-pair-card--a {
+      background: #FFFFFF !important;
+      border: 1px solid rgba(49, 91, 85, 0.14) !important;
+      border-top: 4px solid #315B55 !important;
+      box-shadow: 0 14px 32px -24px rgba(29, 46, 43, 0.22) !important;
+    }
+    body.ecom-v2 main .ec-b-pair-grid--inhouse .ec-b-pair-card--b {
+      background: #FAF8F4 !important;
+      border: 1px solid rgba(184, 155, 94, 0.28) !important;
+      border-top: 4px solid #B89B5E !important;
+      box-shadow: 0 14px 32px -24px rgba(29, 46, 43, 0.18) !important;
+      justify-content: center !important;
+    }
+
+    /* Row 2 (S8 Reducing RTO/DTO + S9 Pricing Models) — clean asymmetric surface pair */
+    body.ecom-v2 main .ec-b-pair-grid--ops .ec-b-pair-card--a {
+      background: #FFFFFF !important;
+      border: 1px solid rgba(49, 91, 85, 0.14) !important;
+      border-left: 4px solid #315B55 !important;
+      box-shadow: 0 16px 34px -26px rgba(29, 46, 43, 0.24) !important;
+    }
+    body.ecom-v2 main .ec-b-pair-grid--ops .ec-b-pair-card--b {
+      background: linear-gradient(155deg, #FFFFFF 0%, #F4F0E8 100%) !important;
+      border: 1px solid rgba(184, 155, 94, 0.3) !important;
+      border-left: 4px solid #B89B5E !important;
+      box-shadow: 0 16px 34px -26px rgba(29, 46, 43, 0.22) !important;
+    }
+
+    /* Row 3 (S10 Choosing the Right Partner — dark green translucent glass pair) */
+    body.ecom-v2 main .ec-b-pair-grid--dark .ec-b-pair-card--a {
+      background: rgba(255, 255, 255, 0.06) !important;
+      border: 1px solid rgba(255, 255, 255, 0.14) !important;
+      border-top: 3px solid #B89B5E !important;
+      box-shadow: 0 20px 40px -28px rgba(0, 0, 0, 0.45) !important;
+    }
+    body.ecom-v2 main .ec-b-pair-grid--dark .ec-b-pair-card--b {
+      background: rgba(255, 255, 255, 0.09) !important;
+      border: 1px solid rgba(184, 155, 94, 0.3) !important;
+      border-top: 3px solid rgba(255, 255, 255, 0.42) !important;
+      box-shadow: 0 20px 40px -28px rgba(0, 0, 0, 0.45) !important;
+      justify-content: center !important;
+    }
+    body.ecom-v2 main .ec-b-pair-grid--dark .ec-b-pair-card h2 { color: #FFFFFF !important; }
+    body.ecom-v2 main .ec-b-pair-grid--dark .ec-b-pair-card p { color: rgba(247, 245, 240, 0.9) !important; }
+
+    @media (max-width: 860px) {
+      body.ecom-v2 main .ec-b-pair-grid {
+        grid-template-columns: 1fr !important;
+        gap: 20px !important;
+      }
+      body.ecom-v2 main .ec-b-pair-card {
+        padding: 26px 22px !important;
+      }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      body.ecom-v2 main .ec-b-pair-card { transition: none !important; }
+    }
+  
+    /* S10 — Single premium full-width card (Choosing the Right Partner) */
+    body.ecom-v2 main .ec-b-single-partner-card {
+      width: 100% !important;
+      max-width: 100% !important;
+      padding: clamp(34px, 4.5vw, 52px) clamp(26px, 4.5vw, 54px) !important;
+      border-radius: 20px !important;
+      background: rgba(255, 255, 255, 0.07) !important;
+      border: 1px solid rgba(184, 155, 94, 0.34) !important;
+      border-top: 3px solid #B89B5E !important;
+      box-shadow: 0 26px 52px -30px rgba(0, 0, 0, 0.5) !important;
+      box-sizing: border-box !important;
+      text-align: left !important;
+    }
+
+    body.ecom-v2 main .ec-b-single-partner-card h2 {
+      color: #FFFFFF !important;
+      font-size: clamp(1.65rem, 2.5vw, 2.25rem) !important;
+      line-height: 1.22 !important;
+      letter-spacing: -0.022em !important;
+      margin: 0 0 20px !important;
+      max-width: none !important;
+      text-align: left !important;
+    }
+
+    body.ecom-v2 main .ec-b-single-partner-card p {
+      color: rgba(247, 245, 240, 0.92) !important;
+      font-size: 1.04rem !important;
+      line-height: 1.82 !important;
+      margin: 0 0 16px !important;
+      max-width: 82ch !important;
+      text-align: left !important;
+    }
+
+    body.ecom-v2 main .ec-b-single-partner-card p:last-child {
+      margin-bottom: 0 !important;
+    }
+
+    @media (max-width: 640px) {
+      body.ecom-v2 main .ec-b-single-partner-card {
+        padding: 26px 22px !important;
+        border-radius: 16px !important;
+      }
+    }
   </style>
 </head>
 
-<body class="service-detail-page sr-page ecom-v2">
+<body class="service-detail-page sr-page ecom-v2 sv-page sv-theme-ecom">
   <div id="site-preloader" class="preloader" aria-hidden="true">
     <div class="preloader-mark">
       <svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="#FFF9F3" stroke-width="2"
@@ -74,35 +393,36 @@
   <main>
     <section class="sr-hero">
       <div class="sr-container">
-        <div class="sr-hero-grid">
-          <div class="sr-hero-copy reveal">
-            <span class="sr-eyebrow">E-Commerce Management</span>
-            <h1>E-Commerce Management Services in Delhi — Amazon, Flipkart &amp; Shopify | Ritwik Sachdeva</h1>
-            <p>Running a seller account or online store well takes more than listing products and waiting for orders — cataloging accuracy, PPC management, inventory sync, account health, and store conversion all need ongoing attention, or growth stalls quietly without an obvious single cause.</p>
+        <div class="sv-content-box sv-content-box--hero">
+          <div class="sv-hero-split">
+            <div class="sv-hero-split-copy">
+              <div class="sv-hero-heading">
+          <h1>E-Commerce Management Services in Delhi — Amazon, Flipkart &amp; Shopify | Ritwik Sachdeva</h1>
+        </div>
+              <p>Running a seller account or online store well takes more than listing products and waiting for orders — cataloging accuracy, PPC management, inventory sync, account health, and store conversion all need ongoing attention, or growth stalls quietly without an obvious single cause.</p>
             <p>Ritwik Sachdeva provides e-commerce management services in Delhi across Amazon, Flipkart, and Shopify, handling the operational and growth work so sellers and D2C brands can scale without those details slipping through the cracks.</p>
             <div class="sr-hero-actions">
               <a href="contact-us/" class="sr-btn-primary">Book a Consultation</a>
             </div>
+            </div>
+            <div class="sv-hero-split-form">
+            <?php $heroServiceName = 'E-Commerce Management'; include __DIR__ . '/includes/service_hero_form.php'; ?>
           </div>
-          <?php $heroServiceName = 'E-Commerce Management'; include __DIR__ . '/includes/service_hero_form.php'; ?>
-        </div>
+          </div>
+          
+      </div>
       </div>
     </section>
 
         <!-- 2. End-to-End E-Commerce Management (Asymmetrical Editorial) -->
-    <section class="ec-b-section">
+    <section class="ec-b-section sv-doodle-band">
       <div class="sr-container">
+        <div class="sv-content-box">
         <div class="ec-b-editorial">
           <div class="ec-b-editorial-left reveal">
-                        <div class="ec-b-head">
+            <div class="ec-b-head">
               <h2>E-Commerce Management Services in Delhi</h2>
               <div class="ec-b-accent-line" aria-hidden="true"></div>
-            </div>
-            <div class="ec-b-system-map" aria-label="Connected E-Commerce System">
-              <div class="ec-b-system-node"><span class="ec-b-system-dot"></span>Product Cataloging &amp; SKU Mapping</div>
-              <div class="ec-b-system-node"><span class="ec-b-system-dot"></span>PPC &amp; Advertising Management</div>
-              <div class="ec-b-system-node"><span class="ec-b-system-dot"></span>Inventory Forecasting &amp; Stock Sync</div>
-              <div class="ec-b-system-node"><span class="ec-b-system-dot"></span>Account Health &amp; Fulfillment</div>
             </div>
           </div>
           <div class="ec-b-panels">
@@ -122,17 +442,19 @@
             </div>
           </div>
         </div>
+              </div>
       </div>
     </section>
 
     <!-- 3. Amazon & Flipkart Account Management Services (4x2 Bento Grid) -->
     <section class="ec-b-section ec-b-section--white">
       <div class="sr-container">
+        <div class="sv-content-box">
         <div class="ec-b-head reveal">
           <h2>Amazon &amp; Flipkart Account Management Services</h2>
           <div class="ec-b-accent-line" aria-hidden="true"></div>
         </div>
-        <div class="ec-b-bento">
+        <div class="ec-b-bento" data-sv-slider data-sv-label="Amazon and Flipkart Account Management Services">
           <article class="ec-b-card ec-b-card--featured reveal">
             <div class="ec-b-icon"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="12" y1="20" x2="12" y2="10"/><line x1="18" y1="20" x2="18" y2="4"/><line x1="6" y1="20" x2="6" y2="16"/></svg></div>
             <h3>PPC &amp; Sponsored Products</h3>
@@ -174,12 +496,14 @@
             <p>Catalog accuracy, sizing chart optimization, and listing clarity aimed at reducing returns</p>
           </article>
         </div>
+              </div>
       </div>
     </section>
 
     <!-- 4. Shopify Store Management Services (Split Layout) -->
     <section class="ec-b-section ec-b-section--surface">
       <div class="sr-container">
+        <div class="sv-content-box">
         <div class="ec-b-split">
           <div class="reveal">
             <div class="ec-b-head">
@@ -188,20 +512,20 @@
             </div>
             <p>For D2C brands running their own Shopify store, management typically covers app integrations and payment gateway setup (Razorpay, Cashfree), Meta and Google Ads pixel integration for accurate tracking, catalog and inventory management, and ongoing maintenance so the store doesn’t quietly accumulate broken links, outdated apps, or slow-loading pages. Conversion rate optimization (CRO) work – page speed, localized checkout, COD verification, and trust badges – is treated as ongoing, not a one-time fix, since small friction points in checkout compound into real lost revenue. Indian logistics integration with providers like Shiprocket and Delhivery is also part of keeping the store’s shipping and tracking automated rather than manually managed.</p>
           </div>
-          <div class="ec-b-visual-card reveal" aria-label="Shopify Storefront Integrations">
-            <strong>Shopify D2C Operations</strong>
-            <div class="ec-b-visual-row">Payment Gateways <span>Razorpay &amp; Cashfree</span></div>
-            <div class="ec-b-visual-row">Ad Tracking <span>Meta &amp; Google Pixels</span></div>
-            <div class="ec-b-visual-row">Checkout CRO <span>COD Verification &amp; Speed</span></div>
-            <div class="ec-b-visual-row">Logistics Automation <span>Shiprocket &amp; Delhivery</span></div>
-          </div>
+          <figure class="sv-visual-frame sv-visual-frame--split">
+            <div class="sv-visual-media">
+              <img src="assets/images/services/e-commerce-management-services-in-delhi.jpg" alt="Stacked matte shipping boxes, kraft mailers, tissue paper, sage ribbon, and laptop edge on a travertine e-commerce desk" width="1344" height="756" loading="lazy" decoding="async">
+            </div>
+          </figure>
         </div>
+              </div>
       </div>
     </section>
 
     <!-- 5. Who This Is For (Audience Segment Cards) -->
-    <section class="ec-b-section">
+    <section class="ec-b-section sv-doodle-band">
       <div class="sr-container">
+        <div class="sv-content-box">
         <div class="ec-b-head reveal">
           <h2>Who This Is For</h2>
           <div class="ec-b-accent-line" aria-hidden="true"></div>
@@ -228,22 +552,27 @@
             <p>South Delhi D2C brands (Saket, Malviya Nagar, Hauz Khas) running Shopify stores that need ongoing CRO and maintenance</p>
           </div>
         </div>
+              </div>
       </div>
     </section>
 
     <!-- 6. In-House vs Outsourcing -->
     <section class="ec-b-section ec-b-section--white">
       <div class="sr-container">
-        <div class="ec-b-head reveal">
-          <h2>In-House E-Commerce Manager vs. Outsourcing</h2>
-          <div class="ec-b-accent-line" aria-hidden="true"></div>
+        <div class="ec-b-pair-grid ec-b-pair-grid--inhouse">
+          <article class="ec-b-pair-card ec-b-pair-card--a reveal">
+            <h2>In-House E-Commerce Manager vs. Outsourcing</h2>
+            <p>An in-house hire makes sense once order volume and catalog size are large enough to justify a full-time salary dedicated to account and store management.</p>
+          </article>
+          <article class="ec-b-pair-card ec-b-pair-card--b reveal">
+            <p>For most growing sellers and D2C brands, outsourcing to a dedicated e-commerce manager is more cost-effective and brings a broader skill set – PPC, cataloging, account health, and CRO – than a single in-house generalist typically covers. It also means faster response to time-sensitive issues like account health warnings, which can affect sales immediately if left unaddressed.</p>
+          </article>
         </div>
-        <p class="reveal">An in-house hire makes sense once order volume and catalog size are large enough to justify a full-time salary dedicated to account and store management. For most growing sellers and D2C brands, outsourcing to a dedicated e-commerce manager is more cost-effective and brings a broader skill set – PPC, cataloging, account health, and CRO – than a single in-house generalist typically covers. It also means faster response to time-sensitive issues like account health warnings, which can affect sales immediately if left unaddressed.</p>
       </div>
     </section>
 
     <!-- 7. Handling Suspended Accounts & Policy Violations -->
-    <section class="ec-b-section">
+    <section class="ec-b-section sv-doodle-band">
       <div class="sr-container">
         <div class="ec-b-compliance reveal">
           <div class="ec-b-icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg></div>
@@ -255,34 +584,18 @@
       </div>
     </section>
 
-    <!-- 8. Reducing RTO/DTO and Improving Profitability -->
+    <!-- 8. Reducing RTO/DTO & 9. Pricing Models (2 Cards Side-by-Side) -->
     <section class="ec-b-section ec-b-section--surface">
       <div class="sr-container">
-        <div class="ec-b-head reveal">
-          <h2>Reducing RTO/DTO and Improving Profitability</h2>
-          <div class="ec-b-accent-line" aria-hidden="true"></div>
-        </div>
-        <p class="reveal">High return-to-origin (RTO) and delivery-to-origin (DTO) rates quietly erode margins even on products that are technically selling well. Reducing them usually comes down to catalog accuracy (correct sizing, materials, and images that match the actual product), COD verification to filter out low-intent orders, and clear product descriptions that set accurate expectations before purchase – since most returns trace back to a mismatch between what was expected and what arrived.</p>
-        <div class="ec-b-rto-flow reveal" aria-label="RTO Reduction Workflow">
-          <div class="ec-b-rto-node">Catalog Accuracy &amp; Sizing</div>
-          <div class="ec-b-rto-node">COD Order Verification</div>
-          <div class="ec-b-rto-node">Clear Pre-Purchase Descriptions</div>
-        </div>
-      </div>
-    </section>
-
-    <!-- 9. Pricing Models for E-Commerce Management in Delhi -->
-    <section class="ec-b-section ec-b-section--white">
-      <div class="sr-container">
-        <div class="ec-b-head reveal">
-          <h2>Pricing Models for E-Commerce Management in Delhi</h2>
-          <div class="ec-b-accent-line" aria-hidden="true"></div>
-        </div>
-        <p class="reveal">E-commerce management is typically priced as a flat monthly retainer, a percentage of revenue or GMV, or a hybrid of both, depending on the platform mix and scope of work involved – cataloging and account management alone is priced differently from a full-service engagement that includes PPC and CRO. Because scope varies so much by seller size, catalog complexity, and platform mix, an accurate structure is best worked out after understanding your current setup and goals.</p>
-        <div class="ec-b-pricing">
-          <div class="ec-b-pricing-block reveal"><h3>Flat Monthly Retainer</h3></div>
-          <div class="ec-b-pricing-block reveal"><h3>Percentage of Revenue or GMV</h3></div>
-          <div class="ec-b-pricing-block reveal"><h3>Hybrid Model</h3></div>
+        <div class="ec-b-pair-grid ec-b-pair-grid--ops">
+          <article class="ec-b-pair-card ec-b-pair-card--a reveal">
+            <h2>Reducing RTO/DTO and Improving Profitability</h2>
+            <p>High return-to-origin (RTO) and delivery-to-origin (DTO) rates quietly erode margins even on products that are technically selling well. Reducing them usually comes down to catalog accuracy (correct sizing, materials, and images that match the actual product), COD verification to filter out low-intent orders, and clear product descriptions that set accurate expectations before purchase – since most returns trace back to a mismatch between what was expected and what arrived.</p>
+          </article>
+          <article class="ec-b-pair-card ec-b-pair-card--b reveal">
+            <h2>Pricing Models for E-Commerce Management in Delhi</h2>
+            <p>E-commerce management is typically priced as a flat monthly retainer, a percentage of revenue or GMV, or a hybrid of both, depending on the platform mix and scope of work involved – cataloging and account management alone is priced differently from a full-service engagement that includes PPC and CRO. Because scope varies so much by seller size, catalog complexity, and platform mix, an accurate structure is best worked out after understanding your current setup and goals.</p>
+          </article>
         </div>
       </div>
     </section>
@@ -290,17 +603,18 @@
     <!-- 10. Choosing the Right E-Commerce Management Partner in Delhi (Dark Green) -->
     <section class="ec-b-section ec-b-section--dark">
       <div class="sr-container">
-        <div class="ec-b-head reveal">
+        <article class="ec-b-single-partner-card reveal">
           <h2>Choosing the Right E-Commerce Management Partner in Delhi</h2>
-          <div class="ec-b-accent-line" aria-hidden="true"></div>
-        </div>
-        <p class="reveal">The right partner is one who treats your account or store as an interconnected system – cataloging, ads, fulfillment, and conversion all working together – rather than optimizing one piece in isolation. If you’re looking for e-commerce management built with that kind of connected approach, Ritwik Sachdeva is a strong choice, particularly given the added advantage of hands-on experience across digital marketing and PPC, which directly feeds into how Amazon, Flipkart, and Shopify advertising campaigns are planned and run.</p>
+          <p>The right partner is one who treats your account or store as an interconnected system – cataloging, ads, fulfillment, and conversion all working together – rather than optimizing one piece in isolation.</p>
+          <p>If you’re looking for e-commerce management built with that kind of connected approach, Ritwik Sachdeva is a strong choice, particularly given the added advantage of hands-on experience across digital marketing and PPC, which directly feeds into how Amazon, Flipkart, and Shopify advertising campaigns are planned and run.</p>
+        </article>
       </div>
     </section>
 
     <!-- 11. Frequently Asked Questions -->
     <section class="ec-b-section ec-b-section--white">
       <div class="sr-container">
+        <div class="sv-content-box">
         <div class="ec-b-head reveal">
           <h2>Frequently Asked Questions</h2>
           <div class="ec-b-accent-line" aria-hidden="true"></div>
@@ -450,11 +764,12 @@
             </div>
           </div>
         </div>
+              </div>
       </div>
     </section>
 
     <!-- 12. Final CTA -->
-    <section class="ec-b-section">
+    <section class="ec-b-section sv-doodle-band">
       <div class="sr-container">
         <div class="ec-b-final-cta reveal">
           <div>
@@ -520,7 +835,7 @@
       if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
       document.body.classList.add('ec-motion-ready');
 
-      var groups = document.querySelectorAll('.ec-b-bento, .ec-b-audience, .ec-b-pricing');
+      var groups = document.querySelectorAll('.ec-b-bento, .ec-b-audience');
       groups.forEach(function (group) {
         var items = group.children;
         for (var i = 0; i < items.length; i++) {
@@ -528,7 +843,7 @@
         }
       });
 
-      var targets = document.querySelectorAll('.ec-b-section .reveal, .ec-b-section .ec-b-card, .ec-b-section .ec-b-audience-card, .ec-b-section .ec-b-pricing-block');
+      var targets = document.querySelectorAll('.ec-b-section .reveal, .ec-b-section .ec-b-card, .ec-b-section .ec-b-audience-card');
       if ('IntersectionObserver' in window) {
         var io = new IntersectionObserver(function (entries) {
           entries.forEach(function (entry) {
@@ -552,6 +867,7 @@
       });
     })();
   </script>
+  <script src="js/service-visuals.js?v=20261231f" defer></script>
 </body>
 
 </html>

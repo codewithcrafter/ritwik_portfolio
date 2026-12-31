@@ -1,4 +1,4 @@
-﻿<?php require_once __DIR__ . '/includes/service_urls.php'; ?>
+<?php require_once __DIR__ . '/includes/service_urls.php'; ?>
 <!DOCTYPE html>
 <html lang="en" data-theme="light">
 
@@ -44,10 +44,82 @@
       }
     }
   </style>
+  <link rel="stylesheet" href="css/service-visuals.css?v=20261231t">
+  <link rel="stylesheet" href="css/service-master-ref.css?v=20261231t">
   <?php require_once __DIR__ . '/includes/service_urls.php'; renderSiteSchemaMarkup(basename(__FILE__)); ?>
+  <style>
+    /* Page-specific override — /ppc-expert-in-delhi/ "Who This Is For" 4-card row */
+    body.sv-theme-ppc main .ppc-who-grid {
+      display: grid;
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+      gap: 20px;
+      width: 100%;
+      max-width: 100%;
+      margin: 22px 0 36px;
+      align-items: stretch;
+    }
+
+    body.sv-theme-ppc main .ppc-who-card {
+      display: flex;
+      flex-direction: column;
+      height: 100%;
+      min-width: 0;
+      padding: 24px 22px;
+      border-radius: 18px;
+      background: #FFFFFF;
+      border: 1px solid rgba(49, 91, 85, 0.14);
+      border-top: 4px solid #315B55;
+      box-shadow: 0 14px 32px -24px rgba(29, 46, 43, 0.22);
+      box-sizing: border-box;
+      text-align: left;
+      transition: transform 240ms cubic-bezier(0.22, 1, 0.36, 1), box-shadow 240ms ease;
+    }
+
+    body.sv-theme-ppc main .ppc-who-card:nth-child(even) {
+      background: #FAF8F4;
+      border-color: rgba(184, 155, 94, 0.3);
+      border-top-color: #B89B5E;
+    }
+
+    body.sv-theme-ppc main .ppc-who-card:hover {
+      transform: translateY(-4px);
+      box-shadow: 0 22px 42px -24px rgba(29, 46, 43, 0.28);
+    }
+
+    body.sv-theme-ppc main .ppc-who-card p {
+      margin: 0;
+      font-size: 0.96rem;
+      line-height: 1.72;
+      color: #3C4745;
+      text-align: left;
+      max-width: none;
+    }
+
+    @media (max-width: 1024px) {
+      body.sv-theme-ppc main .ppc-who-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+      }
+    }
+
+    @media (max-width: 640px) {
+      body.sv-theme-ppc main .ppc-who-grid {
+        grid-template-columns: 1fr;
+        gap: 16px;
+      }
+      body.sv-theme-ppc main .ppc-who-card {
+        padding: 20px 18px;
+      }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      body.sv-theme-ppc main .ppc-who-card {
+        transition: none;
+      }
+    }
+  </style>
 </head>
 
-<body class="service-detail-page sr-page sr-v3">
+<body class="service-detail-page sr-page sr-v3 sv-page sv-theme-ppc">
   <div id="site-preloader" class="preloader" aria-hidden="true">
     <div class="preloader-mark">
       <svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="#FFF9F3" stroke-width="2"
@@ -65,26 +137,36 @@
   <main>
     <section class="sr-hero">
       <div class="sr-container">
-        <div class="sr-hero-grid">
-          <div class="sr-hero-copy reveal">
-            <span class="sr-eyebrow">PPC & Google Ads</span>
-            <p>Maximizing return on ad spend (ROAS) and lowering acquisition costs through data-driven Google Ads management built for scalable lead generation, not just campaign activity.</p>
-              <h2>PPC Expert in Delhi | Google Ads Consultant Delhi — Ritwik Sachdeva</h2>
+        <div class="sv-content-box sv-content-box--hero">
+          <div class="sv-hero-split">
+            <div class="sv-hero-split-copy">
+              <div class="sv-hero-heading">
+          <h2>PPC Expert in Delhi | Google Ads Consultant Delhi — Ritwik Sachdeva</h2>
+        </div>
+              <p>Maximizing return on ad spend (ROAS) and lowering acquisition costs through data-driven Google Ads management built for scalable lead generation, not just campaign activity.</p>
+              
             <p>Ritwik Sachdeva works as a PPC expert and Google Ads consultant for businesses across Delhi that want paid search to be judged by cost per acquisition and revenue, not just clicks and impressions. This covers Google Search, Shopping, Display, and YouTube advertising, along with the account structure and tracking work that determines whether a campaign can actually be optimized in the first place.</p>
               <a href="contact-us/" class="sr-btn-primary">Book a Consultation</a>
+            </div>
+            <div class="sv-hero-split-form">
+            <?php $heroServiceName = 'PPC & Google Ads'; include __DIR__ . '/includes/service_hero_form.php'; ?>
           </div>
-          <?php $heroServiceName = 'PPC & Google Ads'; include __DIR__ . '/includes/service_hero_form.php'; ?>
-        </div>
+          </div>
+          
+      </div>
       </div>
     </section>
-    <section class="sr-section">
+    <section class="sr-section sv-doodle-band">
       <div class="sr-container">
+        <div class="sv-content-box">
     
             <div class="service-info reveal">
+          
+
               <h3>What a PPC / Google Ads Consultant Actually Does</h3>
               <p>A lot of Google Ads accounts underperform not because the ads are bad, but because the account structure, tracking, or targeting is quietly wasting budget — broad match keywords eating spend on irrelevant searches, missing negative keyword lists, or conversion tracking that isn’t set up correctly in the first place. A PPC consultant’s job starts with a comprehensive PPC account audit and performance restructuring before touching bids or budgets, since optimizing a campaign built on bad tracking data just optimizes toward the wrong signal.</p>
     
-              <h3>Campaign Types &amp; Technical Setup</h3>
+                        <h3>Campaign Types &amp; Technical Setup</h3>
               <div class="sr-grid">
                 <article class="sr-card reveal"><h4>Google Search Ads</h4><p>High-intent keyword targeting for users actively searching for a product or service</p></article>
                 <article class="sr-card reveal"><h4>Google Shopping &amp; Performance Max (PMax)</h4><p>Product-led campaigns for e-commerce, optimized around product feed quality and conversion signals</p></article>
@@ -95,7 +177,7 @@
     
               <h3>Performance Metrics That Actually Matter</h3>
               <p>A PPC consultant should be able to explain every recommendation in terms of:</p>
-              <div class="sr-grid">
+              <div class="sr-grid" data-sv-slider data-sv-label="Performance Metrics That Actually Matter">
                 <article class="sr-card reveal"><h4>Return on Ad Spend (ROAS)</h4><p>The core measure of whether spend is generating proportionate revenue</p></article>
                 <article class="sr-card reveal"><h4>Cost Per Acquisition (CPA) &amp; Cost Per Lead (CPL)</h4><p>Tracked at the campaign and keyword level, not just account-wide</p></article>
                 <article class="sr-card reveal"><h4>Cost Per Click (CPC) &amp; Click-Through Rate (CTR)</h4><p>Useful diagnostics, but never the final measure of success on their own</p></article>
@@ -105,10 +187,12 @@
               </div>
     
               <h3>Who This Is For</h3>
-              <p>E-commerce stores &amp; D2C brands running Shopping and Performance Max campaigns that need tighter feed optimization and CRO</p>
-              <p>B2B companies &amp; corporate enterprises focused on lead generation, where CPL and lead quality matter more than raw click volume</p>
-              <p>Small and medium businesses (SMEs/MSMEs) that need PPC management without hiring a full in-house paid media team</p>
-              <p>Businesses across Delhi, South Delhi, and West Delhi — competition levels and CPC benchmarks vary meaningfully by industry and location within the region</p>
+              <div class="ppc-who-grid">
+                <article class="ppc-who-card reveal"><p>E-commerce stores &amp; D2C brands running Shopping and Performance Max campaigns that need tighter feed optimization and CRO</p></article>
+                <article class="ppc-who-card reveal"><p>B2B companies &amp; corporate enterprises focused on lead generation, where CPL and lead quality matter more than raw click volume</p></article>
+                <article class="ppc-who-card reveal"><p>Small and medium businesses (SMEs/MSMEs) that need PPC management without hiring a full in-house paid media team</p></article>
+                <article class="ppc-who-card reveal"><p>Businesses across Delhi, South Delhi, and West Delhi — competition levels and CPC benchmarks vary meaningfully by industry and location within the region</p></article>
+              </div>
     
               <h3>PPC Consultant vs. Google Ads Agency: What’s the Difference?</h3>
               <p>A PPC consultant typically works directly with you on strategy and account management, often with more flexibility to make fast changes without layers of internal approval. A Google Ads agency usually runs accounts through a structured team with defined roles, which can suit larger accounts needing scale across many campaigns. Neither is automatically better — it depends on account size, how hands-on you want the relationship to be, and whether you need a single accountable person or a larger execution team.</p>
@@ -254,7 +338,8 @@
                 <a href="contact-us/" class="sr-btn-primary">Book a Consultation</a>
               </div>
             </div>
-          </div>
+                  </div>
+      </div>
         </section>
   </main>
 
@@ -305,6 +390,7 @@
   <script src="js/popup.js?v=20261224"></script>
   <script src="js/chatbot.js"></script>
   <script src="js/service-detail-v3.js?v=20261230"></script>
+  <script src="js/service-visuals.js?v=20261231f" defer></script>
 </body>
 
 </html>

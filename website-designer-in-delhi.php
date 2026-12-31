@@ -1,4 +1,4 @@
-﻿<?php require_once __DIR__ . '/includes/service_urls.php'; ?>
+<?php require_once __DIR__ . '/includes/service_urls.php'; ?>
 <!DOCTYPE html>
 <html lang="en" data-theme="light">
 
@@ -24,6 +24,8 @@
     href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,600;1,9..40,400&family=Plus+Jakarta+Sans:wght@500;600;700&display=swap"
     rel="stylesheet">
   <link rel="stylesheet" href="css/style.css?v=20261228">
+  <link rel="stylesheet" href="css/service-redesign.css?v=20261230">
+  <link rel="stylesheet" href="css/service-detail-v3.css?v=20261230">
   <style>
     .faq-item.is-open .faq-panel {
       max-height: 600px;
@@ -46,9 +48,148 @@
   </style>
   <?php require_once __DIR__ . '/includes/service_urls.php';
   renderSiteSchemaMarkup(basename(__FILE__)); ?>
+  <link rel="stylesheet" href="css/service-visuals.css?v=20261231t">
+  <link rel="stylesheet" href="css/service-master-ref.css?v=20261231t">
+  <style>
+    /* Page-specific hero layout — /website-designer-in-delhi/ */
+    body.sv-theme-web main .wd-hero-unconstrained {
+      width: 100%;
+      max-width: none;
+      margin: 0;
+      padding: clamp(24px, 2.6vw, 36px) 0 clamp(36px, 4vw, 52px);
+      overflow: hidden;
+      background-color: #FAF8F4;
+      background-image:
+        radial-gradient(circle at 84% 24%, rgba(49, 91, 85, 0.075), transparent 40%),
+        radial-gradient(circle at 12% 82%, rgba(184, 155, 94, 0.085), transparent 42%),
+        radial-gradient(rgba(49, 91, 85, 0.11) 0.9px, transparent 0.9px);
+      background-size: auto, auto, 30px 30px;
+      border-bottom: 1px solid rgba(49, 91, 85, 0.09);
+      box-sizing: border-box;
+    }
+
+    body.sv-theme-web main .wd-hero-unconstrained .sv-content-box--hero {
+      width: min(1160px, calc(100% - 48px)) !important;
+      max-width: 1160px !important;
+      margin: 0 auto !important;
+      box-sizing: border-box !important;
+    }
+
+    @media (min-width: 1025px) {
+      body.sv-theme-web main .wd-hero-unconstrained .sv-content-box--hero {
+        width: min(1160px, calc(100% - 136px)) !important;
+      }
+    }
+
+    body.sv-theme-web main .wd-hero-unconstrained .sv-hero-split {
+      display: grid !important;
+      grid-template-columns: minmax(0, 1.05fr) minmax(0, 0.95fr) !important;
+      align-items: start !important;
+      gap: clamp(32px, 5vw, 72px) !important;
+      width: 100% !important;
+    }
+
+    body.sv-theme-web main .wd-hero-unconstrained .sv-hero-split-copy {
+      display: flex !important;
+      flex-direction: column !important;
+      align-items: flex-start !important;
+      gap: 18px !important;
+      min-width: 0 !important;
+    }
+
+    body.sv-theme-web main .wd-hero-unconstrained .sv-hero-heading,
+    body.sv-theme-web main .wd-hero-unconstrained .sv-hero-heading h2 {
+      margin: 0 !important;
+      padding: 0 !important;
+      width: 100% !important;
+      max-width: 100% !important;
+    }
+
+    body.sv-theme-web main .wd-hero-unconstrained .sv-hero-heading h2 {
+      font-size: clamp(2.15rem, 3.8vw, 3.2rem) !important;
+      font-weight: 800 !important;
+      line-height: 1.12 !important;
+      letter-spacing: -0.03em !important;
+      color: #162522 !important;
+      text-align: left !important;
+      text-wrap: balance;
+    }
+
+    body.sv-theme-web main .wd-hero-unconstrained .sv-hero-split-copy p {
+      font-size: 1.06rem !important;
+      line-height: 1.76 !important;
+      color: #46514F !important;
+      max-width: 56ch !important;
+      margin: 0 !important;
+      text-align: left !important;
+    }
+
+    body.sv-theme-web main .wd-hero-unconstrained .sv-hero-split-copy .btn-primary {
+      margin-top: 8px !important;
+      padding: 15px 30px !important;
+      border-radius: 999px !important;
+      font-weight: 600 !important;
+    }
+
+    body.sv-theme-web main .wd-hero-unconstrained .sv-hero-split-media {
+      width: 100% !important;
+      max-width: 520px !important;
+      margin: 0 0 0 auto !important;
+      padding: 0 !important;
+      overflow: hidden !important;
+      border-radius: 22px !important;
+    }
+
+    body.sv-theme-web main .wd-hero-unconstrained .sv-hero-photo {
+      width: 100% !important;
+      margin: 0 !important;
+    }
+
+    body.sv-theme-web main .wd-hero-unconstrained .sv-hero-photo img {
+      width: 100% !important;
+      height: auto !important;
+      object-fit: contain !important;
+      border-radius: 22px !important;
+      box-shadow: 0 28px 56px -28px rgba(29, 46, 43, 0.34) !important;
+    }
+
+    body.sv-theme-web main .service-showcase-band {
+      padding-top: clamp(44px, 5vw, 68px) !important;
+      background-image: none !important;
+      background-color: #FFFFFF !important;
+    }
+
+    @media (max-width: 900px) {
+      body.sv-theme-web main .wd-hero-unconstrained .sv-hero-split {
+        grid-template-columns: 1fr !important;
+        gap: 32px !important;
+      }
+
+      body.sv-theme-web main .wd-hero-unconstrained .sv-hero-split-media {
+        max-width: 100% !important;
+        margin: 0 !important;
+      }
+
+      body.sv-theme-web main .wd-hero-unconstrained .sv-hero-split-form {
+        max-width: 560px;
+        margin: 0;
+      }
+    }
+
+    @media (max-width: 640px) {
+      body.sv-theme-web main .wd-hero-unconstrained {
+        padding: 24px 16px 36px;
+      }
+
+      body.sv-theme-web main .wd-hero-unconstrained .sv-hero-heading h2 {
+        font-size: clamp(1.75rem, 6.8vw, 2.3rem) !important;
+        max-width: none !important;
+      }
+    }
+  </style>
 </head>
 
-<body class="service-detail-page">
+<body class="service-detail-page sr-page sr-v3 sv-page sv-theme-web">
   <div id="site-preloader" class="preloader" aria-hidden="true">
     <div class="preloader-mark">
       <svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="#FFF9F3" stroke-width="2"
@@ -63,21 +204,32 @@
   <?php include __DIR__ . '/includes/header.php'; ?>
 
   <main>
-    <section class="service-showcase-band bg-white">
-      <div class="container">
-        <div class="section-heading reveal">
-          <p>Custom web design solutions that turn website visitors into paying clients.</p>
+    <section class="wd-hero-unconstrained sv-doodle-band">
+      <div class="sv-content-box sv-content-box--hero">
+          <div class="sv-hero-split">
+            <div class="sv-hero-split-copy">
+              <div class="sv-hero-heading">
           <h2>Website Designer in Delhi | Web Development Services — Ritwik Sachdeva</h2>
         </div>
-        <div class="cta-banner reveal">
+              <p>Custom web design solutions that turn website visitors into paying clients.</p>
           <p>Ritwik Sachdeva designs and develops websites in Delhi that are built to do more than look good — every
             layout, page structure, and CTA placement is planned with conversion and SEO in mind from the start, not
             added on afterward. This is web design built by someone who also works across SEO, PPC, and digital
             marketing strategy — so the site isn't just handed off looking finished; it's built to actually perform once
             it's live.</p>
           <a href="contact-us/" class="btn btn-primary">Book a Consultation</a>
+            </div>
+            <div class="sv-hero-split-form">
+              <?php $heroServiceName = 'Website Designing'; include __DIR__ . '/includes/service_hero_form.php'; ?>
+            </div>
+          </div>
         </div>
+    </section>
+    <section class="service-showcase-band bg-white sv-doodle-band">
+      <div class="sv-content-box">
         <div class="service-info reveal">
+          
+
           <h3>What Good Web Design Actually Does for a Business</h3>
           <p>A website that only looks good but doesn’t convert is a common, expensive mistake – visually polished,
             technically slow, structured around what looks nice in a mockup instead of how a real visitor actually
@@ -85,8 +237,8 @@
             journey: what a visitor needs to see first, what’s stopping them from converting, and how the layout guides
             them toward a decision instead of just displaying information.</p>
 
-          <h3>Web Development Services in Delhi</h3>
-          <div class="service-grid">
+                    <h3>Web Development Services in Delhi</h3>
+          <div class="service-grid" data-sv-slider data-sv-label="Web Development Services in Delhi">
             <article class="home-service-card reveal">
               <h4>Custom Web Development</h4>
               <p>Websites built around your specific business and user journey, not a generic template stretched to fit.
@@ -146,14 +298,10 @@
               <p>Planning the user journey before writing a single line of code, so the build matches an actual strategy
               </p>
             </article>
-          </div>
+            </div>
 
-          <h3>Design That Converts, Not Just Looks Good</h3>
-          <p>Every project is approached with conversion rate optimization (CRO) in mind from the start – lead
-            generation landing pages structured around a clear sales funnel, and call-to-action (CTA) placement decided
-            based on where a visitor is most likely to act, not wherever looked convenient in the design file. This is
-            the direct benefit of having the same person handle web design and digital marketing strategy: the site is
-            built already understanding how traffic will arrive and what it needs to do once it lands.</p>
+<h3>Design That Converts, Not Just Looks Good</h3>
+          <p>Every project is approached with conversion rate optimization (CRO) in mind from the start – lead generation landing pages structured around a clear sales funnel, and call-to-action (CTA) placement decided based on where a visitor is most likely to act, not wherever looked convenient in the design file. This is the direct benefit of having the same person handle web design and digital marketing strategy: the site is built already understanding how traffic will arrive and what it needs to do once it lands.</p>
 
           <h3>Who This Is For</h3>
           <div class="service-grid">
@@ -389,7 +537,7 @@
             <a href="contact-us/" class="btn btn-primary">Book a Consultation</a>
           </div>
         </div>
-      </div>
+              </div>
     </section>
   </main>
 
@@ -439,6 +587,7 @@
   <script src="js/popup.js?v=20261224"></script>
   <script src="js/chatbot.js"></script>
   <script src="js/service-detail-v3.js?v=20261230"></script>
+  <script src="js/service-visuals.js?v=20261231f" defer></script>
 </body>
 
 </html>

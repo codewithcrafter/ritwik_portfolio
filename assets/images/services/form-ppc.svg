@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 450" fill="none">
+  <rect width="600" height="450" rx="22" fill="#F7F5F0"/>
+  <!-- Concentric campaign reach rings -->
+  <circle cx="300" cy="225" r="154" stroke="#315B55" stroke-width="1.6" stroke-dasharray="6 8" opacity="0.45"/>
+  <circle cx="300" cy="225" r="110" stroke="#B89B5E" stroke-width="1.8" opacity="0.7"/>
+  <circle cx="300" cy="225" r="66" fill="#315B55" fill-opacity="0.12" stroke="#315B55" stroke-width="2"/>
+  <circle cx="300" cy="225" r="16" fill="#B89B5E"/>
+  <!-- Diagonal targeting vectors -->
+  <line x1="112" y1="340" x2="290" y2="230" stroke="#1D2E2B" stroke-width="2.5" stroke-linecap="round"/>
+  <line x1="300" y1="225" x2="466" y2="112" stroke="#B89B5E" stroke-width="2.5" stroke-linecap="round"/>
+  <polyline points="444,110 468,111 460,134" stroke="#B89B5E" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <!-- Metric mini-nodes -->
+  <circle cx="152" cy="148" r="24" fill="#FFFFFF" stroke="#315B55" stroke-width="2"/>
+  <polyline points="140,154 148,144 156,149 164,136" stroke="#B89B5E" stroke-width="2.2" stroke-linecap="round"/>
+  <circle cx="446" cy="316" r="26" fill="#FFFFFF" stroke="#B89B5E" stroke-width="2"/>
+  <rect x="434" y="314" width="6" height="12" rx="2" fill="#315B55"/>
+  <rect x="444" y="306" width="6" height="20" rx="2" fill="#B89B5E"/>
+  <rect x="454" y="298" width="6" height="28" rx="2" fill="#315B55"/>
+</svg>

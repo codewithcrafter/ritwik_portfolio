@@ -1,4 +1,4 @@
-﻿<?php require_once __DIR__ . '/includes/service_urls.php'; ?>
+<?php require_once __DIR__ . '/includes/service_urls.php'; ?>
 <!DOCTYPE html>
 <html lang="en" data-theme="light">
 
@@ -24,10 +24,26 @@
   <link rel="stylesheet" href="css/style.css?v=20261228">
   <link rel="stylesheet" href="css/service-redesign.css?v=20261230">
   <link rel="stylesheet" href="css/service-detail-v3.css?v=20261230">
+  <link rel="stylesheet" href="css/service-visuals.css?v=20261231t">
+  <link rel="stylesheet" href="css/service-master-ref.css?v=20261231t">
   <?php require_once __DIR__ . '/includes/service_urls.php'; renderSiteSchemaMarkup(basename(__FILE__)); ?>
+  <style>
+    /* Page-specific top-gap fix — /performance-marketing-consultant-in-delhi/ */
+    body.sv-theme-perf main #digital-marketing {
+      padding-top: 52px !important;
+    }
+    body.sv-theme-perf main .sv-hero-split {
+      align-items: flex-start !important;
+    }
+    body.sv-theme-perf main .sv-hero-split-copy .sv-hero-heading,
+    body.sv-theme-perf main .sv-hero-split-copy .sv-hero-heading h2 {
+      margin-top: 0 !important;
+      padding-top: 0 !important;
+    }
+  </style>
 </head>
 
-<body class="service-detail-page sr-page sr-v3">
+<body class="service-detail-page sr-page sr-v3 sv-page sv-theme-perf">
   <div id="site-preloader" class="preloader" aria-hidden="true">
     <div class="preloader-mark">
       <svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="#FFF9F3" stroke-width="2"
@@ -43,19 +59,27 @@
   <?php include __DIR__ . '/includes/header.php'; ?>
 
   <main>
-    <section id="digital-marketing" class="service-showcase-band bg-peach">
+    <section id="digital-marketing" class="service-showcase-band bg-peach sv-doodle-band">
           <div class="sr-container">
-            <div class="section-heading reveal">
-              <span class="eyebrow eyebrow-pink">Deliver verified performance against clear metrics — not just campaign activity.</span>
+            <div class="sv-content-box sv-content-box--hero">
+          <div class="sv-hero-split">
+            <div class="sv-hero-split-copy">
+              <div class="sv-hero-heading">
               <h2>Performance Marketing Consultant &amp; Agency in Delhi — Ritwik Sachdeva</h2>
             </div>
-            <div class="sr-cta-banner reveal">
+              <span class="eyebrow eyebrow-pink">Deliver verified performance against clear metrics — not just campaign activity.</span>
               <p>Ritwik Sachdeva works as a performance marketing consultant in Delhi for D2C brands, B2B companies, and service businesses that want paid media judged by CAC, ROAS, and actual revenue — not impressions or reach. This covers strategy, media buying, and the tracking infrastructure behind it, across Meta, Google, LinkedIn, and beyond.</p>
               <a href="contact-us/" class="sr-btn-primary">Book a Consultation</a>
             </div>
-    
+            <div class="sv-hero-split-form">
+              <?php $heroServiceName = 'Performance Marketing'; include __DIR__ . '/includes/service_hero_form.php'; ?>
+            </div>
+          </div>
+            </div>
+            <div class="sv-content-box">
             <div class="service-info reveal">
-              <h3>Performance Marketing Consultant &amp; Agency in Delhi</h3>
+          
+
               <h3>What Performance Marketing Actually Means</h3>
               <p>Performance marketing is paid advertising where success is measured against specific, trackable business outcomes — a lead, a sale, a signup — rather than brand awareness metrics alone. The difference between a performance marketing consultant and a broader digital marketing agency usually comes down to depth versus breadth: a consultant typically brings direct, hands-on strategic oversight across paid channels, while a larger agency often delegates execution across a bigger team with more standardized processes. Neither is automatically better — it depends on how hands-on you want the relationship to be and how complex your account is.</p>
     
@@ -69,11 +93,18 @@
                 <article class="sr-card reveal"><h4>WhatsApp Business API Marketing</h4><p>for retention and conversion-focused messaging in the Indian market specifically</p></article>
               </div>
     
+                        <div class="sv-inline-pair">
+            <div class="sv-inline-pair-copy">
               <h3>Tracking &amp; Attribution Infrastructure</h3>
               <p>Performance marketing is only as good as the data behind it. This means Google Analytics 4 (GA4) and proper e-commerce event tracking, Google Tag Manager (GTM) with server-side tagging where needed, Meta’s Conversions API (CAPI) to recover data lost to browser-level tracking restrictions, and UTM architecture that actually supports multi-touch attribution instead of guesswork. Reporting is built around Looker Studio dashboards showing the metrics that matter to your business specifically, not a generic template.</p>
+            </div>
+            <figure class="sv-inline-visual">
+            <img src="assets/images/service-marketing.svg" alt="Performance marketing funnel and campaign analytics illustration in sage green and muted brass" width="800" height="600" loading="lazy" decoding="async">
+          </figure>
+          </div>
     
               <h3>Metrics That Define Performance Marketing</h3>
-              <div class="sr-grid">
+              <div class="sr-grid" data-sv-slider data-sv-label="Metrics That Define Performance Marketing">
                 <article class="sr-card reveal"><span>↗</span><h4>Return on Ad Spend (ROAS) &amp; Blended ROAS</h4><p>the core measure of paid efficiency across channels</p></article>
                 <article class="sr-card reveal"><span>$</span><h4>Marketing Efficiency Ratio (MER)</h4><p>total revenue against total marketing spend, a useful check against channel-level ROAS</p></article>
                 <article class="sr-card reveal"><span>◉</span><h4>Customer Acquisition Cost (CAC) and Customer Lifetime Value (LTV)</h4><p>together, the real measure of whether acquisition is actually profitable</p></article>
@@ -138,6 +169,7 @@
                 <a href="contact-us/" class="sr-btn-primary">Book a Consultation</a>
               </div>
             </div>
+                      </div>
           </div>
         </section>
   </main>
@@ -189,6 +221,7 @@
   <script src="js/popup.js?v=20261224"></script>
   <script src="js/chatbot.js"></script>
   <script src="js/service-detail-v3.js?v=20261230"></script>
+  <script src="js/service-visuals.js?v=20261231f" defer></script>
 </body>
 
 </html>

@@ -1,18 +1,37 @@
 <?php
-require_once __DIR__ . '/includes/auth.php';
+header('Cache-Control: no-store, no-cache, must-revalidate');
+header('X-Robots-Tag: noindex, nofollow');
 
+// Initial admin setup is locked once configured and requires explicit ALLOW_ADMIN_SETUP=1 opt-in.
+$setupOptIn = getenv('ALLOW_ADMIN_SETUP') === '1';
+$setupLocked = true;
 $dbError = '';
-$alreadyConfigured = false;
+$alreadyConfigured = true;
 $error = '';
 
-try {
-    $pdo = adminPdo();
-    $alreadyConfigured = adminHasAnyUser($pdo);
-} catch (Throwable $e) {
-    $dbError = 'Unable to connect to local MySQL database ritwik_porfolio. Start MySQL in XAMPP first.';
+if ($setupOptIn) {
+    require_once __DIR__ . '/includes/auth.php';
+    try {
+        $pdo = adminPdo();
+        $alreadyConfigured = adminHasAnyUser($pdo);
+        $setupLocked = $alreadyConfigured;
+    } catch (Throwable $e) {
+        error_log('[admin-setup] ' . $e->getMessage());
+        $dbError = 'Unable to connect to the database. Check server error logs.';
+    }
 }
 
-if ($_SERVER['REQUEST_METHOD'] === 'POST' && !$dbError && !$alreadyConfigured) {
+if ($setupLocked || $dbError !== '' || $alreadyConfigured) {
+    http_response_code(403);
+}
+
+if ($_SERVER['REQUEST_METHOD'] === 'POST') {
+    if ($setupLocked || $dbError !== '' || $alreadyConfigured) {
+        http_response_code(403);
+        header('Content-Type: text/html; charset=UTF-8');
+        echo '<!DOCTYPE html><html lang="en"><head><meta charset="UTF-8"><meta name="robots" content="noindex, nofollow"><title>403 Forbidden</title></head><body style="font-family:system-ui,-apple-system,sans-serif;padding:40px;background:#F7F5F0;color:#252B2A;"><h1>403 Forbidden</h1><p>Initial admin setup is locked and disabled.</p><p><a href="login.php" style="color:#315B55;font-weight:600;">Go to Admin Login</a></p></body></html>';
+        exit;
+    }
     if (!verifyCsrfToken($_POST['csrf_token'] ?? null)) {
         $error = 'Invalid security token. Please refresh and submit again.';
     } else {
@@ -30,6 +49,10 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST' && !$dbError && !$alreadyConfigured) {
             $error = 'Password must be at least 8 characters long.';
         } elseif ($password !== $confirm) {
             $error = 'Password and confirmation do not match.';
+        } elseif (adminHasAnyUser($pdo)) {
+            http_response_code(403);
+            $alreadyConfigured = true;
+            $setupLocked = true;
         } else {
             $hash = password_hash($password, PASSWORD_DEFAULT);
             $stmt = $pdo->prepare(
@@ -42,7 +65,7 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST' && !$dbError && !$alreadyConfigured) {
         }
     }
 }
-$csrf = getCsrfToken();
+$csrf = (!$setupLocked && function_exists('getCsrfToken')) ? getCsrfToken() : '';
 ?>
 <!DOCTYPE html>
 <html lang="en">
@@ -72,11 +95,11 @@ $csrf = getCsrfToken();
 
       <?php if ($dbError !== ''): ?>
         <div class="demo-notice-box" style="border-color:rgba(179,58,58,0.4);background:var(--ad-danger-bg);color:var(--ad-danger);">
-          <?= adminEsc($dbError) ?>
+          <?= htmlspecialchars($dbError, ENT_QUOTES, 'UTF-8') ?>
         </div>
-      <?php elseif ($alreadyConfigured): ?>
+      <?php elseif ($setupLocked || $alreadyConfigured): ?>
         <div class="demo-notice-box">
-          <strong>Setup Already Complete:</strong> An administrator account already exists in MySQL. Setup is locked for security.
+          <strong>Setup Disabled:</strong> Initial admin setup is complete and locked for security.
         </div>
         <a href="login.php" class="btn btn-primary" style="width:100%;">Go to Admin Login</a>
       <?php else: ?>

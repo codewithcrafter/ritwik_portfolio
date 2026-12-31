@@ -1,0 +1,393 @@
+/* ==========================================================================
+   Master Service Page Design Reference Stylesheet
+   Derived directly from /e-commerce-management-services-in-delhi/
+   Loaded ONLY on the other 10 service pages (never on E-Commerce or
+   any non-service page: Homepage, About, Contact, Blogs, Case Studies).
+   Scoped strictly under body.sv-page:not(.ecom-v2).
+   ========================================================================== */
+
+body.sv-page:not(.ecom-v2) {
+  --mr-forest: #1D2E2B;
+  --mr-sage: #315B55;
+  --mr-sage-deep: #243A35;
+  --mr-gold: #B89B5E;
+  --mr-ivory: #FAF8F4;
+  --mr-sand: #F4F1EB;
+  --mr-white: #FFFFFF;
+  --mr-ink: #162522;
+  --mr-body: #3C4745;
+  --mr-border: rgba(49, 91, 85, 0.14);
+  --mr-border-gold: rgba(184, 155, 94, 0.3);
+  --mr-shadow: 0 14px 32px -24px rgba(29, 46, 43, 0.22);
+  --mr-shadow-hover: 0 22px 42px -24px rgba(29, 46, 43, 0.28);
+  --mr-ease: cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+/* 1. Consistent Container & Vertical Section Rhythm (Matches E-Commerce) */
+body.sv-page:not(.ecom-v2) main .sr-container,
+body.sv-page:not(.ecom-v2) main .container {
+  width: min(1160px, calc(100% - 48px));
+  max-width: 1160px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+@media (min-width: 1025px) {
+  body.sv-page:not(.ecom-v2) main .sr-container,
+  body.sv-page:not(.ecom-v2) main .container {
+    width: min(1160px, calc(100% - 136px));
+  }
+}
+
+/* 2. Master Hero Typography & Form Card Consistency */
+body.sv-page:not(.ecom-v2) main .sr-hero,
+body.sv-page:not(.ecom-v2).sv-theme-consult #brand-strategy,
+body.sv-page:not(.ecom-v2).sv-theme-perf #digital-marketing,
+body.sv-page:not(.ecom-v2).sv-theme-web .service-showcase-band {
+  background-color: var(--mr-ivory);
+  background-image:
+    radial-gradient(circle at 84% 24%, rgba(49, 91, 85, 0.075), transparent 40%),
+    radial-gradient(circle at 12% 82%, rgba(184, 155, 94, 0.085), transparent 42%),
+    radial-gradient(rgba(49, 91, 85, 0.11) 0.9px, transparent 0.9px);
+  background-size: auto, auto, 30px 30px;
+  border-bottom: 1px solid rgba(49, 91, 85, 0.09);
+  padding-top: clamp(28px, 3vw, 40px);
+  padding-bottom: clamp(56px, 6vw, 82px);
+}
+
+@media (max-width: 900px) {
+  body.sv-page:not(.ecom-v2) main .sr-hero,
+  body.sv-page:not(.ecom-v2).sv-theme-consult #brand-strategy,
+  body.sv-page:not(.ecom-v2).sv-theme-perf #digital-marketing,
+  body.sv-page:not(.ecom-v2).sv-theme-web .service-showcase-band {
+    padding-top: 24px;
+  }
+}
+
+body.sv-page:not(.ecom-v2) main .sv-hero-split-copy .sv-hero-heading h1,
+body.sv-page:not(.ecom-v2) main .sv-hero-split-copy .sv-hero-heading h2 {
+  font-size: clamp(2rem, 3.4vw, 2.9rem);
+  font-weight: 700;
+  line-height: 1.14;
+  letter-spacing: -0.028em;
+  color: var(--mr-ink);
+  text-align: left;
+  text-wrap: balance;
+}
+
+body.sv-page:not(.ecom-v2) main .sv-hero-split-form .sr-form-card,
+body.sv-page:not(.ecom-v2) main .sv-hero-split-form .compact-form-card {
+  background: var(--mr-white);
+  border: 1px solid var(--mr-border);
+  border-top: 4px solid var(--mr-sage);
+  border-radius: 18px;
+  padding: 28px 30px;
+  box-shadow: 0 20px 42px -26px rgba(29, 46, 43, 0.24);
+}
+
+/* 3. Section Heading Hierarchy (Matches E-Commerce Full-Width Left Style) */
+body.sv-page:not(.ecom-v2) main .section-heading h2,
+body.sv-page:not(.ecom-v2) main .section-header h2,
+body.sv-page:not(.ecom-v2) main .gd-comparison-heading h3,
+body.sv-page:not(.ecom-v2) main .service-info > h2,
+body.sv-page:not(.ecom-v2) main .service-info > h3 {
+  width: 100%;
+  max-width: none;
+  font-size: clamp(1.5rem, 2.35vw, 2.05rem);
+  font-weight: 700;
+  line-height: 1.22;
+  letter-spacing: -0.022em;
+  color: var(--mr-forest);
+  text-align: left;
+  text-wrap: balance;
+}
+
+body.sv-page:not(.ecom-v2) main .service-info > h3 {
+  font-size: clamp(1.38rem, 2.1vw, 1.85rem);
+  margin: 52px 0 18px;
+}
+
+body.sv-page:not(.ecom-v2) main .service-info > h3:first-child {
+  margin-top: 0;
+}
+
+body.sv-page:not(.ecom-v2) main .service-info > p {
+  font-size: 1.02rem;
+  line-height: 1.8;
+  color: var(--mr-body);
+  max-width: 78ch;
+  margin: 0 0 18px;
+  text-align: left;
+}
+
+/* 4. Signature E-Commerce Alternating Card Language (Sage + Gold Top Bars) */
+body.sv-page:not(.ecom-v2) main .sr-card,
+body.sv-page:not(.ecom-v2) main .home-service-card,
+body.sv-page:not(.ecom-v2) main .home-result-card {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  border-radius: 18px;
+  padding: 28px 26px;
+  background: var(--mr-white);
+  border: 1px solid var(--mr-border);
+  border-top: 4px solid var(--mr-sage);
+  box-shadow: var(--mr-shadow);
+  text-align: left;
+  box-sizing: border-box;
+  overflow-wrap: break-word;
+  transition: transform 240ms var(--mr-ease), box-shadow 240ms ease, border-color 220ms ease;
+}
+
+body.sv-page:not(.ecom-v2) main .sr-grid > :nth-child(even),
+body.sv-page:not(.ecom-v2) main .service-grid > :nth-child(even),
+body.sv-page:not(.ecom-v2) main .home-services-grid > :nth-child(even),
+body.sv-page:not(.ecom-v2) main .home-results-grid > :nth-child(even) {
+  background: var(--mr-ivory);
+  border-color: var(--mr-border-gold);
+  border-top: 4px solid var(--mr-gold);
+}
+
+body.sv-page:not(.ecom-v2) main .sr-card:hover,
+body.sv-page:not(.ecom-v2) main .home-service-card:hover,
+body.sv-page:not(.ecom-v2) main .home-result-card:hover {
+  transform: translateY(-4px);
+  box-shadow: var(--mr-shadow-hover);
+}
+
+body.sv-page:not(.ecom-v2) main .sr-card h3,
+body.sv-page:not(.ecom-v2) main .sr-card h4,
+body.sv-page:not(.ecom-v2) main .home-service-card h3,
+body.sv-page:not(.ecom-v2) main .home-service-card h4,
+body.sv-page:not(.ecom-v2) main .home-result-card h3,
+body.sv-page:not(.ecom-v2) main .home-result-card h4 {
+  font-size: 1.12rem;
+  font-weight: 700;
+  line-height: 1.32;
+  color: var(--mr-forest);
+  margin: 0 0 10px;
+  text-align: left;
+}
+
+body.sv-page:not(.ecom-v2) main .sr-card p,
+body.sv-page:not(.ecom-v2) main .home-service-card p,
+body.sv-page:not(.ecom-v2) main .home-result-card p {
+  font-size: 0.96rem;
+  line-height: 1.72;
+  color: var(--mr-body);
+  margin: 0;
+  text-align: left;
+}
+
+/* 5. E-Commerce 2-Card-Per-Row Signature Styling for Comparison Pairs */
+body.sv-page:not(.ecom-v2) main .gd-comparison-grid,
+body.sv-page:not(.ecom-v2) main .sv-comparison-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 28px;
+  width: 100%;
+  max-width: 100%;
+  margin: 24px 0 22px;
+  align-items: stretch;
+}
+
+body.sv-page:not(.ecom-v2) main .gd-comparison-card,
+body.sv-page:not(.ecom-v2) main .sv-comparison-card {
+  border-radius: 18px;
+  padding: 34px 32px;
+  text-align: left;
+  box-shadow: var(--mr-shadow);
+  transition: transform 240ms var(--mr-ease), box-shadow 240ms ease;
+}
+
+body.sv-page:not(.ecom-v2) main .gd-comparison-card:first-child,
+body.sv-page:not(.ecom-v2) main .sv-comparison-card:first-child {
+  background: var(--mr-white);
+  border: 1px solid var(--mr-border);
+  border-top: 4px solid var(--mr-sage);
+}
+
+body.sv-page:not(.ecom-v2) main .gd-comparison-card:nth-child(2),
+body.sv-page:not(.ecom-v2) main .sv-comparison-card:nth-child(2) {
+  background: var(--mr-ivory);
+  border: 1px solid var(--mr-border-gold);
+  border-top: 4px solid var(--mr-gold);
+}
+
+body.sv-page:not(.ecom-v2) main .gd-comparison-card:hover,
+body.sv-page:not(.ecom-v2) main .sv-comparison-card:hover {
+  transform: translateY(-4px);
+  box-shadow: var(--mr-shadow-hover);
+}
+
+body.sv-page:not(.ecom-v2) main .gd-comparison-note,
+body.sv-page:not(.ecom-v2) main .sv-comparison-note {
+  width: 100%;
+  max-width: 100%;
+  padding: 24px 28px;
+  background: linear-gradient(155deg, var(--mr-white) 0%, var(--mr-sand) 100%);
+  border: 1px solid var(--mr-border-gold);
+  border-left: 4px solid var(--mr-gold);
+  border-radius: 16px;
+  line-height: 1.8;
+  color: var(--mr-body);
+  margin: 0 0 36px !important;
+  text-align: left;
+}
+
+/* 6. Clean Signature List Cards (Matches E-Commerce Audience/Check Cards) */
+body.sv-page:not(.ecom-v2) main .sr-list li {
+  border-radius: 16px;
+  border: 1px solid var(--mr-border);
+  border-left: 3px solid var(--mr-sage);
+  background: var(--mr-white);
+  box-shadow: 0 10px 24px -20px rgba(29, 46, 43, 0.2);
+  padding: 20px 22px 20px 48px;
+  transition: transform 220ms var(--mr-ease), border-color 220ms ease;
+}
+
+body.sv-page:not(.ecom-v2) main .sr-list li:nth-child(even) {
+  background: var(--mr-ivory);
+  border-left-color: var(--mr-gold);
+}
+
+body.sv-page:not(.ecom-v2) main .sr-list li:hover {
+  transform: translateY(-2px);
+}
+
+/* 7. Full-Width White Sliders (Matches E-Commerce Reference) */
+body.sv-page:not(.ecom-v2) main .sv-slider-shell {
+  width: 100%;
+  max-width: 100%;
+  padding: 8px 2px 6px;
+  margin: 22px 0 38px;
+  background: transparent;
+  border: none;
+  box-shadow: none;
+}
+
+body.sv-page:not(.ecom-v2) main .sv-slider-viewport {
+  gap: 22px !important;
+  align-items: stretch !important;
+}
+
+body.sv-page:not(.ecom-v2) main .sv-slider-viewport > * {
+  background: var(--mr-white);
+  border: 1px solid var(--mr-border);
+  border-top: 4px solid var(--mr-sage);
+  border-radius: 18px;
+  padding: 26px 24px;
+  box-shadow: var(--mr-shadow);
+}
+
+body.sv-page:not(.ecom-v2) main .sv-slider-viewport > :nth-child(even) {
+  background: var(--mr-ivory);
+  border-color: var(--mr-border-gold);
+  border-top: 4px solid var(--mr-gold);
+}
+
+/* 8. Signature Centred FAQ Section (Matches E-Commerce) */
+body.sv-page:not(.ecom-v2) main .faq-list {
+  max-width: 880px;
+  margin: 28px auto 44px !important;
+}
+
+body.sv-page:not(.ecom-v2) main .faq-item {
+  border-radius: 14px;
+  background: var(--mr-white);
+  border: 1px solid var(--mr-border);
+  box-shadow: 0 8px 20px -18px rgba(29, 46, 43, 0.2);
+}
+
+body.sv-page:not(.ecom-v2) main .faq-item.is-open {
+  border-color: var(--mr-sage);
+  box-shadow: 0 14px 28px -20px rgba(29, 46, 43, 0.24);
+}
+
+/* 9. Master Reference Dark-Forest CTA Banner (Matches E-Commerce Final CTA) */
+body.sv-page:not(.ecom-v2) main .sr-cta-banner,
+body.sv-page:not(.ecom-v2) main .cta-banner {
+  width: 100%;
+  max-width: 1120px;
+  margin: 44px 0 0;
+  padding: clamp(34px, 4.5vw, 52px) clamp(24px, 4.5vw, 48px);
+  border-radius: 22px;
+  background:
+    radial-gradient(circle at top right, rgba(184, 155, 94, 0.22), transparent 52%),
+    linear-gradient(135deg, #1D2E2B 0%, #2B4F49 100%);
+  box-shadow: 0 26px 52px -30px rgba(29, 46, 43, 0.45);
+  color: var(--mr-white);
+}
+
+body.sv-page:not(.ecom-v2) main .sr-cta-banner h2,
+body.sv-page:not(.ecom-v2) main .sr-cta-banner h3,
+body.sv-page:not(.ecom-v2) main .cta-banner h2,
+body.sv-page:not(.ecom-v2) main .cta-banner h3 {
+  color: var(--mr-white) !important;
+}
+
+body.sv-page:not(.ecom-v2) main .sr-cta-banner p,
+body.sv-page:not(.ecom-v2) main .cta-banner p {
+  color: rgba(247, 245, 240, 0.9) !important;
+}
+
+body.sv-page:not(.ecom-v2) main .sr-cta-banner .sr-btn-primary,
+body.sv-page:not(.ecom-v2) main .cta-banner .btn-primary {
+  background: var(--mr-white);
+  color: var(--mr-forest);
+  border: 1px solid var(--mr-white);
+  border-radius: 999px;
+  padding: 14px 28px;
+  font-weight: 700;
+}
+
+/* 10. Responsive Adjustments (Tablet & Mobile) */
+@media (max-width: 860px) {
+  body.sv-page:not(.ecom-v2) main .gd-comparison-grid,
+  body.sv-page:not(.ecom-v2) main .sv-comparison-grid {
+    grid-template-columns: 1fr;
+    gap: 18px;
+  }
+
+  body.sv-page:not(.ecom-v2) main .gd-comparison-card,
+  body.sv-page:not(.ecom-v2) main .sv-comparison-card {
+    padding: 26px 22px;
+  }
+}
+
+@media (max-width: 640px) {
+  body.sv-page:not(.ecom-v2) main .sr-container,
+  body.sv-page:not(.ecom-v2) main .container {
+    width: calc(100% - 28px);
+  }
+
+  body.sv-page:not(.ecom-v2) main .sr-card,
+  body.sv-page:not(.ecom-v2) main .home-service-card,
+  body.sv-page:not(.ecom-v2) main .home-result-card,
+  body.sv-page:not(.ecom-v2) main .sv-slider-viewport > * {
+    padding: 22px 18px;
+    border-radius: 15px;
+  }
+
+  body.sv-page:not(.ecom-v2) main .gd-comparison-note,
+  body.sv-page:not(.ecom-v2) main .sv-comparison-note {
+    padding: 18px 18px;
+  }
+
+  body.sv-page:not(.ecom-v2) main .sr-cta-banner,
+  body.sv-page:not(.ecom-v2) main .cta-banner {
+    padding: 28px 20px;
+    border-radius: 18px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  body.sv-page:not(.ecom-v2) main .sr-card,
+  body.sv-page:not(.ecom-v2) main .home-service-card,
+  body.sv-page:not(.ecom-v2) main .home-result-card,
+  body.sv-page:not(.ecom-v2) main .gd-comparison-card,
+  body.sv-page:not(.ecom-v2) main .sv-comparison-card,
+  body.sv-page:not(.ecom-v2) main .sr-list li {
+    transition: none !important;
+  }
+}

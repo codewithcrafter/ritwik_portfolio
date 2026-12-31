@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 450" fill="none">
+  <rect width="600" height="450" rx="22" fill="#F7F5F0"/>
+  <!-- Circular playback dial + audio waves -->
+  <circle cx="236" cy="216" r="108" fill="#1D2E2B"/>
+  <circle cx="236" cy="216" r="88" stroke="#B89B5E" stroke-width="2" stroke-dasharray="6 8"/>
+  <circle cx="236" cy="216" r="46" fill="#315B55"/>
+  <polygon points="226,196 258,216 226,236" fill="#FFFFFF"/>
+  <!-- Waveform tracks -->
+  <path d="M372 162V270M392 184V248M412 142V290M432 174V258M452 128V304M472 186V246M492 158V274M512 194V238" stroke="#315B55" stroke-width="5" stroke-linecap="round"/>
+  <path d="M412 142V290M452 128V304" stroke="#B89B5E" stroke-width="5" stroke-linecap="round"/>
+  <!-- Bottom timeline scrubber -->
+  <rect x="108" y="362" width="388" height="12" rx="6" fill="#EAE6DF"/>
+  <rect x="108" y="362" width="224" height="12" rx="6" fill="#315B55"/>
+  <circle cx="332" cy="368" r="12" fill="#B89B5E" stroke="#1D2E2B" stroke-width="2"/>
+</svg>

@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" fill="none">
+  <rect width="800" height="500" rx="24" fill="#F7F5F0"/>
+  <circle cx="210" cy="140" r="120" fill="#315B55" fill-opacity="0.06"/>
+  <circle cx="620" cy="360" r="140" fill="#B89B5E" fill-opacity="0.08"/>
+  <!-- Phone profile silhouette -->
+  <rect x="150" y="76" width="236" height="350" rx="28" fill="#FFFFFF" stroke="#1D2E2B" stroke-width="2.5"/>
+  <circle cx="268" cy="136" r="30" fill="#315B55" fill-opacity="0.16" stroke="#315B55" stroke-width="2"/>
+  <circle cx="268" cy="128" r="10" fill="#315B55"/>
+  <path d="M244 156C250 144 286 144 292 156" stroke="#315B55" stroke-width="2.5" stroke-linecap="round"/>
+  <!-- Curated 3x3 feed grid -->
+  <rect x="176" y="192" width="54" height="54" rx="8" fill="#315B55" fill-opacity="0.22"/>
+  <rect x="241" y="192" width="54" height="54" rx="8" fill="#B89B5E" fill-opacity="0.28"/>
+  <rect x="306" y="192" width="54" height="54" rx="8" fill="#EAE6DF"/>
+  <rect x="176" y="257" width="54" height="54" rx="8" fill="#EAE6DF"/>
+  <rect x="241" y="257" width="54" height="54" rx="8" fill="#315B55"/>
+  <rect x="306" y="257" width="54" height="54" rx="8" fill="#B89B5E" fill-opacity="0.22"/>
+  <rect x="176" y="322" width="54" height="54" rx="8" fill="#B89B5E" fill-opacity="0.18"/>
+  <rect x="241" y="322" width="54" height="54" rx="8" fill="#EAE6DF"/>
+  <rect x="306" y="322" width="54" height="54" rx="8" fill="#315B55" fill-opacity="0.28"/>
+  <!-- Organic growth node constellation -->
+  <path d="M430 280C490 220 535 170 610 140" stroke="#315B55" stroke-width="2" stroke-dasharray="5 6"/>
+  <path d="M430 280C500 320 555 340 650 320" stroke="#B89B5E" stroke-width="2"/>
+  <path d="M525 220L610 140L675 230L650 320" stroke="#315B55" stroke-width="1.6" stroke-opacity="0.45"/>
+  <circle cx="430" cy="280" r="14" fill="#FFFFFF" stroke="#315B55" stroke-width="2.5"/>
+  <circle cx="525" cy="220" r="10" fill="#B89B5E"/>
+  <circle cx="610" cy="140" r="16" fill="#315B55"/>
+  <circle cx="675" cy="230" r="11" fill="#FFFFFF" stroke="#B89B5E" stroke-width="2.5"/>
+  <circle cx="650" cy="320" r="13" fill="#B89B5E" fill-opacity="0.85"/>
+  <circle cx="430" cy="280" r="5" fill="#B89B5E"/>
+</svg>

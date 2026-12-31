@@ -1,4 +1,4 @@
-﻿<?php require_once __DIR__ . '/includes/service_urls.php'; ?>
+<?php require_once __DIR__ . '/includes/service_urls.php'; ?>
 <!DOCTYPE html>
 <html lang="en" data-theme="light">
 
@@ -44,10 +44,12 @@
       }
     }
   </style>
+  <link rel="stylesheet" href="css/service-visuals.css?v=20261231t">
+  <link rel="stylesheet" href="css/service-master-ref.css?v=20261231t">
   <?php require_once __DIR__ . '/includes/service_urls.php'; renderSiteSchemaMarkup(basename(__FILE__)); ?>
 </head>
 
-<body class="service-detail-page sr-page sr-v3">
+<body class="service-detail-page sr-page sr-v3 sv-page sv-theme-video">
   <div id="site-preloader" class="preloader" aria-hidden="true">
     <div class="preloader-mark">
       <svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="#FFF9F3" stroke-width="2"
@@ -65,23 +67,33 @@
   <main>
     <section class="sr-hero">
       <div class="sr-container">
-        <div class="sr-hero-grid">
-          <div class="sr-hero-copy reveal">
-            <span class="sr-eyebrow">Video Editing</span>
-            <p>High-Converting Video Ads and ROI-Driven Video Marketing, Edited to Actually Hold Attention.</p>
+        <div class="sv-content-box sv-content-box--hero">
+          <div class="sv-hero-split">
+            <div class="sv-hero-split-copy">
+              <div class="sv-hero-heading">
           <h2>Video Editing Services in Delhi | Freelance Video Editor &amp; Reels Editor — Ritwik Sachdeva</h2>
+        </div>
+              <p>High-Converting Video Ads and ROI-Driven Video Marketing, Edited to Actually Hold Attention.</p>
+          
             <p>Ritwik Sachdeva provides freelance video editing services in Delhi for businesses and content creators who need video that's edited with a purpose — Instagram Reels and YouTube Shorts built for retention, corporate and promotional videos built for clarity, and ad creatives built to convert, not just look polished.</p>
           <a href="contact-us/" class="sr-btn-primary">Book a Consultation <span aria-hidden="true">→</span></a>
+            </div>
+            <div class="sv-hero-split-form">
+            <?php $heroServiceName = 'Video Editing'; include __DIR__ . '/includes/service_hero_form.php'; ?>
           </div>
-          <?php $heroServiceName = 'Video Editing'; include __DIR__ . '/includes/service_hero_form.php'; ?>
-        </div>
+          </div>
+          
+      </div>
       </div>
     </section>
-    <section class="sr-section">
+    <section class="sr-section sv-doodle-band">
       <div class="sr-container">
+        <div class="sv-content-box">
         <div class="service-info reveal">
+          
+
           <h3>Video Editing Services in Delhi</h3>
-          <div class="sr-grid">
+          <div class="sr-grid" data-sv-slider data-sv-label="Video Editing Services in Delhi">
             <article class="sr-card reveal">
               <span>01</span>
               <h4>Instagram Reels &amp; YouTube Shorts Editing</h4>
@@ -113,8 +125,15 @@
               <p>Motion graphics work for brand intros, explainer videos, and data or product visualizations that need more than straight cuts to communicate clearly.</p>
             </article>
           </div>
-          <h3>Formats &amp; Platforms Covered</h3>
+                    <div class="sv-inline-pair">
+            <div class="sv-inline-pair-copy">
+              <h3>Formats &amp; Platforms Covered</h3>
           <p>Editing is delivered across every major format businesses actually need: Instagram Reels, YouTube Shorts, and TikTok in vertical 9:16 format, standard 16:9 landscape for YouTube and web, corporate and explainer videos, podcast video content, and UGC (user-generated content) style editing for brands that want an authentic, less polished aesthetic for specific campaigns.</p>
+            </div>
+            <figure class="sv-inline-visual">
+            <img src="assets/images/services/illus-video.svg" alt="Video editing workflow illustration with preview monitor, multi-track timeline clips, playhead, and audio waveform" width="800" height="500" loading="lazy" decoding="async">
+          </figure>
+          </div>
           <h3>Tools &amp; Technical Craft</h3>
           <p>Editing work is done using Adobe Premiere Pro and After Effects for core editing and motion graphics, with DaVinci Resolve for color grading and color correction where footage needs it, and CapCut Pro for fast-turnaround short-form content. Every project includes proper sound design and audio mixing along with SFX and VFX where the content calls for it – since audio quality is one of the most common things that quietly makes an edit feel unprofessional even when the visuals are strong.</p>
           <h3>Editing Built for Engagement, Not Just Polish</h3>
@@ -281,6 +300,7 @@
             <a href="contact-us/" class="sr-btn-primary">Book a Consultation</a>
           </div>
         </div>
+              </div>
       </div>
     </section>
   </main>
@@ -332,6 +352,7 @@
   <script src="js/popup.js?v=20261224"></script>
   <script src="js/chatbot.js"></script>
   <script src="js/service-detail-v3.js?v=20261230"></script>
+  <script src="js/service-visuals.js?v=20261231f" defer></script>
 </body>
 
 </html>

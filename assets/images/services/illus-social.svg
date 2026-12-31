@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" fill="none">
+  <rect width="800" height="500" rx="24" fill="#F7F5F0"/>
+  <circle cx="580" cy="180" r="165" fill="#315B55" fill-opacity="0.06"/>
+  <!-- Overlapping campaign storyboard cards -->
+  <rect x="118" y="130" width="210" height="250" rx="18" transform="rotate(-6 118 130)" fill="#EAE6DF" stroke="#315B55" stroke-width="1.8"/>
+  <rect x="200" y="96" width="224" height="270" rx="20" fill="#FFFFFF" stroke="#1D2E2B" stroke-width="2.2"/>
+  <rect x="224" y="122" width="176" height="128" rx="12" fill="#315B55" fill-opacity="0.16"/>
+  <circle cx="272" cy="176" r="24" fill="#B89B5E" fill-opacity="0.4"/>
+  <path d="M236 238L282 192L318 224L356 178L388 238Z" fill="#315B55" fill-opacity="0.45"/>
+  <line x1="228" y1="278" x2="364" y2="278" stroke="#315B55" stroke-width="6" stroke-linecap="round" opacity="0.25"/>
+  <line x1="228" y1="302" x2="322" y2="302" stroke="#B89B5E" stroke-width="6" stroke-linecap="round" opacity="0.45"/>
+  <circle cx="242" cy="336" r="10" fill="#B89B5E"/>
+  <circle cx="276" cy="336" r="10" fill="#315B55" fill-opacity="0.35"/>
+  <circle cx="310" cy="336" r="10" fill="#EAE6DF"/>
+  <!-- Engagement trend curve -->
+  <path d="M466 340C510 318 528 242 572 246C616 250 634 150 694 128" stroke="#315B55" stroke-width="3.2" stroke-linecap="round"/>
+  <path d="M466 340C510 318 528 242 572 246C616 250 634 150 694 128V370H466V340Z" fill="#315B55" fill-opacity="0.08"/>
+  <polyline points="676,124 696,127 686,145" stroke="#B89B5E" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="572" cy="246" r="8" fill="#FFFFFF" stroke="#B89B5E" stroke-width="2.5"/>
+  <circle cx="634" cy="186" r="7" fill="#315B55"/>
+  <line x1="466" y1="370" x2="700" y2="370" stroke="#315B55" stroke-width="2" stroke-dasharray="4 6" opacity="0.5"/>
+</svg>

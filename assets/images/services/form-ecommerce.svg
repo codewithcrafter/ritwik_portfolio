@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 450" fill="none">
+  <rect width="600" height="450" rx="22" fill="#F7F5F0"/>
+  <circle cx="300" cy="225" r="165" fill="#EAE6DF" fill-opacity="0.55"/>
+  <!-- Connected storefront + fulfillment flow -->
+  <polygon points="210,128 296,170 296,262 210,304 124,262 124,170" fill="#315B55" fill-opacity="0.14" stroke="#315B55" stroke-width="2.2" stroke-linejoin="round"/>
+  <polyline points="124,170 210,212 296,170" stroke="#315B55" stroke-width="2"/>
+  <line x1="210" y1="212" x2="210" y2="304" stroke="#315B55" stroke-width="2"/>
+  <line x1="166" y1="149" x2="252" y2="191" stroke="#B89B5E" stroke-width="3"/>
+  <!-- Connector arc -->
+  <path d="M306 216C346 184 374 176 410 176" stroke="#B89B5E" stroke-width="2.2" stroke-dasharray="5 6"/>
+  <path d="M306 232C346 270 374 282 410 282" stroke="#315B55" stroke-width="2.2" stroke-dasharray="5 6"/>
+  <!-- Store card -->
+  <rect x="410" y="130" width="112" height="90" rx="14" fill="#FFFFFF" stroke="#1D2E2B" stroke-width="2"/>
+  <path d="M436 164H496L488 198H444L436 164Z" fill="#315B55" fill-opacity="0.2" stroke="#315B55" stroke-width="1.8"/>
+  <circle cx="452" cy="206" r="4" fill="#B89B5E"/>
+  <circle cx="480" cy="206" r="4" fill="#B89B5E"/>
+  <!-- Growth bar card -->
+  <rect x="410" y="244" width="112" height="90" rx="14" fill="#FFFFFF" stroke="#315B55" stroke-width="2"/>
+  <rect x="434" y="294" width="14" height="22" rx="3" fill="#EAE6DF"/>
+  <rect x="458" y="278" width="14" height="38" rx="3" fill="#B89B5E"/>
+  <rect x="482" y="262" width="14" height="54" rx="3" fill="#315B55"/>
+</svg>

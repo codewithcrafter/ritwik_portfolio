@@ -1,4 +1,4 @@
-﻿<?php require_once __DIR__ . '/includes/service_urls.php'; ?>
+<?php require_once __DIR__ . '/includes/service_urls.php'; ?>
 <!DOCTYPE html>
 <html lang="en" data-theme="light">
 
@@ -44,10 +44,12 @@
       }
     }
   </style>
+  <link rel="stylesheet" href="css/service-visuals.css?v=20261231t">
+  <link rel="stylesheet" href="css/service-master-ref.css?v=20261231t">
   <?php require_once __DIR__ . '/includes/service_urls.php'; renderSiteSchemaMarkup(basename(__FILE__)); ?>
 </head>
 
-<body class="service-detail-page sr-page sr-v3">
+<body class="service-detail-page sr-page sr-v3 sv-page sv-theme-social">
   <div id="site-preloader" class="preloader" aria-hidden="true">
     <div class="preloader-mark">
       <svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="#FFF9F3" stroke-width="2"
@@ -65,21 +67,31 @@
   <main>
     <section class="sr-hero">
       <div class="sr-container">
-        <div class="sr-hero-grid">
-          <div class="sr-hero-copy reveal">
-            <span class="sr-eyebrow">Social Media Marketing</span>
-            <p>Turning social engagement into qualified leads and revenue.</p>
+        <div class="sv-content-box sv-content-box--hero">
+          <div class="sv-hero-split">
+            <div class="sv-hero-split-copy">
+              <div class="sv-hero-heading">
           <h2>Social Media Marketing (SMM) Consultant in Delhi — Ritwik Sachdeva</h2>
+        </div>
+              <p>Turning social engagement into qualified leads and revenue.</p>
+          
             <p>Ritwik Sachdeva is a social media marketing consultant in Delhi built around one idea: social media should be judged by leads, conversions, and revenue — not just likes and follower counts. This covers the full scope of social media marketing, from strategy and content to paid advertising and performance tracking, for businesses that want their social channels to be a real growth engine, not a side project.</p>
           <a href="contact-us/" class="sr-btn-primary">Book a Consultation <span aria-hidden="true">→</span></a>
+            </div>
+            <div class="sv-hero-split-form">
+            <?php $heroServiceName = 'Social Media Marketing'; include __DIR__ . '/includes/service_hero_form.php'; ?>
           </div>
-          <?php $heroServiceName = 'Social Media Marketing'; include __DIR__ . '/includes/service_hero_form.php'; ?>
-        </div>
+          </div>
+          
+      </div>
       </div>
     </section>
-    <section class="sr-section">
+    <section class="sr-section sv-doodle-band">
       <div class="sr-container">
+        <div class="sv-content-box">
         <div class="service-info reveal">
+          
+
           <h3>Social Media Management vs. Social Media Advertising</h3>
           <div class="sr-grid">
             <article class="sr-card reveal">
@@ -92,8 +104,8 @@
             </article>
           </div>
           <p>A strong SMM approach treats these as connected, not separate – organic content builds the audience and trust that make paid campaigns convert better, and paid data reveals what content and messaging actually resonate, which then feeds back into the organic strategy.</p>
-          <h3>What Ritwik Sachdeva SMM Covers</h3>
-          <div class="sr-grid">
+                    <h3>What Ritwik Sachdeva SMM Covers</h3>
+          <div class="sr-grid" data-sv-slider data-sv-label="What Ritwik Sachdeva SMM Covers">
             <article class="sr-card reveal">
               <span aria-hidden="true">◧</span>
               <h4>Social Media Management &amp; Strategy</h4>
@@ -315,6 +327,7 @@
             <a href="contact-us/" class="sr-btn-primary">Book a Consultation</a>
           </div>
         </div>
+              </div>
       </div>
     </section>
   </main>
@@ -366,6 +379,7 @@
   <script src="js/popup.js?v=20261224"></script>
   <script src="js/chatbot.js"></script>
   <script src="js/service-detail-v3.js?v=20261230"></script>
+  <script src="js/service-visuals.js?v=20261231f" defer></script>
 </body>
 
 </html>

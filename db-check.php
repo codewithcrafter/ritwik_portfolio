@@ -1,4 +1,40 @@
 <?php
+header('Cache-Control: no-store, no-cache, must-revalidate');
+header('X-Robots-Tag: noindex, nofollow');
+
+// Restrict diagnostics to direct local development or an authenticated CMS admin.
+$reqHost = strtolower(explode(':', (string) ($_SERVER['HTTP_HOST'] ?? ''))[0]);
+$remoteAddr = (string) ($_SERVER['REMOTE_ADDR'] ?? '');
+$hasProxyHeaders = !empty($_SERVER['HTTP_X_FORWARDED_FOR'])
+    || !empty($_SERVER['HTTP_X_REAL_IP'])
+    || !empty($_SERVER['HTTP_CF_CONNECTING_IP']);
+$isLocalDev = in_array($reqHost, ['localhost', '127.0.0.1', '::1'], true)
+    && in_array($remoteAddr, ['127.0.0.1', '::1'], true)
+    && !$hasProxyHeaders;
+
+$isAuthorizedAdmin = false;
+if (!$isLocalDev) {
+    if (session_status() === PHP_SESSION_NONE) {
+        ini_set('session.use_only_cookies', '1');
+        ini_set('session.cookie_httponly', '1');
+        session_set_cookie_params([
+            'lifetime' => 0,
+            'path'     => '/',
+            'httponly' => true,
+            'samesite' => 'Lax',
+        ]);
+        session_start();
+    }
+    $isAuthorizedAdmin = isset($_SESSION['admin_user_id']) && (int) $_SESSION['admin_user_id'] > 0;
+}
+
+if (!$isLocalDev && !$isAuthorizedAdmin) {
+    http_response_code(403);
+    header('Content-Type: text/html; charset=UTF-8');
+    echo '<!DOCTYPE html><html lang="en"><head><meta charset="UTF-8"><meta name="robots" content="noindex, nofollow"><title>403 Forbidden</title></head><body style="font-family:system-ui,-apple-system,sans-serif;padding:40px;background:#F7F5F0;color:#252B2A;"><h1>403 Forbidden</h1><p>This diagnostic page is disabled for public access.</p></body></html>';
+    exit;
+}
+
 require_once __DIR__ . '/includes/db.php';
 
 $statusOk = false;
@@ -20,7 +56,8 @@ try {
         $recentRows = $pdo->query('SELECT id, name, email, phone, source_form, status, created_at FROM `enquiries` ORDER BY id DESC LIMIT 10')->fetchAll();
     }
 } catch (Throwable $e) {
-    $errorMsg = $e->getMessage();
+    error_log('[db-check] ' . $e->getMessage());
+    $errorMsg = 'Database connection failed. Check server error logs for details.';
 }
 
 $esc = static fn($v) => htmlspecialchars((string) $v, ENT_QUOTES, 'UTF-8');

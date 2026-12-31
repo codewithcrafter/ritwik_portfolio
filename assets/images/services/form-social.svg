@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 450" fill="none">
+  <rect width="600" height="450" rx="22" fill="#F7F5F0"/>
+  <!-- Social signal arcs -->
+  <path d="M128 320A170 170 0 0 1 392 108" stroke="#315B55" stroke-width="2" stroke-dasharray="5 6" opacity="0.5"/>
+  <path d="M174 334A128 128 0 0 1 392 152" stroke="#B89B5E" stroke-width="2" opacity="0.65"/>
+  <!-- Floating layered feed mockups -->
+  <rect x="148" y="136" width="150" height="196" rx="18" transform="rotate(-7 148 136)" fill="#EAE6DF" stroke="#315B55" stroke-width="1.8"/>
+  <rect x="234" y="106" width="176" height="224" rx="20" fill="#FFFFFF" stroke="#1D2E2B" stroke-width="2.2"/>
+  <rect x="256" y="128" width="132" height="106" rx="12" fill="#315B55" fill-opacity="0.16"/>
+  <circle cx="294" cy="170" r="18" fill="#B89B5E" fill-opacity="0.45"/>
+  <path d="M266 226L302 186L334 214L362 178L382 226Z" fill="#315B55" fill-opacity="0.48"/>
+  <line x1="258" y1="256" x2="366" y2="256" stroke="#315B55" stroke-width="6" stroke-linecap="round" opacity="0.22"/>
+  <line x1="258" y1="278" x2="332" y2="278" stroke="#B89B5E" stroke-width="6" stroke-linecap="round" opacity="0.45"/>
+  <!-- Engagement wave pill -->
+  <rect x="358" y="274" width="142" height="72" rx="16" fill="#1D2E2B"/>
+  <path d="M380 314H402L414 294L428 326L442 300L452 314H478" stroke="#B89B5E" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

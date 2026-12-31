@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 450" fill="none">
+  <rect width="600" height="450" rx="22" fill="#F7F5F0"/>
+  <!-- Golden ratio intersecting arcs -->
+  <circle cx="230" cy="225" r="128" stroke="#315B55" stroke-width="1.8" stroke-dasharray="6 6" opacity="0.5"/>
+  <circle cx="350" cy="225" r="128" stroke="#B89B5E" stroke-width="1.8" opacity="0.55"/>
+  <!-- Overlapping brand colour swatches -->
+  <rect x="148" y="138" width="96" height="190" rx="14" transform="rotate(-14 148 138)" fill="#1D2E2B"/>
+  <rect x="208" y="122" width="96" height="190" rx="14" transform="rotate(-4 208 122)" fill="#315B55"/>
+  <rect x="272" y="122" width="96" height="190" rx="14" transform="rotate(6 272 122)" fill="#B89B5E"/>
+  <rect x="334" y="138" width="96" height="190" rx="14" transform="rotate(16 334 138)" fill="#FFFFFF" stroke="#315B55" stroke-width="2"/>
+  <circle cx="390" cy="288" r="10" fill="#B89B5E" fill-opacity="0.35" stroke="#315B5E" stroke-width="1.5"/>
+  <!-- Bezier drafting handle -->
+  <path d="M126 352C210 296 378 398 478 332" stroke="#1D2E2B" stroke-width="2" stroke-linecap="round"/>
+  <circle cx="126" cy="352" r="6" fill="#FFFFFF" stroke="#315B55" stroke-width="2"/>
+  <circle cx="478" cy="332" r="6" fill="#B89B5E"/>
+</svg>

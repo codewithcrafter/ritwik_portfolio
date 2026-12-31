@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 450" fill="none">
+  <rect width="600" height="450" rx="22" fill="#F7F5F0"/>
+  <circle cx="440" cy="120" r="110" fill="#B89B5E" fill-opacity="0.08"/>
+  <!-- Search lens over ascending organic trend -->
+  <path d="M98 338C164 316 196 254 252 262C312 270 342 184 424 142C452 128 476 116 502 104" stroke="#315B55" stroke-width="3.2" stroke-linecap="round"/>
+  <polyline points="484,102 504,103 496,122" stroke="#B89B5E" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M98 358H504" stroke="#315B55" stroke-width="1.8" stroke-dasharray="4 7" opacity="0.45"/>
+  <!-- Bars -->
+  <rect x="132" y="294" width="28" height="44" rx="5" fill="#EAE6DF"/>
+  <rect x="190" y="266" width="28" height="72" rx="5" fill="#315B55" fill-opacity="0.22"/>
+  <rect x="248" y="248" width="28" height="90" rx="5" fill="#315B55" fill-opacity="0.35"/>
+  <rect x="306" y="206" width="28" height="132" rx="5" fill="#B89B5E" fill-opacity="0.5"/>
+  <rect x="364" y="170" width="28" height="168" rx="5" fill="#315B55"/>
+  <!-- Translucent magnifying glass -->
+  <circle cx="290" cy="212" r="78" fill="#FFFFFF" fill-opacity="0.55" stroke="#1D2E2B" stroke-width="3"/>
+  <circle cx="290" cy="212" r="64" stroke="#B89B5E" stroke-width="1.8" stroke-dasharray="5 5"/>
+  <line x1="346" y1="268" x2="414" y2="336" stroke="#1D2E2B" stroke-width="8" stroke-linecap="round"/>
+  <line x1="346" y1="268" x2="414" y2="336" stroke="#B89B5E" stroke-width="3" stroke-linecap="round"/>
+</svg>

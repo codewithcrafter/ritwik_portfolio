@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" fill="none">
+  <rect width="800" height="500" rx="24" fill="#F7F5F0"/>
+  <circle cx="650" cy="120" r="135" fill="#315B55" fill-opacity="0.06"/>
+  <circle cx="150" cy="390" r="115" fill="#B89B5E" fill-opacity="0.08"/>
+  <!-- Search engine results card stack -->
+  <rect x="96" y="88" width="320" height="62" rx="14" fill="#FFFFFF" stroke="#315B55" stroke-width="2"/>
+  <circle cx="132" cy="119" r="13" stroke="#315B55" stroke-width="2.2"/>
+  <line x1="142" y1="129" x2="152" y2="139" stroke="#B89B5E" stroke-width="2.6" stroke-linecap="round"/>
+  <line x1="172" y1="119" x2="368" y2="119" stroke="#315B55" stroke-opacity="0.22" stroke-width="8" stroke-linecap="round"/>
+  <!-- Ranked SERP bars -->
+  <rect x="96" y="176" width="320" height="66" rx="12" fill="#FFFFFF" stroke="#B89B5E" stroke-width="2"/>
+  <circle cx="126" cy="209" r="10" fill="#B89B5E"/>
+  <line x1="150" y1="201" x2="320" y2="201" stroke="#315B55" stroke-width="7" stroke-linecap="round"/>
+  <line x1="150" y1="221" x2="262" y2="221" stroke="#315B55" stroke-opacity="0.28" stroke-width="5" stroke-linecap="round"/>
+  <rect x="96" y="258" width="320" height="58" rx="12" fill="#FFFFFF" stroke="#315B55" stroke-opacity="0.28" stroke-width="1.8"/>
+  <circle cx="126" cy="287" r="9" fill="#315B55" fill-opacity="0.25"/>
+  <line x1="150" y1="280" x2="296" y2="280" stroke="#315B55" stroke-opacity="0.4" stroke-width="6" stroke-linecap="round"/>
+  <line x1="150" y1="298" x2="236" y2="298" stroke="#315B55" stroke-opacity="0.2" stroke-width="5" stroke-linecap="round"/>
+  <rect x="96" y="332" width="320" height="58" rx="12" fill="#FFFFFF" stroke="#315B55" stroke-opacity="0.2" stroke-width="1.6"/>
+  <circle cx="126" cy="361" r="9" fill="#EAE6DF"/>
+  <line x1="150" y1="354" x2="274" y2="354" stroke="#315B55" stroke-opacity="0.28" stroke-width="6" stroke-linecap="round"/>
+  <line x1="150" y1="372" x2="220" y2="372" stroke="#315B55" stroke-opacity="0.16" stroke-width="5" stroke-linecap="round"/>
+  <!-- Organic ranking curve & ascending columns -->
+  <line x1="468" y1="378" x2="706" y2="378" stroke="#1D2E2B" stroke-width="2" opacity="0.45"/>
+  <rect x="484" y="320" width="28" height="58" rx="5" fill="#EAE6DF"/>
+  <rect x="530" y="282" width="28" height="96" rx="5" fill="#315B55" fill-opacity="0.28"/>
+  <rect x="576" y="242" width="28" height="136" rx="5" fill="#315B55" fill-opacity="0.48"/>
+  <rect x="622" y="198" width="28" height="180" rx="5" fill="#B89B5E" fill-opacity="0.65"/>
+  <rect x="668" y="142" width="28" height="236" rx="5" fill="#315B55"/>
+  <path d="M494 300C536 266 572 238 614 198C644 170 664 138 686 112" stroke="#B89B5E" stroke-width="3.2" stroke-linecap="round"/>
+  <polyline points="668,112 688,110 684,130" stroke="#B89B5E" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <!-- Crawl node arc -->
+  <circle cx="516" cy="144" r="10" fill="#FFFFFF" stroke="#315B55" stroke-width="2.2"/>
+  <circle cx="572" cy="108" r="8" fill="#B89B5E"/>
+  <path d="M524 138L564 112M416 119L506 142" stroke="#315B55" stroke-width="1.6" stroke-dasharray="4 5" opacity="0.55"/>
+</svg>

@@ -22,6 +22,7 @@ $metaDesc = $firstCs
   <title>Case Studies | Ritwik Sachdeva</title>
   <meta name="description"
     content="<?= cmsEsc($metaDesc) ?>">
+  <link rel="canonical" href="https://ritwiksachdeva.in/case-studies/">
   <meta property="og:title" content="Case Studies | Ritwik Sachdeva">
   <meta property="og:description"
     content="<?= cmsEsc($metaDesc) ?>">

@@ -21,6 +21,9 @@ ErrorDocument 404 /404.php
     # Retired /service/ URLs: always the normal 404 page, never a redirect.
     RewriteRule ^service/ - [R=404,L,NC]
 
+    # Retired /projects URL: always return a genuine HTTP 404, never a redirect.
+    RewriteRule ^projects(?:\.php|/)?$ - [R=404,L,NC]
+
     # Markdown URL support: route *.md requests to the Markdown router.
     # Existing .md files on disk (e.g. audit reports) are still served directly.
     RewriteCond %{REQUEST_FILENAME} !-f

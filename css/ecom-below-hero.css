@@ -152,22 +152,22 @@
 }
 
 .ecom-v2 .ec-b-card--featured {
-  background: linear-gradient(160deg, #1D2E2B 0%, #315B55 100%);
-  border-color: transparent;
-  border-top: 3px solid #B89B5E;
+  background: #FFFFFF;
+  border-color: rgba(49, 91, 85, 0.16);
+  border-top: 3px solid rgba(49, 91, 85, 0.25);
 }
 
 .ecom-v2 .ec-b-card--featured h3 {
-  color: #FFFFFF;
+  color: #1D2E2B;
 }
 
 .ecom-v2 .ec-b-card--featured p {
-  color: rgba(255, 255, 255, 0.86);
+  color: #525B59;
 }
 
 .ecom-v2 .ec-b-card--featured .ec-b-icon {
-  background: rgba(255, 255, 255, 0.14);
-  color: #FFFFFF;
+  background: rgba(49, 91, 85, 0.1);
+  color: #315B55;
 }
 
 .ecom-v2 .ec-b-card:hover {
@@ -177,7 +177,7 @@
 }
 
 .ecom-v2 .ec-b-card--featured:hover {
-  border-top-color: #B89B5E;
+  border-top-color: #315B55;
 }
 
 .ecom-v2 .ec-b-card:hover .ec-b-icon {

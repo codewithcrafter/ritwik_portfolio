@@ -1,4 +1,4 @@
-﻿<?php require_once __DIR__ . '/includes/service_urls.php'; ?>
+<?php require_once __DIR__ . '/includes/service_urls.php'; ?>
 <!DOCTYPE html>
 <html lang="en" data-theme="light">
 
@@ -44,10 +44,78 @@
       }
     }
   </style>
+  <link rel="stylesheet" href="css/service-visuals.css?v=20261231t">
+  <link rel="stylesheet" href="css/service-master-ref.css?v=20261231t">
   <?php require_once __DIR__ . '/includes/service_urls.php'; renderSiteSchemaMarkup(basename(__FILE__)); ?>
+  <style>
+    /* Page-specific override — /seo-expert-in-delhi/ 3-card horizontal row */
+    body.sv-theme-seo main .seo-trio-grid {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 24px;
+      width: 100%;
+      max-width: 100%;
+      margin: 28px 0 38px;
+      align-items: stretch;
+    }
+
+    body.sv-theme-seo main .seo-trio-card {
+      display: flex;
+      flex-direction: column;
+      height: 100%;
+      min-width: 0;
+      padding: 28px 26px;
+      border-radius: 18px;
+      background: #FFFFFF;
+      border: 1px solid rgba(49, 91, 85, 0.14);
+      border-top: 4px solid #315B55;
+      box-shadow: 0 14px 32px -24px rgba(29, 46, 43, 0.22);
+      box-sizing: border-box;
+      text-align: left;
+      overflow-wrap: break-word;
+      transition: transform 240ms cubic-bezier(0.22, 1, 0.36, 1), box-shadow 240ms ease;
+    }
+
+    body.sv-theme-seo main .seo-trio-card:nth-child(2) {
+      background: #FAF8F4;
+      border-color: rgba(184, 155, 94, 0.3);
+      border-top-color: #B89B5E;
+    }
+
+    body.sv-theme-seo main .seo-trio-card:hover {
+      transform: translateY(-4px);
+      box-shadow: 0 22px 42px -24px rgba(29, 46, 43, 0.28);
+    }
+
+    body.sv-theme-seo main .seo-trio-card p {
+      margin: 0;
+      font-size: 0.98rem;
+      line-height: 1.78;
+      color: #3C4745;
+      max-width: none;
+      text-align: left;
+    }
+
+    @media (max-width: 860px) {
+      body.sv-theme-seo main .seo-trio-grid {
+        grid-template-columns: 1fr;
+        gap: 18px;
+      }
+
+      body.sv-theme-seo main .seo-trio-card {
+        padding: 24px 22px;
+      }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      body.sv-theme-seo main .seo-trio-card {
+        transition: none;
+      }
+    }
+  </style>
 </head>
 
-<body class="service-detail-page sr-page sr-v3">
+<body class="service-detail-page sr-page sr-v3 sv-page sv-theme-seo">
   <div id="site-preloader" class="preloader" aria-hidden="true">
     <div class="preloader-mark">
       <svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="#FFF9F3" stroke-width="2"
@@ -65,21 +133,31 @@
   <main>
     <section class="sr-hero">
       <div class="sr-container">
-        <div class="sr-hero-grid">
-          <div class="sr-hero-copy reveal">
-            <span class="sr-eyebrow">SEO Services</span>
-            <p>Driving sustainable organic traffic and first-page Google rankings through data-based SEO strategies built for startups and local businesses in Delhi NCR.</p>
+        <div class="sv-content-box sv-content-box--hero">
+          <div class="sv-hero-split">
+            <div class="sv-hero-split-copy">
+              <div class="sv-hero-heading">
           <h2>SEO Expert in Delhi — Ritwik Sachdeva</h2>
+        </div>
+              <p>Driving sustainable organic traffic and first-page Google rankings through data-based SEO strategies built for startups and local businesses in Delhi NCR.</p>
+          
             <p>Ritwik Sachdeva works as an SEO consultant and specialist for businesses in Delhi that need organic search to actually produce something — rankings that hold up after a Google core update, not just a short-term bump. The work covers organic search marketing strategy end to end: technical SEO and auditing, on-page and off-page structure, and increasingly, how a site shows up in AI Overviews and generative search results, not just the traditional 10 blue links.</p>
           <a href="contact-us/" class="sr-btn-primary">Book a Consultation <span aria-hidden="true">→</span></a>
+            </div>
+            <div class="sv-hero-split-form">
+            <?php $heroServiceName = 'SEO Services'; include __DIR__ . '/includes/service_hero_form.php'; ?>
           </div>
-          <?php $heroServiceName = 'SEO Services'; include __DIR__ . '/includes/service_hero_form.php'; ?>
-        </div>
+          </div>
+          
+      </div>
       </div>
     </section>
-    <section class="sr-section">
+    <section class="sr-section sv-doodle-band">
       <div class="sr-container">
+        <div class="sv-content-box">
         <div class="service-info reveal">
+          
+
           <h3>Technical SEO &amp; Auditing</h3>
           <p>Most ranking problems aren’t a content problem – they’re a technical one that’s quietly capping how much a site can rank, no matter how good the content is. A technical SEO audit typically looks at:</p>
           <div class="sr-grid">
@@ -114,8 +192,8 @@
               <p>Checking whether a traffic drop lines up with a known Google update or points to something else entirely</p>
             </article>
           </div>
-          <h3>SEO Services in Delhi</h3>
-          <div class="sr-grid">
+                    <h3>SEO Services in Delhi</h3>
+          <div class="sr-grid" data-sv-slider data-sv-label="SEO Services in Delhi">
             <article class="sr-card reveal">
               <span aria-hidden="true">⌁</span>
               <h4>Organic Search Marketing Strategy</h4>
@@ -159,12 +237,17 @@
           </div>
           <h3>E-E-A-T and Why It Now Decides Rankings</h3>
           <p>Google’s E-E-A-T framework – Experience, Expertise, Authoritativeness, Trustworthiness – has become central to how content gets evaluated, especially for anything that could affect a reader’s money, health, or major decisions. In practice, that means SEO work today has to look past keywords and think about whether the content actually demonstrates real expertise, whether the site has credible authorship and trust signals, and whether the overall site experience backs up what the content claims. An SEO strategy that ignores this and focuses purely on keyword density tends to underperform even when the technical SEO is otherwise solid.</p>
+        <figure class="sv-inline-visual">
+            <img src="assets/images/services/illus-seo.svg" alt="Search engine results ranking bars, organic traffic upward trend curve, and crawl node illustration" width="800" height="500" loading="lazy" decoding="async">
+          </figure>
           <h3>Generative Engine Optimization (GEO) &amp; AI Overviews</h3>
           <p>Search behavior is shifting – a growing share of queries get answered directly inside Google’s AI Overviews or through tools like ChatGPT and Perplexity, before a user ever clicks through to a website. Generative Engine Optimization (GEO) is the practice of structuring content so it can be clearly understood and cited by these systems: direct answers placed early, clearly defined entities and terms, and content organized so both traditional crawlers and AI systems can parse it. This works alongside traditional SEO rather than replacing it – a site still needs to rank and be crawlable for GEO to matter at all.</p>
           <h3>Choosing an SEO Expert in Delhi</h3>
-          <p>For small businesses, the more useful question isn’t “who’s the best SEO expert in Delhi” – it’s whether the person has actually diagnosed your specific technical and content gaps before proposing a plan. A freelance SEO expert working directly with you tends to be more transparent about what’s realistic in your timeframe than a package sold at a fixed monthly rate regardless of your site’s starting condition.</p>
-          <p>On monthly cost: SEO consultant pricing in Delhi varies significantly based on site size, current technical condition, competition in your industry, and whether the engagement includes content and link building or just strategy and audits. Rather than commit to a number that wouldn’t reflect your actual situation, a short audit conversation is usually the more accurate starting point.</p>
-          <p>On rankings and guarantees: no legitimate SEO expert can guarantee a #1 Google ranking. Rankings depend on competition, algorithm changes, and factors outside any consultant’s control – anyone promising a guaranteed position is either overpromising or planning to use tactics that risk a penalty later. What a good SEO expert can commit to is a clear process, honest timelines, and measurable progress on the metrics that actually matter – organic visibility, keyword positioning, and qualified traffic.</p>
+          <div class="seo-trio-grid">
+          <article class="seo-trio-card reveal"><p>For small businesses, the more useful question isn’t “who’s the best SEO expert in Delhi” – it’s whether the person has actually diagnosed your specific technical and content gaps before proposing a plan. A freelance SEO expert working directly with you tends to be more transparent about what’s realistic in your timeframe than a package sold at a fixed monthly rate regardless of your site’s starting condition.</p></article>
+          <article class="seo-trio-card reveal"><p>On monthly cost: SEO consultant pricing in Delhi varies significantly based on site size, current technical condition, competition in your industry, and whether the engagement includes content and link building or just strategy and audits. Rather than commit to a number that wouldn’t reflect your actual situation, a short audit conversation is usually the more accurate starting point.</p></article>
+          <article class="seo-trio-card reveal"><p>On rankings and guarantees: no legitimate SEO expert can guarantee a #1 Google ranking. Rankings depend on competition, algorithm changes, and factors outside any consultant’s control – anyone promising a guaranteed position is either overpromising or planning to use tactics that risk a penalty later. What a good SEO expert can commit to is a clear process, honest timelines, and measurable progress on the metrics that actually matter – organic visibility, keyword positioning, and qualified traffic.</p></article>
+        </div>
           <h3>Frequently Asked Questions</h3>
           <div class="faq-list">
             <div class="faq-item reveal">
@@ -244,6 +327,7 @@
             <a href="contact-us/" class="sr-btn-primary">Book a Consultation</a>
           </div>
         </div>
+              </div>
       </div>
     </section>
   </main>
@@ -295,6 +379,7 @@
   <script src="js/popup.js?v=20261224"></script>
   <script src="js/chatbot.js"></script>
   <script src="js/service-detail-v3.js?v=20261230"></script>
+  <script src="js/service-visuals.js?v=20261231f" defer></script>
 </body>
 
 </html>
